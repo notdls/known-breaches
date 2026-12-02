@@ -1,4 +1,5 @@
 dump_name,breach_date,record_count,source,info
+izgodni.bg_sha1,,145976,Hashmob,SHA1
 infomaxparis.com [prestashop],,72927,Hashmob,MD5
 infomaxparis.com [bcrypt],,167367,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 imprime.com [prestashop],,8291,Hashmob,PrestaShop
