@@ -765,7 +765,7 @@ Ankaradil.com [presta],,9224,Hashmob,PrestaShop
 Xiledgaming.com,,4964,Hashmob,bcrypt(md5($pass)) / bcryptmd5
 Xiledgaming.com [VB],,108518,Hashmob,vBulletin >= v3.8.5
 Meetmindful.com,,1395741,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Descomplica.com (PBKDF2),,4621310,Hashmob,(unsupported) PBKDF2-HMAC-SHA1
+Descomplica.com (PBKDF2),,4621310,Hashmob,False
 Ancient-forums.com,,69268,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Advkino.ru,,19793,Hashmob,Drupal7
 Justiva.ru,,120992,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
