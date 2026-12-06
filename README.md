@@ -4,16 +4,15 @@ A compliation of breach information gathered from data aggregators, breach looku
 ## Indexed Services
 | Service Name | Breach Count | Total Records | Automatic Updates |
 | ------------ | ------------ | ------------- |        :--:       |
-| 9Ghz | 1,251 | 40,074,731,427 | ✅ |
+| 9Ghz | 1,148 | 39,481,184,382 | ✅ |
 | BreachDirectory | 4,437 | 27,978,047,211 | ✅ |
-| Dehashed | 24,051 | 24,129,590,253 | ✅ |
-| Hashmob | 2,917 | 5,940,672,281 | ✅ |
-| HaveIBeenPwned | 972 | 17,508,141,015 | ✅ |
-| Leak-Lookup | 4,558 | 28,295,689,004 | ✅ |
-| LeakCheck.io | 1,338 | 6,587,039,106 | ✅ |
-| Leaked.Domains | 312 | 10,406,907,274 | ✅ |
-| ScatteredSecrets | 4,918 | Unavailable | ✅ |
-| 9ghz | 1,148 | 39,481,184,382 | ❌ |
+| Dehashed | 24,092 | 26,143,944,499 | ✅ |
+| Hashmob | 3,263 | 5,998,835,415 | ✅ |
+| HaveIBeenPwned | 1,059 | 17,866,425,250 | ✅ |
+| Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
+| LeakCheck.io | 1,470 | 7,146,310,905 | ✅ |
+| Leaked.Domains | 312 | Unavailable | ✅ |
+| ScatteredSecrets | 5,126 | Unavailable | ✅ |
 | BreachAware | 3,685 | 6,117,426,271 | ❌ |
 | BreachForums_Official_Index | 1,006 | 16,041,441,468 | ❌ |
 | BreachForums_Unofficial_Index | 184 | 1,335,823,055 | ❌ |

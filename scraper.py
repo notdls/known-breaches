@@ -375,6 +375,7 @@ if __name__ == "__main__":
 
     # scrape datasets from 9Ghz
     logging.info("Scraping 9Ghz.com")
+    nineghz_result = None
     try:
         nineghz_result = scrape_9ghz()
         if nineghz_result:
@@ -392,6 +393,20 @@ if __name__ == "__main__":
     except Exception as e:
         logging.error("Error occurred while scraping 9ghz: %s", str(e))
         logging.error('Traceback: %s', traceback.format_exc())
+
+    # Keep the last successful dataset in the combined output when the live
+    # endpoint is temporarily unavailable.
+    if not nineghz_result:
+        try:
+            with open("datasets/9Ghz.json", "r") as f:
+                cached_nineghz_result = json.load(f)
+            breaches += cached_nineghz_result
+            logging.info(
+                "Using cached 9Ghz dataset containing %d breaches",
+                len(cached_nineghz_result)
+            )
+        except Exception as e:
+            logging.error("Unable to load cached 9Ghz dataset: %s", str(e))
 
     # scrape datasets from dehashed
     logging.info("Scraping Dehashed.com (this will take some time)")
@@ -495,7 +510,7 @@ if __name__ == "__main__":
 
     # load static datasets
     # loop through each JSON file in the datasets/ directory
-    ignore_files = ["combined.json","HaveIBeenPwned.json","Dehashed.json","Leak-Lookup.json","BreachDirectory.json","Hashmob.json","LeakCheck.io.json","ScatteredSecrets.json","Leaked.Domains.json"]
+    ignore_files = ["combined.json","HaveIBeenPwned.json","Dehashed.json","Leak-Lookup.json","BreachDirectory.json","Hashmob.json","LeakCheck.io.json","ScatteredSecrets.json","Leaked.Domains.json","9Ghz.json"]
     for file in os.listdir("datasets/"):
         if file.endswith(".json") and file not in ignore_files:
             logging.info("Loading %s", file)
