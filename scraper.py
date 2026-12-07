@@ -1,4 +1,4 @@
-import requests, json, csv, os, traceback, logging, time
+import argparse, requests, json, csv, os, traceback, logging, time
 from bs4 import BeautifulSoup
 
 
@@ -291,25 +291,144 @@ def scrape_leaked_domains(session=generate_requests_session()):
 
 def scrape_9ghz(session=generate_requests_session()):
     """
-    Scrapes the 9ghz dataset.
+    Scrapes the 9Ghz dataset from the JSON page context embedded in its
+    server-rendered breach list.
     """
     breaches = []
-    url = "https://9ghz.com/api/v1/breach_list"
-    response = session.get(url)
-    if response.status_code == 200:
-        data = response.json()
-        for entry in data['data']:
-            breaches.append({"dump_name": entry['title'], "breach_date": entry['breach_date'], "record_count": entry['record_count'], "info": entry['domain'], "source": "9Ghz.com"})
-        return breaches
-    else:
+    url = "https://9ghz.com/breach_list/"
+    response = session.get(url, timeout=60)
+    if response.status_code != 200:
+        logging.error("9Ghz breach list returned HTTP %d", response.status_code)
         return None
 
+    soup = BeautifulSoup(response.text, 'html.parser')
+    page_context = soup.find('script', {'id': 'vike_pageContext'})
+    if not page_context or not page_context.string:
+        logging.error("9Ghz breach list did not contain an embedded page context")
+        return None
+
+    data = json.loads(page_context.string).get('data')
+    if not isinstance(data, list):
+        logging.error("9Ghz page context did not contain a breach list")
+        return None
+
+    for entry in data:
+        breaches.append({
+            "dump_name": entry['title'],
+            "breach_date": entry['breach_date'],
+            "record_count": entry['record_count'],
+            "info": entry.get('domain', ''),
+            "source": "9Ghz.com"
+        })
+    return breaches
+
+
+SCRAPE_TARGETS = {
+    "breachdirectory": {
+        "scraper": scrape_breachdirectory,
+        "filename": "BreachDirectory",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "source"],
+        "requires": "FLARESOLVERR_URL",
+    },
+    "leakcheck": {
+        "scraper": scrape_leakcheck,
+        "filename": "LeakCheck.io",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "source"],
+        "requires": "FLARESOLVERR_URL",
+    },
+    "leakeddomains": {
+        "scraper": scrape_leaked_domains,
+        "filename": "Leaked.Domains",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "info", "source"],
+        "requires": "FLARESOLVERR_URL",
+    },
+    "9ghz": {
+        "scraper": scrape_9ghz,
+        "filename": "9Ghz",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "info", "source"],
+    },
+    "dehashed": {
+        "scraper": scrape_dehashed,
+        "filename": "Dehashed",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "info", "source"],
+    },
+    "scatteredsecrets": {
+        "scraper": scrape_scatteredsecrets,
+        "filename": "ScatteredSecrets",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "source"],
+    },
+    "hashmob": {
+        "scraper": scrape_hashmob_official,
+        "filename": "Hashmob",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "source", "info"],
+        "requires": "HASHMOB_API_KEY",
+    },
+    "hibp": {
+        "scraper": scrape_hibp,
+        "filename": "HaveIBeenPwned",
+        "fieldnames": ["dump_name", "breach_date", "record_count", "info", "index_date", "description", "source"],
+    },
+    "leaklookup": {
+        "scraper": scrape_leaklookup,
+        "filename": "Leak-Lookup",
+        "fieldnames": ["dump_name", "record_count", "index_date", "source"],
+    },
+}
+
+
+def scrape_single_target(target):
+    """Scrape and save one live source without rebuilding combined.json."""
+    config = SCRAPE_TARGETS[target]
+    required_variable = config.get("requires")
+    if required_variable and not os.getenv(required_variable):
+        raise RuntimeError(
+            f"{target} requires the {required_variable} environment variable"
+        )
+
+    logging.info("Scraping only target: %s", target)
+    results = config["scraper"]()
+    if not results:
+        raise RuntimeError(f"Scraping {target} returned no results")
+
+    output_base = os.path.join("datasets", config["filename"])
+    with open(f"{output_base}.json", "w") as f:
+        json.dump(results, f)
+    with open(f"{output_base}.csv", "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=config["fieldnames"])
+        writer.writeheader()
+        writer.writerows(results)
+
+    logging.info(
+        "Successfully scraped %d breaches from %s; combined.json was not changed",
+        len(results),
+        target,
+    )
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Update known breach datasets")
+    parser.add_argument(
+        "-t",
+        "--target",
+        choices=["all", *SCRAPE_TARGETS],
+        default="all",
+        help="scrape one source, or all sources (default: all)",
+    )
+    args = parser.parse_args()
+
     # initialize logging
     logging.basicConfig(
         level=logging.DEBUG,
         format='%(asctime)s - %(levelname)s - %(message)s'
     )
+
+    if args.target != "all":
+        try:
+            scrape_single_target(args.target)
+        except Exception as e:
+            logging.error("Single-target scrape failed: %s", str(e))
+            logging.debug("Traceback: %s", traceback.format_exc())
+            raise SystemExit(1)
+        raise SystemExit(0)
 
     # init breaches
     breaches = []

@@ -26,6 +26,15 @@ To run the script, you simply need to run the following command. This will reach
 $ FLARESOLVERR_URL=REPLACEME HASHMOB_API_KEY=REPLACEME python3 scraper.py
 ```
 
+To scrape and update only one live source for debugging, use `--target` (or
+`-t`). A single-target run does not regenerate `datasets/combined.json`.
+
+```
+$ python3 scraper.py --target 9ghz
+```
+
+Run `python3 scraper.py --help` to see all available targets.
+
 ### Viewing the datasets
 A very simple static site is provided within this repository, you can simply drag and drop, clone or copy this repository to a webserver and it should work fine, alternatively, you can also run a simple python webserver by running `python3 -m http.server` and viewing the site on `http://localhost:8000`, or view the public instance [here](https://breaches.dls.sh/).
 
