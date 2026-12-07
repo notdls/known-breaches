@@ -1,4 +1,5 @@
 dump_name,breach_date,record_count,source,info
+atara.bg [Bcrypt],,128,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 hydraulik-store.de [Wordpress-bcrypt],,288,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 hydraulik-store.de [WordPress],,621,Hashmob,phpass
 hebammen-testen.de [Wordpress-bcrypt],,3577,Hashmob,Wordpress bcrypt(hmac-sha384($pass))

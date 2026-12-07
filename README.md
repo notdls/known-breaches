@@ -9,8 +9,8 @@ A compilation of breach information gathered from data aggregators, breach looku
 | DarkScout | 1,059 | 17,866,425,250 | ✅ |
 | DataBreach.com | 988 | 28,101,456,026 | ✅ |
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
-| Hashmob | 3,297 | 5,999,079,531 | ✅ |
-| HaveIBeenPwned | 1,059 | 17,866,425,250 | ✅ |
+| Hashmob | 3,298 | 5,999,079,659 | ✅ |
+| HaveIBeenPwned | 1,060 | 18,140,330,358 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
 | LeakCheck.io | 1,475 | 7,151,089,374 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
