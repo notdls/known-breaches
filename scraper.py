@@ -426,6 +426,81 @@ def scrape_databreach(session=generate_requests_session()):
     return parse_databreach_feed(response.text)
 
 
+def scrape_darkscout(session=generate_requests_session()):
+    """Read the pages used by DarkScout's public breach directory."""
+    url = "https://qa.getdarkscout.com/breaches"
+    page_size = 10
+    total = None
+    page = 1
+    breaches = []
+    seen = set()
+    while total is None or len(breaches) < total:
+        response = session.get(url, params={"page": page, "size": page_size},
+                               timeout=REQUEST_TIMEOUT)
+        if response.status_code != 200:
+            raise RuntimeError(f"DarkScout page {page} returned HTTP {response.status_code}")
+        payload = response.json()
+        data = payload.get("data") if isinstance(payload, dict) and not payload.get("err") else None
+        if not isinstance(data, dict):
+            raise ValueError(f"DarkScout page {page} returned no listing data")
+        reported_total = data.get("total")
+        if (type(reported_total) is not int or reported_total <= 0
+                or (total is not None and reported_total != total)
+                or data.get("page") != page or data.get("page_size") != page_size):
+            raise ValueError(f"DarkScout page {page} returned inconsistent pagination metadata")
+        total = reported_total
+        items = data.get("items")
+        if not isinstance(items, list) or len(items) != min(page_size, total - len(breaches)):
+            raise ValueError(f"DarkScout page {page} returned an incomplete list")
+
+        for entry in items:
+            if not isinstance(entry, dict):
+                raise ValueError(f"DarkScout page {page} returned an invalid entry")
+            name = entry.get("Name")
+            title = entry.get("Title")
+            count = entry.get("PwnCount")
+            breach_date = entry.get("BreachDate")
+            index_date = entry.get("AddedDate")
+            domain = entry.get("Domain")
+            classes = entry.get("DataClasses")
+            verified = entry.get("IsVerified")
+            fabricated = entry.get("IsFabricated")
+            if (not isinstance(name, str) or not name.strip()
+                    or type(count) is not int or count < 0
+                    or any(value is not None and not isinstance(value, str)
+                           for value in (title, breach_date, index_date, domain))
+                    or (classes is not None and (not isinstance(classes, list)
+                        or any(not isinstance(value, str) for value in classes)))
+                    or any(flag is not None and type(flag) is not bool
+                           for flag in (verified, fabricated))):
+                raise ValueError(f"DarkScout page {page} returned invalid breach metadata")
+            if name in seen:
+                raise ValueError(f"DarkScout page {page} returned a duplicate breach")
+            seen.add(name)
+
+            notes = []
+            if domain:
+                notes.append(f"Domain: {domain}")
+            if classes:
+                notes.append(f"Exposed data: {', '.join(classes)}")
+            if verified is False:
+                notes.append("Marked unverified by DarkScout")
+            if fabricated:
+                notes.append("Marked fabricated by DarkScout")
+            breaches.append({
+                "dump_name": (title or "").strip() or name.strip(),
+                "breach_date": breach_date,
+                "index_date": index_date,
+                "record_count": count,
+                "info": "; ".join(notes),
+                "source": "DarkScout",
+            })
+        page += 1
+        if len(breaches) < total:
+            time.sleep(0.15)
+    return breaches
+
+
 def scrape_xposedornot(session=generate_requests_session()):
     """Read the public XposedOrNot breach catalog."""
     response = session.get("https://api.xposedornot.com/v1/breaches", timeout=REQUEST_TIMEOUT)
@@ -489,6 +564,11 @@ SCRAPE_TARGETS = {
     "databreach": {
         "scraper": scrape_databreach,
         "filename": "DataBreach.com",
+        "fieldnames": ["dump_name", "breach_date", "index_date", "record_count", "info", "source"],
+    },
+    "darkscout": {
+        "scraper": scrape_darkscout,
+        "filename": "DarkScout",
         "fieldnames": ["dump_name", "breach_date", "index_date", "record_count", "info", "source"],
     },
     "leakcheck": {

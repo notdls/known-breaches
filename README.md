@@ -6,6 +6,7 @@ A compliation of breach information gathered from data aggregators, breach looku
 | ------------ | ------------ | ------------- |        :--:       |
 | 9Ghz | 1,272 | 40,104,598,425 | ✅ |
 | BreachDirectory | 4,437 | 27,978,047,211 | ✅ |
+| DarkScout | 1,059 | 17,866,425,250 | ✅ |
 | DataBreach.com | 988 | 28,101,456,026 | ✅ |
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
 | Hashmob | 3,297 | 5,999,079,531 | ✅ |
