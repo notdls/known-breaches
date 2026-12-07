@@ -348,12 +348,95 @@ def scrape_9ghz(session=generate_requests_session()):
     return breaches
 
 
+def parse_databreach_feed(body):
+    """Read the public breach-list metadata from React Router's reference table."""
+    table = json.loads(body)
+    if not isinstance(table, list) or not table:
+        raise ValueError("DataBreach.com returned an invalid reference table")
+
+    def resolve(index):
+        if type(index) is not int:
+            raise ValueError("DataBreach.com returned a non-integer reference")
+        if index in (-5, -7):  # turbo-stream null and undefined
+            return None
+        if not 0 <= index < len(table):
+            raise ValueError("DataBreach.com returned an invalid reference index")
+        return table[index]
+
+    def object_fields(index):
+        node = resolve(index)
+        if not isinstance(node, dict):
+            raise ValueError("DataBreach.com returned an invalid object")
+        fields = {}
+        for key, value in node.items():
+            if not key.startswith("_") or not key[1:].isascii() or not key[1:].isdecimal():
+                raise ValueError("DataBreach.com returned an invalid object key")
+            name = resolve(int(key[1:]))
+            if not isinstance(name, str):
+                raise ValueError("DataBreach.com returned an invalid field name")
+            fields[name] = value
+        return fields
+
+    try:
+        route = object_fields(object_fields(0)["routes/breach/index"])
+        entries = resolve(object_fields(route["data"])["breaches"])
+    except KeyError as exc:
+        raise ValueError("DataBreach.com response did not contain the breach list") from exc
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("DataBreach.com returned an empty or invalid breach list")
+
+    breaches = []
+    for number, reference in enumerate(entries, start=1):
+        try:
+            fields = object_fields(reference)
+            name = resolve(fields["label"])
+            record_count = resolve(fields["parsed_rows"])
+            breach_date = resolve(fields.get("attack_date", -7))
+            index_date = resolve(fields.get("upload_date", -7))
+            unverified = resolve(fields.get("unverified", -7))
+            group = resolve(fields.get("ransomware_group", -7))
+            if (not isinstance(name, str) or not name.strip()
+                    or type(record_count) is not int or record_count < 0
+                    or any(value is not None and not isinstance(value, str)
+                           for value in (breach_date, index_date, group))
+                    or (unverified is not None and type(unverified) is not bool)):
+                raise ValueError("unexpected metadata type")
+        except (KeyError, ValueError) as exc:
+            raise ValueError(f"DataBreach.com returned an invalid breach at row {number}") from exc
+        notes = []
+        if group and group.strip() and group.strip().casefold() != "unknown":
+            notes.append(f"Ransomware group: {group.strip()}")
+        if unverified:
+            notes.append("Marked unverified by DataBreach.com")
+        breaches.append({
+            "dump_name": name.strip(),
+            "breach_date": breach_date,
+            "index_date": index_date,
+            "record_count": record_count,
+            "info": "; ".join(notes),
+            "source": "DataBreach.com",
+        })
+    return breaches
+
+
+def scrape_databreach(session=generate_requests_session()):
+    response = session.get("https://databreach.com/breach.data", timeout=REQUEST_TIMEOUT)
+    if response.status_code != 200:
+        raise RuntimeError(f"DataBreach.com returned HTTP {response.status_code}")
+    return parse_databreach_feed(response.text)
+
+
 SCRAPE_TARGETS = {
     "breachdirectory": {
         "scraper": scrape_breachdirectory,
         "filename": "BreachDirectory",
         "fieldnames": ["dump_name", "breach_date", "record_count", "source"],
         "requires": "FLARESOLVERR_URL",
+    },
+    "databreach": {
+        "scraper": scrape_databreach,
+        "filename": "DataBreach.com",
+        "fieldnames": ["dump_name", "breach_date", "index_date", "record_count", "info", "source"],
     },
     "leakcheck": {
         "scraper": scrape_leakcheck,
