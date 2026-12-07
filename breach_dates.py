@@ -32,6 +32,8 @@ def interval(year, month=None, day=None):
 
 
 def parse_date(value, provider, kind):
+    # XposedOrNot encodes breach months as midnight on the first day.
+    month_precision = kind == "publication" or (provider == "XposedOrNot" and kind == "breach")
     if match := re.fullmatch(r"(\d{4})\s*[-–]\s*(\d{4})", value):
         first, last = map(int, match.groups())
         if first <= last:
@@ -42,7 +44,7 @@ def parse_date(value, provider, kind):
     if re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})?", value):
         parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
         # Preserve the calendar date stated by the provider.
-        day = None if kind == "publication" else parsed.day
+        day = None if month_precision else parsed.day
         return interval(parsed.year, parsed.month, day)
 
     if match := re.fullmatch(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", value):
@@ -51,7 +53,7 @@ def parse_date(value, provider, kind):
             month, day = month or None, day or None
             if month is None and day is not None:
                 return None
-        if kind == "publication":
+        if month_precision:
             if day is not None:
                 date(year, month, day)
             day = None

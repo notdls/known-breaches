@@ -426,6 +426,59 @@ def scrape_databreach(session=generate_requests_session()):
     return parse_databreach_feed(response.text)
 
 
+def scrape_xposedornot(session=generate_requests_session()):
+    """Read the public XposedOrNot breach catalog."""
+    response = session.get("https://api.xposedornot.com/v1/breaches", timeout=REQUEST_TIMEOUT)
+    if response.status_code != 200:
+        raise RuntimeError(f"XposedOrNot returned HTTP {response.status_code}")
+    payload = response.json()
+    if not isinstance(payload, dict) or payload.get("status") != "success":
+        raise ValueError("XposedOrNot returned an unsuccessful catalog response")
+    entries = payload.get("exposedBreaches")
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("XposedOrNot returned an empty or invalid breach list")
+
+    breaches = []
+    for number, entry in enumerate(entries, start=1):
+        if not isinstance(entry, dict):
+            raise ValueError(f"XposedOrNot returned an invalid breach at row {number}")
+        name = entry.get("breachID")
+        count = entry.get("exposedRecords")
+        breach_date = entry.get("breachedDate")
+        index_date = entry.get("addedDate")
+        domain = entry.get("domain")
+        category = entry.get("breachType")
+        exposed_data = entry.get("exposedData", [])
+        verified = entry.get("verified")
+        if (not isinstance(name, str) or not name.strip()
+                or type(count) is not int or count < 0
+                or any(value is not None and not isinstance(value, str)
+                       for value in (breach_date, index_date, domain, category))
+                or not isinstance(exposed_data, list)
+                or any(not isinstance(value, str) for value in exposed_data)
+                or (verified is not None and type(verified) is not bool)):
+            raise ValueError(f"XposedOrNot returned invalid breach metadata at row {number}")
+
+        notes = []
+        if domain:
+            notes.append(f"Domain: {domain}")
+        if category:
+            notes.append(f"Type: {category}")
+        if exposed_data:
+            notes.append(f"Exposed data: {', '.join(exposed_data)}")
+        if verified is False:
+            notes.append("Marked unverified by XposedOrNot")
+        breaches.append({
+            "dump_name": name.strip(),
+            "breach_date": breach_date,
+            "index_date": index_date,
+            "record_count": count,
+            "info": "; ".join(notes),
+            "source": "XposedOrNot",
+        })
+    return breaches
+
+
 SCRAPE_TARGETS = {
     "breachdirectory": {
         "scraper": scrape_breachdirectory,
@@ -480,6 +533,11 @@ SCRAPE_TARGETS = {
         "scraper": scrape_leaklookup,
         "filename": "Leak-Lookup",
         "fieldnames": ["dump_name", "record_count", "index_date", "source"],
+    },
+    "xposedornot": {
+        "scraper": scrape_xposedornot,
+        "filename": "XposedOrNot",
+        "fieldnames": ["dump_name", "breach_date", "index_date", "record_count", "info", "source"],
     },
 }
 

@@ -14,6 +14,7 @@ A compliation of breach information gathered from data aggregators, breach looku
 | LeakCheck.io | 1,475 | 7,151,089,374 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
 | ScatteredSecrets | 5,126 | Unavailable | ✅ |
+| XposedOrNot | 804 | 11,729,243,980 | ✅ |
 | BreachAware | 3,685 | 6,117,426,271 | ❌ |
 | BreachForums_Official_Index | 1,006 | 16,041,441,468 | ❌ |
 | BreachForums_Unofficial_Index | 184 | 1,335,823,055 | ❌ |
