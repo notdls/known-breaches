@@ -4,14 +4,14 @@ A compliation of breach information gathered from data aggregators, breach looku
 ## Indexed Services
 | Service Name | Breach Count | Total Records | Automatic Updates |
 | ------------ | ------------ | ------------- |        :--:       |
-| 9Ghz | 1,148 | 39,481,184,382 | ✅ |
+| 9Ghz | 1,272 | 40,104,598,425 | ✅ |
 | BreachDirectory | 4,437 | 27,978,047,211 | ✅ |
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
-| Hashmob | 3,263 | 5,998,835,415 | ✅ |
+| Hashmob | 3,297 | 5,999,079,531 | ✅ |
 | HaveIBeenPwned | 1,059 | 17,866,425,250 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
-| LeakCheck.io | 1,470 | 7,146,310,905 | ✅ |
-| Leaked.Domains | 312 | Unavailable | ✅ |
+| LeakCheck.io | 1,475 | 7,151,089,374 | ✅ |
+| Leaked.Domains | 316 | Unavailable | ✅ |
 | ScatteredSecrets | 5,126 | Unavailable | ✅ |
 | BreachAware | 3,685 | 6,117,426,271 | ❌ |
 | BreachForums_Official_Index | 1,006 | 16,041,441,468 | ❌ |

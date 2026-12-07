@@ -1,4 +1,38 @@
 dump_name,breach_date,record_count,source,info
+hydraulik-store.de [Wordpress-bcrypt],,288,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+hydraulik-store.de [WordPress],,621,Hashmob,phpass
+hebammen-testen.de [Wordpress-bcrypt],,3577,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+hebammen-testen.de [WordPress],,7566,Hashmob,phpass
+headwear-shop.de [Wordpress-bcrypt],,639,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+headwear-shop.de [WordPress],,1587,Hashmob,phpass
+hans-karrer.de [Wordpress-bcrypt],,797,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+hans-karrer.de [WordPress],,907,Hashmob,phpass
+forum.gg.pl [vBulletin],,6376,Hashmob,vBulletin < v3.8.5
+forum.gg.pl [Argon2],,1211,Hashmob,Argon2
+filmskimaraton.com [vBulletin],,47304,Hashmob,vBulletin >= v3.8.5
+filmskimaraton.com [Argon2],,705,Hashmob,Argon2
+ernaehrungs-umschau.de [Wordpress-bcrypt],,6158,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+entspannungs-shop.de [Wordpress-bcrypt],,1675,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+entspannungs-shop.de [WordPress],,912,Hashmob,phpass
+dynamomitglieder.de [vBulletin],,9626,Hashmob,vBulletin >= v3.8.5
+dynamomitglieder.de [Argon2],,1508,Hashmob,Argon2
+diboo.de [WordPress],,209,Hashmob,phpass
+diboo.de [WordPress-bcrypt],,1810,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+dgm-forum.org [vBulletin],,12011,Hashmob,vBulletin < v3.8.5
+dgm-forum.org [bcrypt],,4107,Hashmob,bcrypt(md5($pass))
+dgm-forum.org [Argon2],,3877,Hashmob,Argon2
+chocolate-valley.de [WordPress],,1173,Hashmob,phpass
+chocolate-valley.de [WordPress-bcrypt],,292,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+macubez.de [WordPress],,93382,Hashmob,phpass
+macubez.de [WordPress-bcrypt],,2236,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+chicago5thgen.com [vBulletin],,1142,Hashmob,vBulletin < v3.8.5
+chicago5thgen.com [Argon2],,909,Hashmob,Argon2
+beta.barcawelt.de [WordPress],,4925,Hashmob,phpass
+beta.barcawelt.de [WordPress-bcrypt],,1053,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+akademie.staatsanzeiger.de [WordPress],,9937,Hashmob,phpass
+akademie.staatsanzeiger.de [WordPress-bcrypt],,2003,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+Aquafun.mafis-digital.de,,3908,Hashmob,phpass
+Aquafun.mafis-digital.de [Wordpress-bcrypt],,9685,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 izgodni.bg_sha1,,145976,Hashmob,SHA1
 infomaxparis.com [prestashop],,72927,Hashmob,MD5
 infomaxparis.com [bcrypt],,167367,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -84,7 +118,7 @@ Vettemods.com [phpass],,19031,Hashmob,phpass
 Ulektzcampus.com [md5],,305403,Hashmob,MD5
 UK-Exhibitionist.com [Vbulletin],,169285,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 UFCFightClub.com [md5],,175420,Hashmob,vBulletin < v3.8.5
-Torontogolfnuts.com [bcrypt],,11104,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Torontogolfnuts.com [bcrypt],,11104,Hashmob,bcrypt(md5($pass))
 Torontogolfnuts.com [Vbulletin],,41360,Hashmob,vBulletin < v3.8.5
 Torogames.es [Vbulletin],,97845,Hashmob,md5(md5($salt).md5(md5($pass)))
 Theopportunityhub.uk [phpass],,8998,Hashmob,phpass
@@ -103,7 +137,7 @@ Royalwholesalecandy.com [sha256],,27736,Hashmob,sha256($salt.$pass)
 Royalwholesalecandy.com [md5],,11979,Hashmob,md5($salt.$pass)
 Rosaceagroup.org [Vbulletin],,42521,Hashmob,vBulletin < v3.8.5
 Rivercomics.com [bcrypt],,15390,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Ridgitforums.com [bcrypt],,12878,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Ridgitforums.com [bcrypt],,12878,Hashmob,bcrypt(md5($pass))
 Ibeton.davidculie.fr [prestashop],,14401,Hashmob,MD5
 Ibeton.davidculie.fr [bcrypt],,2625,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Hwesta.eu [prestashop],,47255,Hashmob,MD5
@@ -124,7 +158,7 @@ Haijiao.com [bcrypt],,15760041,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Rctankwarfare.co.uk [phpass],,7575,Hashmob,phpass
 Ratakan.com [md5],,16399,Hashmob,MD5
 Pornboard.net [Vbulletin],,24031,Hashmob,vBulletin >= v3.8.5
-Popreach.com [bcrypt],,13136,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Popreach.com [bcrypt],,13136,Hashmob,bcrypt(md5($pass))
 Popreach.com [Vbulletin],,2246,Hashmob,vBulletin < v3.8.5
 Pokermagia.com [phpass],,641482,Hashmob,phpass
 Pokermagia.com [md5],,23851,Hashmob,vBulletin < v3.8.5
@@ -189,7 +223,7 @@ Gloryofgods.com [md5],,56905,Hashmob,MD5
 Getpaidto.com [Vbulletin],,92806,Hashmob,vBulletin >= v3.8.5
 Gchangetout.com [phpass],,177310,Hashmob,phpass
 Gataweb.com [md5],,24500,Hashmob,MD5
-Gamekiss.com [bcrypt],,8760,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Gamekiss.com [bcrypt],,8760,Hashmob,bcrypt(md5($pass))
 Freeuseporn.com [md5],,30672,Hashmob,MD5
 Freehostforum.com [bcrypt],,4605,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Freehostforum.com [Vbulletin],,91402,Hashmob,vBulletin < v3.8.5
@@ -300,9 +334,9 @@ Forums.idcgames.com [bcrypt],,60066,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Forums.fingergames.me [md5],,13060,Hashmob,vBulletin < v3.8.5
 Forums.doublefuns.com [md5],,33299,Hashmob,vBulletin < v3.8.5
 Forum.play-il.co.il [vbulletin],,16903,Hashmob,vBulletin >= v3.8.5
-Forum.play-il.co.il [bcrypt],,4713,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Forum.play-il.co.il [bcrypt],,4713,Hashmob,bcrypt(md5($pass))
 Forum.esignal.com [vbulletin],,3992,Hashmob,vBulletin < v3.8.5
-Forum.esignal.com [bcrypt],,9273,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Forum.esignal.com [bcrypt],,9273,Hashmob,bcrypt(md5($pass))
 Edmunds.com [Unknown],,80727,Hashmob,SHA1
 DojoApp.com [md5],,42697,Hashmob,MD5
 Computerowiec.com.pl [prestashop],,1607,Hashmob,PrestaShop
@@ -639,7 +673,7 @@ Verygames.com [bcrypt],,747,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Unix.com,,158569,Hashmob,vBulletin < v3.8.5
 Thesedayscontinue.org,,331917,Hashmob,vBulletin < v3.8.5
 Skotos.net,,130327,Hashmob,vBulletin < v3.8.5
-Skotos.net [bcrypt],,5737,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Skotos.net [bcrypt],,5737,Hashmob,bcrypt(md5($pass))
 Sitcomsonline.com,,42960,Hashmob,vBulletin < v3.8.5
 SchenkYou.com,,236926,Hashmob,sha256($salt.$pass)
 Raffaello-Network,,827801,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -651,7 +685,7 @@ Narutorp.net,,98998,Hashmob,vBulletin < v3.8.5
 Multibux.org,,32244,Hashmob,vBulletin < v3.8.5
 Masterforex-v.org,,166699,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Lifeofpix.com,,175857,Hashmob,phpass
-Killbillet.com [bcrypt],,33468,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Killbillet.com [bcrypt],,33468,Hashmob,bcrypt(md5($pass))
 Killbillet.com,,78297,Hashmob,vBulletin >= v3.8.5
 Goninja.de,,161149,Hashmob,vBulletin < v3.8.5
 Gamershood.com [bcrypt],,111,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -665,19 +699,19 @@ Ecb.co.uk,,28328,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ecb.co.uk [md5],,14069,Hashmob,MD5
 Darkwindforums.com,,112923,Hashmob,MD5
 Czforito.com,,57846,Hashmob,vBulletin < v3.8.5
-Czforito.com [bcrypt],,27085,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Czforito.com [bcrypt],,27085,Hashmob,bcrypt(md5($pass))
 Cpokemon.com [vbulletin],,71371,Hashmob,vBulletin >= v3.8.5
-Cpokemon.com [bcrypt],,220,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Cpokemon.com [bcrypt],,220,Hashmob,bcrypt(md5($pass))
 Cosforums.com,,101009,Hashmob,vBulletin < v3.8.5
 Comunidadzero.com,,57838,Hashmob,vBulletin < v3.8.5
-Comunidadzero.com [bcrypt],,27105,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Comunidadzero.com [bcrypt],,27105,Hashmob,bcrypt(md5($pass))
 Bleutorch.com,,363081,Hashmob,SHA1
 AlpineReplay.com,,632158,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Monstercars.nl,,17902,Hashmob,"osCommerce, xt:Commerce"
 Tappware.com,,779,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 PurePC.pl,,124310,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Aussiearcade.com,,18975,Hashmob,vBulletin >= v3.8.5
-Aussiearcade.com [bcrypt],,652,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Aussiearcade.com [bcrypt],,652,Hashmob,bcrypt(md5($pass))
 LupaWorld.com,,523869,Hashmob,vBulletin < v3.8.5
 umebluje.pl [prestashop],,9708,Hashmob,PrestaShop
 umebluje.pl [bcrypt],,45131,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -686,9 +720,9 @@ SilabGarza.com,,113488,Hashmob,vBulletin >= v3.8.5
 RoninArmy.com,,7386,Hashmob,phpass
 Nexva.com,,55623,Hashmob,MD5
 MussleGurus.com [drupal],,36827,Hashmob,Drupal7
-MussleGurus.com [bcrypt],,2664,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+MussleGurus.com [bcrypt],,2664,Hashmob,bcrypt(md5($pass))
 Miva.com,,30168,Hashmob,vBulletin < v3.8.5
-Miva.com [bcrypt],,2637,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Miva.com [bcrypt],,2637,Hashmob,bcrypt(md5($pass))
 ComicbookResources.com,,65197,Hashmob,vBulletin >= v3.8.5
 CanadianProtein.com,,37924,Hashmob,sha1($salt.$pass)
 Brianbanebbs.com,,321742,Hashmob,vBulletin < v3.8.5
@@ -727,7 +761,7 @@ RealDudesInc.com,,101872,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 MMGfusion.com [olsnewprod],,10738,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 KitchenPal.com,,146428,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HLTV.org [bcrypt],,248913,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HLTV.org [GoRainbowThis],,319875,Hashmob,md5(md5($plain).md5($plain).md5($plain).md5($plain).$salt)
+HLTV.org [GoRainbowThis],,319875,Hashmob,(unsupported) md5(md5($plain).md5($plain).md5($plain).md5($plain).$salt)
 Goku.watch,,87854,Hashmob,SHA1
 Goku.watch [bcrypt],,15885,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Globaldtt.com,,300863,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -735,7 +769,7 @@ DriveSure customers,,93062,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Detskazidle.com,,104091,Hashmob,MD5
 DentalInsider.com,,90939,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 ClashOfOlympus.com,,1225793,Hashmob,MD5
-ChronOfHorse.com [25600],,36900,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+ChronOfHorse.com [25600],,36900,Hashmob,bcrypt(md5($pass))
 ChronOfHorse.com [2711],,22205,Hashmob,vBulletin >= v3.8.5
 ChronOfHorse.com [2611],,27157,Hashmob,vBulletin < v3.8.5
 ChiefTalk.com [2711],,7286,Hashmob,vBulletin >= v3.8.5
@@ -758,14 +792,14 @@ UKScrappers.com,,50438,Hashmob,vBulletin < v3.8.5
 Tendenz.bg,,45671,Hashmob,"osCommerce, xt:Commerce"
 GamingMonk.com,,609360,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fantamatic.com,,57420,Hashmob,MD5
-Doomworld.com,,26497,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Doomworld.com,,26497,Hashmob,bcrypt(md5($pass))
 Abandonia.com [2022],,919823,Hashmob,vBulletin < v3.8.5
 Ankaradil.com,,42018,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ankaradil.com [presta],,9224,Hashmob,PrestaShop
-Xiledgaming.com,,4964,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Xiledgaming.com,,4964,Hashmob,bcrypt(md5($pass))
 Xiledgaming.com [VB],,108518,Hashmob,vBulletin >= v3.8.5
 Meetmindful.com,,1395741,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Descomplica.com (PBKDF2),,4621310,Hashmob,False
+Descomplica.com (PBKDF2),,4621310,Hashmob,(unsupported) PBKDF2-HMAC-SHA1
 Ancient-forums.com,,69268,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Advkino.ru,,19793,Hashmob,Drupal7
 Justiva.ru,,120992,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -777,7 +811,7 @@ Have I been Pwned V8.12 (Delta V8.4) (SHA1),,778688,Hashmob,SHA1
 Gixen.com,,226382,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 RuneVillage.com,,40665,Hashmob,phpass
 Realcoding.net,,86983,Hashmob,MD5
-Overclockzone.com [bcrypt],,23082,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+Overclockzone.com [bcrypt],,23082,Hashmob,bcrypt(md5($pass))
 Overclockzone.com [VB],,652662,Hashmob,vBulletin >= v3.8.5
 MMO-Trick.com [VB],,98715,Hashmob,vBulletin < v3.8.5
 Live4fun.ru,,126727,Hashmob,MD5
@@ -794,7 +828,7 @@ Descomplica.com,,208608,Hashmob,SHA2-384
 Cigreviews.com,,113347,Hashmob,MD5
 Cigreviews.com [VB],,156155,Hashmob,vBulletin < v3.8.5
 Atmeltomo.com,,376899,Hashmob,MD5
-CapitalGames.com [bcrypt],,6262,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+CapitalGames.com [bcrypt],,6262,Hashmob,bcrypt(md5($pass))
 DanceSport.ru,,13490,Hashmob,vBulletin >= v3.8.5
 DCEmu.co.uk,,481162,Hashmob,vBulletin < v3.8.5
 Chronicle.com [sha512crypt],,13852,Hashmob,"sha512crypt $6$, SHA512 (Unix)"
@@ -872,7 +906,7 @@ allo-internet.ru,,110919,Hashmob,md5($salt.$pass)
 Katapult.com,,18253,Hashmob,Django (PBKDF2-SHA256)
 Youhack.ru,,27131,Hashmob,md5(md5($pass))
 Sythe.org,,403290,Hashmob,vBulletin < v3.8.5
-Ulmon.com,,1274383,Hashmob,bcrypt(sha1($pass)) / bcryptsha1
+Ulmon.com,,1274383,Hashmob,bcrypt(sha1($pass))
 toontownalleybanned,,70,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Verified.cash,,24812,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 lolzteam.ru,,21321,Hashmob,vBulletin >= v3.8.5
@@ -1651,7 +1685,7 @@ HO[774]__Pat-testing-course.com,,6349,Hashmob,vBulletin >= v3.8.5
 HO[773]__Outdoorseiten.net,,9643,Hashmob,vBulletin < v3.8.5
 HO[772]__Openraid.org,,455789,Hashmob,phpass
 HO[7725]__Poshmark.com,,32847285,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[7721]__Minted.com,,4339366,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[7721]__Minted.com,,4339366,Hashmob,bcrypt(md5($pass))
 HO[771]__Onverse.com,,300832,Hashmob,vBulletin < v3.8.5
 HO[7719]__Startribune.com,,1821572,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[769]__Ohnefreunde.de,,4195,Hashmob,vBulletin >= v3.8.5
@@ -2103,52 +2137,52 @@ HO[6766]__Swebike.se,,10499,Hashmob,"osCommerce, xt:Commerce"
 HO[6764]__Ungdomar.se,,48095,Hashmob,md5($salt.$pass)
 HO[675]__Crochetalk.com,,17343,Hashmob,vBulletin >= v3.8.5
 HO[6759]__Plusikassan.se,,45150,Hashmob,MD5
-HO[6750]__Texasfbt.com,,1201,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6750]__Texasfbt.com,,1201,Hashmob,bcrypt(md5($pass))
 HO[674]__Counterstrike.cn,,239397,Hashmob,MD5
-HO[6743]__Reboot.hr,,1220,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6741]__Poker.org,,1787,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6740]__Planetavelo.com,,1031,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6743]__Reboot.hr,,1220,Hashmob,bcrypt(md5($pass))
+HO[6741]__Poker.org,,1787,Hashmob,bcrypt(md5($pass))
+HO[6740]__Planetavelo.com,,1031,Hashmob,bcrypt(md5($pass))
 HO[673]__Corruptionx.com,,96397,Hashmob,vBulletin < v3.8.5
-HO[6739]__Parfumhobisi.com,,1371,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6737]__Onframing.com,,2390,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6735]__Oceangrownlounge.com,,8939,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6732]__Nihonto-yoroi.com,,2869,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6739]__Parfumhobisi.com,,1371,Hashmob,bcrypt(md5($pass))
+HO[6737]__Onframing.com,,2390,Hashmob,bcrypt(md5($pass))
+HO[6735]__Oceangrownlounge.com,,8939,Hashmob,bcrypt(md5($pass))
+HO[6732]__Nihonto-yoroi.com,,2869,Hashmob,bcrypt(md5($pass))
 HO[672]__Community.playkot.com,,13614,Hashmob,vBulletin >= v3.8.5
-HO[6728]__Muonline.ph,,2946,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6724]__Leforumdubowling.fr,,3192,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6722]__Info.xcoins.io,,2422,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6728]__Muonline.ph,,2946,Hashmob,bcrypt(md5($pass))
+HO[6724]__Leforumdubowling.fr,,3192,Hashmob,bcrypt(md5($pass))
+HO[6722]__Info.xcoins.io,,2422,Hashmob,bcrypt(md5($pass))
 HO[671]__Community.inin.com,,4650,Hashmob,vBulletin >= v3.8.5
-HO[6717]__Gravsportsice.com,,2324,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6714]__Fstormrender.ru,,1802,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6713]__Fpvsea.com,,1607,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6711]__Forumsms.com,,1125,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6717]__Gravsportsice.com,,2324,Hashmob,bcrypt(md5($pass))
+HO[6714]__Fstormrender.ru,,1802,Hashmob,bcrypt(md5($pass))
+HO[6713]__Fpvsea.com,,1607,Hashmob,bcrypt(md5($pass))
+HO[6711]__Forumsms.com,,1125,Hashmob,bcrypt(md5($pass))
 HO[670]__Community.freebord.com,,3028,Hashmob,vBulletin >= v3.8.5
-HO[6706]__Forums.canadamotoguide.com,,9062,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6704]__Forums.avaloniaonline.com,,2004,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6703]__Forum.wearerealitygames.com,,5757,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6701]__Forum.ukcen.com,,4517,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6706]__Forums.canadamotoguide.com,,9062,Hashmob,bcrypt(md5($pass))
+HO[6704]__Forums.avaloniaonline.com,,2004,Hashmob,bcrypt(md5($pass))
+HO[6703]__Forum.wearerealitygames.com,,5757,Hashmob,bcrypt(md5($pass))
+HO[6701]__Forum.ukcen.com,,4517,Hashmob,bcrypt(md5($pass))
 HO[66]__Xsplit,,2220701,Hashmob,SHA1
 HO[669]__Comicbookdb.com,,52617,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[6699]__Forum.thejeansblog.com,,2421,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6699]__Forum.thejeansblog.com,,2421,Hashmob,bcrypt(md5($pass))
 HO[6698]__Forum.texyon.com,,5216,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[6695]__Forum.scalesoaring.com,,1461,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6695]__Forum.scalesoaring.com,,1461,Hashmob,bcrypt(md5($pass))
 HO[6693]__Forum.priston.com.br,,7565,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[6690]__Forum.mirchronichles.com,,2102,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6688]__Forum.in-win.com,,5333,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6687]__Forum.homag.com,,1859,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6685]__Forum.espocrm.com,,4315,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6680]__Fin-gate.com,,2705,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6690]__Forum.mirchronichles.com,,2102,Hashmob,bcrypt(md5($pass))
+HO[6688]__Forum.in-win.com,,5333,Hashmob,bcrypt(md5($pass))
+HO[6687]__Forum.homag.com,,1859,Hashmob,bcrypt(md5($pass))
+HO[6685]__Forum.espocrm.com,,4315,Hashmob,bcrypt(md5($pass))
+HO[6680]__Fin-gate.com,,2705,Hashmob,bcrypt(md5($pass))
 HO[667]__Coffeeforums.com,,19200,Hashmob,vBulletin < v3.8.5
-HO[6679]__Eurogirlsforum.com,,4668,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6674]__Disaster.com,,1289,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6671]__Deadhook.com,,1395,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6679]__Eurogirlsforum.com,,4668,Hashmob,bcrypt(md5($pass))
+HO[6674]__Disaster.com,,1289,Hashmob,bcrypt(md5($pass))
+HO[6671]__Deadhook.com,,1395,Hashmob,bcrypt(md5($pass))
 HO[666]__Casial.net,,2415,Hashmob,vBulletin < v3.8.5
 HO[665]__Cashisonline.com,,12379,Hashmob,vBulletin >= v3.8.5
-HO[6659]__Chatandhookup.com,,728,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6658]__Chat2flirt.com,,1007,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6657]__Catfishconservationgroup.co.uk,,1359,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6655]__Canoetripping.net,,1122,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[6653]__Bakerro.com,,8880,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[6659]__Chatandhookup.com,,728,Hashmob,bcrypt(md5($pass))
+HO[6658]__Chat2flirt.com,,1007,Hashmob,bcrypt(md5($pass))
+HO[6657]__Catfishconservationgroup.co.uk,,1359,Hashmob,bcrypt(md5($pass))
+HO[6655]__Canoetripping.net,,1122,Hashmob,bcrypt(md5($pass))
+HO[6653]__Bakerro.com,,8880,Hashmob,bcrypt(md5($pass))
 HO[6643]__Travelnews.lv,,623,Hashmob,MD5
 HO[6642]__Squealer-rocks.de,,869,Hashmob,MD5
 HO[6641]__Billemmott.com,,966,Hashmob,MD5
@@ -2506,19 +2540,19 @@ HO[558]__Dailymotion,,16121323,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[5581]__Scamxposer.com,,263459,Hashmob,phpass
 HO[557]__8Tracks.com,,17971652,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
 HO[556]__WeHeartIt.com,,1296883,Hashmob,MD5
-HO[5506]__Forums.buckeyefirearms.org,,11255,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5502]__Khelokricket.com.pk,,12694,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5500]__Electricbike.com,,12913,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[5506]__Forums.buckeyefirearms.org,,11255,Hashmob,bcrypt(md5($pass))
+HO[5502]__Khelokricket.com.pk,,12694,Hashmob,bcrypt(md5($pass))
+HO[5500]__Electricbike.com,,12913,Hashmob,bcrypt(md5($pass))
 HO[54]__Bullchaonline.com,,1030,Hashmob,MD5
-HO[5476]__Packagingfloor.com,,20886,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5469]__Forum.dragonnest.com,,27113,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5462]__Forum.t-tapp.com,,31632,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5449]__Highcountry4wheelers.com,,46630,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5447]__Fybforum.co.uk,,50557,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5442]__Thechinforum.com,,58095,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5440]__Forum.learncima.com,,62522,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[543]__Edmodo.com,,74575953,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[5438]__Forum.dex-rpg.com,,67629,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[5476]__Packagingfloor.com,,20886,Hashmob,bcrypt(md5($pass))
+HO[5469]__Forum.dragonnest.com,,27113,Hashmob,bcrypt(md5($pass))
+HO[5462]__Forum.t-tapp.com,,31632,Hashmob,bcrypt(md5($pass))
+HO[5449]__Highcountry4wheelers.com,,46630,Hashmob,bcrypt(md5($pass))
+HO[5447]__Fybforum.co.uk,,50557,Hashmob,bcrypt(md5($pass))
+HO[5442]__Thechinforum.com,,58095,Hashmob,bcrypt(md5($pass))
+HO[5440]__Forum.learncima.com,,62522,Hashmob,bcrypt(md5($pass))
+HO[543]__Edmodo.com,,74575953,Hashmob,bcrypt(md5($pass))
+HO[5438]__Forum.dex-rpg.com,,67629,Hashmob,bcrypt(md5($pass))
 HO[5428]__Forum.cabaleu.playthisgame.com,,106091,Hashmob,vBulletin >= v3.8.5
 HO[53]__Madword.co.uk,,1029,Hashmob,MD5
 HO[5389]__Animegame.me,,1220547,Hashmob,vBulletin < v3.8.5
@@ -2682,17 +2716,17 @@ HO[3866]__Liancaijing.com,,1130031,Hashmob,phpass
 HO[3865]__Survivaldub.com,,140590,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[3859]__Forum.marksdailyapple.com,,222545,Hashmob,vBulletin >= v3.8.5
 HO[3854]__Alshref.com,,891066,Hashmob,vBulletin < v3.8.5
-HO[3853]__Zooville.org,,69984,Hashmob,bcrypt(md5($pass)) / bcryptmd5
-HO[3852]__Flirtsexchat.com,,3181,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[3853]__Zooville.org,,69984,Hashmob,bcrypt(md5($pass))
+HO[3852]__Flirtsexchat.com,,3181,Hashmob,bcrypt(md5($pass))
 HO[3848]__Autohotkey.com,,26629,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[3847]__Hydrogenplatform.com,,40920,Hashmob,SHA2-512
 HO[3846]__Planetcalypsoforum.com,,47892,Hashmob,vBulletin < v3.8.5
 HO[3845]__Shadowcraft.ru,,4628,Hashmob,md5(md5($pass))
 HO[37]__Ohmedia.my,,51381,Hashmob,SHA1
 HO[36]__Punto.pe,,110668,Hashmob,SHA1
-HO[3685]__Forum.musicoff.com,,63037,Hashmob,bcrypt(md5($pass)) / bcryptmd5
+HO[3685]__Forum.musicoff.com,,63037,Hashmob,bcrypt(md5($pass))
 HO[35]__Zoosk.com,,29013018,Hashmob,MD5
-HO[3515]__Luminpdf.com,,118748,Hashmob,bcrypt(sha256($pass)) / bcryptsha256
+HO[3515]__Luminpdf.com,,118748,Hashmob,bcrypt(sha256($pass))
 HO[34]__TomSawyer.com,,12257,Hashmob,MD5
 HO[3414]__Blackspigot.com,,181002,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[33]__Renault.com.ar,,37334,Hashmob,SHA1
