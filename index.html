@@ -78,16 +78,26 @@
             </ul>
             <hr>
             <h4>Breach Search</h4>
+            <form id="date-filters" hidden>
+                <label for="date-kind">Date type</label>
+                <select id="date-kind">
+                    <option value="breach">Breach date</option>
+                    <option value="index">Index date</option>
+                    <option value="publication">Publication date</option>
+                </select>
+                <label for="date-from">From</label>
+                <input id="date-from" type="text" placeholder="YYYY-MM-DD" aria-describedby="date-filter-help">
+                <label for="date-to">To</label>
+                <input id="date-to" type="text" placeholder="YYYY-MM-DD" aria-describedby="date-filter-help">
+                <button type="submit">Apply</button>
+                <p id="date-filter-help">Use a year, year and month, or full date. Approximate dates match if their range overlaps.</p>
+                <p id="date-filter-status" role="status"></p>
+            </form>
             <div id="breach_div">
                 <p>Loading breaches...</p>
                 <img src="loading.gif" id="loading_img" style="display:block;margin-left:auto;margin-right:auto;">
             </div>
             <hr>
         </div>
-        <script>
-            $(document).ready( function () {
-                $('#breach_table').dataTable();
-            });
-        </script>
     </body>
 </html>

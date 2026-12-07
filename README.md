@@ -52,7 +52,8 @@ If you would like to run this yourself, the scraper now requires two things to r
 
 These values are expected to be passed as environment variables (`FLARESOLVERR_URL` and `HASHMOB_API_KEY`).
 
-It is possible to run the script without them, but the generated datasets will be missing several live sources.
+It is possible to run the script without them. The combined dataset uses the
+latest saved snapshot for each provider.
 
 To run the script, you simply need to run the following command. This will reach out to all of the live providers, and update their datasets as well as regenerate the combined dataset.
 
@@ -69,8 +70,19 @@ $ python3 scraper.py --target 9ghz
 
 Run `python3 scraper.py --help` to see all available targets.
 
+To rebuild the combined dataset and log date coverage using the saved provider
+files, run `python3 scraper.py --rebuild-only`.
+
 ### Viewing the datasets
 A very simple static site is provided within this repository, you can simply drag and drop, clone or copy this repository to a webserver and it should work fine, alternatively, you can also run a simple python webserver by running `python3 -m http.server` and viewing the site on `http://localhost:8000`, or view the public instance [here](https://breaches.dls.sh/).
 
-## TODO
- - Normalize breach dates
+The search page filters by breach, index or publication date. The From and To
+fields accept `YYYY`, `YYYY-MM` or `YYYY-MM-DD`, and match any date range that
+overlaps them. Rows without a usable date of the selected type are excluded
+when a date bound is set.
+
+In `combined.json`, the original date fields are preserved. The optional
+`dates` object groups normalized dates by `breach`, `index` or `publication`.
+Each group contains an array of inclusive `start` and `end` ISO dates with
+`day`, `month`, `year` or `range` precision. Separate dates for one record
+are stored as separate intervals.

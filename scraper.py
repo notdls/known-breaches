@@ -1,5 +1,11 @@
 import argparse, requests, json, csv, os, traceback, logging, time
+from collections import Counter
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 from bs4 import BeautifulSoup
+from breach_dates import DATE_FIELDS, normalize_dates
 
 
 """
@@ -10,6 +16,11 @@ Scrapes in the indexed/available datasets from several data aggregators/indexers
 logging.getLogger("requests").setLevel(logging.WARNING)
 logging.getLogger("urllib3").setLevel(logging.WARNING)
 
+REQUEST_TIMEOUT = (10, 60)
+FLARESOLVERR_TIMEOUT = (10, 75)
+DEHASHED_MAX_ATTEMPTS = 3
+DEHASHED_MAX_RETRY_DELAY = 60
+
 def add_source(breaches, source):
     """
     Adds a source field to a list of breaches.
@@ -17,20 +28,6 @@ def add_source(breaches, source):
     for breach in breaches:
         breach["source"] = source
     return breaches
-
-def clean_json(breaches):
-    """
-    Cleans an array of json objects by stripping any key/value pairs where the key is not in the whitelist.
-    """
-    whitelist = ["dump_name","breach_date","record_count","info","index_date","description","source"]
-    clean_breaches = []
-    for breach in breaches:
-        clean_breach = {}
-        for key in breach.keys():
-            if key in whitelist:
-                clean_breach[key] = breach[key]
-        clean_breaches.append(clean_breach)
-    return clean_breaches
 
 def remove_non_digits(string):
     """
@@ -56,15 +53,27 @@ def get_via_flaresolverr(url, cookies_only=False):
         'url': url,
         'maxTimeout': 60000, # 60s
         'returnOnlyCookies': cookies_only
-    })
-    if resp.status_code == 200:
-        resp_json = resp.json()
-        if 'status' in resp_json:
-            if resp_json['status'] == 'ok' and 'solution' in resp_json:
-                if cookies_only:
-                    return resp_json['solution']['cookies'], resp_json['solution']['userAgent']
-                return resp_json['solution']['response']
-    return None
+    }, timeout=FLARESOLVERR_TIMEOUT)
+    if resp.status_code != 200:
+        raise RuntimeError(f"FlareSolverr returned HTTP {resp.status_code} for {url}")
+    payload = resp.json()
+    if not isinstance(payload, dict) or payload.get("status") != "ok":
+        raise RuntimeError(f"FlareSolverr reported a failed request for {url}")
+    solution = payload.get("solution")
+    if not isinstance(solution, dict):
+        raise RuntimeError(f"FlareSolverr returned no solution for {url}")
+    target_status = solution.get("status")
+    if target_status is not None and target_status != 200:
+        raise RuntimeError(f"FlareSolverr target returned HTTP {target_status} for {url}")
+    if cookies_only:
+        cookies, user_agent = solution.get("cookies"), solution.get("userAgent")
+        if not isinstance(cookies, list) or not user_agent:
+            raise RuntimeError(f"FlareSolverr returned incomplete cookies or user agent for {url}")
+        return cookies, user_agent
+    response = solution.get("response")
+    if not isinstance(response, str) or not response.strip():
+        raise RuntimeError(f"FlareSolverr returned an empty response for {url}")
+    return response
 
 def scrape_leaklookup(session=generate_requests_session()):
     """
@@ -72,7 +81,7 @@ def scrape_leaklookup(session=generate_requests_session()):
     """
     breaches = []
     url = "https://leak-lookup.com/breaches"
-    response = session.get(url)
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     if response.status_code == 200:
         soup = BeautifulSoup(response.text, 'html.parser')
         data_table = soup.find('table', {'id': 'datatables-indexed-breaches'})
@@ -104,7 +113,7 @@ def scrape_leaklookup(session=generate_requests_session()):
             breaches.append({"dump_name": dump_name, "record_count": record_count, "index_date": date, "source": "Leak-Lookup"})
         return breaches
     else:
-        return None
+        raise RuntimeError(f"Leak-Lookup returned HTTP {response.status_code}")
 
 def scrape_breachdirectory(session=generate_requests_session()):
     """
@@ -131,8 +140,7 @@ def scrape_breachdirectory(session=generate_requests_session()):
             breaches.append({"dump_name": dump_name, "breach_date": breach_date, "record_count": record_count, "source": "BreachDirectory"})
         return breaches
     else:
-        print(f"Received non-200 status code: {response.status_code}")
-        return None
+        raise RuntimeError(f"FlareSolverr returned no BreachDirectory page for {url}")
 
 def scrape_leakcheck(session=generate_requests_session()):
     """
@@ -156,8 +164,7 @@ def scrape_leakcheck(session=generate_requests_session()):
             breaches.append({"dump_name": dump_name, "breach_date": breach_date, "record_count": record_count, "source": "LeakCheck.io"})
         return breaches
     else:
-        print(f"Received non-200 status code: {response.status_code}")
-        return None
+        raise RuntimeError(f"FlareSolverr returned no LeakCheck page for {url}")
 
 def scrape_scatteredsecrets(session=generate_requests_session()):
     """
@@ -165,7 +172,7 @@ def scrape_scatteredsecrets(session=generate_requests_session()):
     """
     breaches = []
     url = "https://scatteredsecrets.com/"
-    response = session.get(url)
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     if response.status_code == 200:
         soup = BeautifulSoup(response.text, 'html.parser')
         data_table = soup.find('table', {'id': 'dumps_table'})
@@ -183,19 +190,19 @@ def scrape_scatteredsecrets(session=generate_requests_session()):
                 print(f"Error grabbing dump name: {entry}")
         return breaches
     else:
-        return None
+        raise RuntimeError(f"ScatteredSecrets returned HTTP {response.status_code}")
     
 def scrape_hashmob_official(session=generate_requests_session()):
     # Scrapes the "official" hashlists from the hashmob.net website.
     api_key = os.getenv('HASHMOB_API_KEY')
     url = "https://hashmob.net/api/v2/hashlist/official"
-    response = session.get(url, headers={'api-key':api_key})
+    response = session.get(url, headers={'api-key':api_key}, timeout=REQUEST_TIMEOUT)
     breaches = []
     if response.status_code == 200:
         for entry in response.json():
             breaches.append({'dump_name':entry['name'], 'info': entry['algorithm'], 'record_count': entry['total_hashes'], 'source':'Hashmob'})
         return breaches
-    return None
+    raise RuntimeError(f"Hashmob returned HTTP {response.status_code}")
 
 def scrape_hibp(session=generate_requests_session()):
     """
@@ -203,40 +210,60 @@ def scrape_hibp(session=generate_requests_session()):
     """
     breaches = []
     url = "https://haveibeenpwned.com/api/v3/breaches"
-    response = session.get(url)
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     if response.status_code == 200:
         data = response.json()
         for entry in data:
             breaches.append({"dump_name": entry['Name'], "record_count": entry['PwnCount'], "breach_date": entry['BreachDate'], "index_date": entry['AddedDate'], "description": entry['Description'], "info": entry['Description'], "source": "HaveIBeenPwned"})
         return breaches
     else:
-        return None
+        raise RuntimeError(f"HaveIBeenPwned returned HTTP {response.status_code}")
 
 
-def get_dehashed_page(session=generate_requests_session(), page=1, attempt=0):
-    MAX_ATTEMPTS = 3
+def dehashed_retry_delay(headers, attempt):
+    retry_after = headers.get("Retry-After", "").strip()
+    if retry_after.isascii() and retry_after.isdecimal():
+        return int(retry_after)
+    if retry_after:
+        try:
+            retry_at = parsedate_to_datetime(retry_after)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return max(0, (retry_at - datetime.now(timezone.utc)).total_seconds())
+        except (TypeError, ValueError, OverflowError):
+            pass
+    reset = headers.get("X-Ratelimit-Reset", "").strip()
+    if reset.isascii() and reset.isdecimal():
+        seconds = int(reset)
+        if seconds >= 1_000_000_000:
+            seconds = max(0, seconds - time.time())
+        return seconds
+    return 2 ** (attempt - 1)
+
+
+def get_dehashed_page(session=generate_requests_session(), page=1):
     url = f"https://web-api.dehashed.com/datawells?page={page}&sort=name-ASC&count=50"
-    response = session.get(url)
-    # print rate limit headers
-    if response.status_code == 200:
-        return response.json()
-    else:
-        # we are doing this single threaded, current rate limit is ~50 requests per 3 seconds - we should never hit this, but just in case.
-        if "X-Ratelimit-Remaining" in response.headers:
-            if response.headers["X-Ratelimit-Remaining"] == "0":
-                logging.error("Dehashed Rate limit exceeded")
-                # rate limit hit, lets wait until it resets
-                time.sleep(response.headers["X-Ratelimit-Reset"])
-                return get_dehashed_page(session, page)
-            else:
-                if attempt > MAX_ATTEMPTS:
-                    logging.error("Dehashed Rate limit exceeded, max attempts reached")
-                    return None
-                # unknown error, lets wait 10 seconds and try again
-                time.sleep(10)
-                return get_dehashed_page(session, page)
-        logging.error(f"Received non-200 status code: {response.status_code}")
-    return None
+    for attempt in range(1, DEHASHED_MAX_ATTEMPTS + 1):
+        try:
+            response = session.get(url, timeout=REQUEST_TIMEOUT)
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            reason = type(exc).__name__
+            headers = {}
+        else:
+            status = response.status_code
+            if status == 200:
+                return response.json()
+            reason = f"HTTP {status}"
+            headers = response.headers
+            if status != 429 and not 500 <= status < 600:
+                raise RuntimeError(f"Dehashed page {page} returned {reason}")
+        if attempt == DEHASHED_MAX_ATTEMPTS:
+            raise RuntimeError(f"Dehashed page {page} failed after {attempt} attempts ({reason})")
+        delay = dehashed_retry_delay(headers, attempt)
+        if delay > DEHASHED_MAX_RETRY_DELAY:
+            raise RuntimeError(f"Dehashed page {page} requested a retry in {delay:.0f}s ({reason})")
+        logging.warning("Dehashed page %d returned %s, retrying in %.1fs", page, reason, delay)
+        time.sleep(delay)
 
 def scrape_dehashed(session=generate_requests_session()):
     """
@@ -246,17 +273,16 @@ def scrape_dehashed(session=generate_requests_session()):
     page = 1
     while True:
         data = get_dehashed_page(session, page)
-        if data:
-            for entry in data['data_wells']:
-                breaches.append({"dump_name": entry['name'], "breach_date": entry['date'], "record_count": entry['records'], "info": entry['description'], "source": "Dehashed"})
-            if data['next_page'] == True:
-                page += 1
-            else:
-                break
-        else:
-            logging.error("No data returned from Dehashed")
-            break
-    return breaches
+        has_next = data.get("next_page") if isinstance(data, dict) else None
+        if (not isinstance(data, dict) or not isinstance(data.get("data_wells"), list)
+                or not data["data_wells"] or type(has_next) not in (bool, int)
+                or has_next not in (0, 1)):
+            raise RuntimeError(f"Dehashed page {page} returned missing or invalid pagination data")
+        for entry in data["data_wells"]:
+            breaches.append({"dump_name": entry["name"], "breach_date": entry["date"], "record_count": entry["records"], "info": entry["description"], "source": "Dehashed"})
+        if not has_next:
+            return breaches
+        page += 1
 
 def scrape_leaked_domains(session=generate_requests_session()):
     breaches = []
@@ -270,7 +296,7 @@ def scrape_leaked_domains(session=generate_requests_session()):
     # Update user-agent to match FlareSolverr's
     session.headers.update({"User-Agent":userAgent})
     # send request with new cookies
-    response = session.get(url, cookies=req_cookies)
+    response = session.get(url, cookies=req_cookies, timeout=REQUEST_TIMEOUT)
     if response.status_code == 200:
         soup = BeautifulSoup(response.text, 'html.parser')
         data_table = soup.find('table', {'id': 'leak_summery'})
@@ -286,8 +312,7 @@ def scrape_leaked_domains(session=generate_requests_session()):
                 breaches.append({"dump_name": dump_name, "breach_date": breach_date, "record_count": record_count, "info": info, "source": "Leaked.Domains"})
         return breaches
     else:
-        print(f"Received non-200 status code: {response.status_code}")
-        return None
+        raise RuntimeError(f"Leaked.Domains returned HTTP {response.status_code}")
 
 def scrape_9ghz(session=generate_requests_session()):
     """
@@ -296,7 +321,7 @@ def scrape_9ghz(session=generate_requests_session()):
     """
     breaches = []
     url = "https://9ghz.com/breach_list/"
-    response = session.get(url, timeout=60)
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     if response.status_code != 200:
         logging.error("9Ghz breach list returned HTTP %d", response.status_code)
         return None
@@ -376,8 +401,34 @@ SCRAPE_TARGETS = {
 }
 
 
-def scrape_single_target(target):
-    """Scrape and save one live source without rebuilding combined.json."""
+def save_snapshot(config, results, directory):
+    """Finish serializing both exports before replacing either live file."""
+    staged = []
+    try:
+        for extension in ("json", "csv"):
+            destination = directory / f"{config['filename']}.{extension}"
+            if destination.exists() and not destination.is_file():
+                raise ValueError(f"Snapshot destination is not a file: {destination}")
+            with NamedTemporaryFile(mode="w", encoding="utf-8", newline="", dir=directory,
+                                    prefix=f".{destination.name}-", delete=False) as temporary:
+                path = Path(temporary.name)
+                staged.append((path, destination))
+                if extension == "json":
+                    json.dump(results, temporary)
+                else:
+                    writer = csv.DictWriter(temporary, fieldnames=config["fieldnames"])
+                    writer.writeheader()
+                    writer.writerows(results)
+            path.chmod((destination.stat().st_mode & 0o777) if destination.exists() else 0o644)
+        for path, destination in staged:
+            path.replace(destination)
+    finally:
+        for path, _ in staged:
+            path.unlink(missing_ok=True)
+
+
+def scrape_single_target(target, directory=Path("datasets")):
+    """Scrape and save one live source."""
     config = SCRAPE_TARGETS[target]
     required_variable = config.get("requires")
     if required_variable and not os.getenv(required_variable):
@@ -385,34 +436,105 @@ def scrape_single_target(target):
             f"{target} requires the {required_variable} environment variable"
         )
 
-    logging.info("Scraping only target: %s", target)
+    logging.info("Scraping %s", config["filename"])
     results = config["scraper"]()
     if not results:
         raise RuntimeError(f"Scraping {target} returned no results")
 
-    output_base = os.path.join("datasets", config["filename"])
-    with open(f"{output_base}.json", "w") as f:
-        json.dump(results, f)
-    with open(f"{output_base}.csv", "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=config["fieldnames"])
-        writer.writeheader()
-        writer.writerows(results)
+    save_snapshot(config, results, directory)
+    logging.info("Saved %d breaches from %s", len(results), config["filename"])
 
-    logging.info(
-        "Successfully scraped %d breaches from %s; combined.json was not changed",
-        len(results),
-        target,
+
+def scrape_all(directory=Path("datasets")):
+    status = {"refreshed": [], "cached": [], "failed": [], "skipped": []}
+    for target, config in SCRAPE_TARGETS.items():
+        name = config["filename"]
+        required_variable = config.get("requires")
+        if required_variable and not os.getenv(required_variable):
+            status["skipped"].append(name)
+            logging.info("Skipping %s because %s is unset", name, required_variable)
+            continue
+        try:
+            scrape_single_target(target, directory)
+        except Exception as exc:
+            logging.error("%s refresh failed: %s", name, exc)
+            logging.debug("Provider failure traceback", exc_info=True)
+            snapshot = directory / f"{name}.json"
+            status["cached" if snapshot.is_file() else "failed"].append(name)
+        else:
+            status["refreshed"].append(name)
+
+    for outcome, names in status.items():
+        logging.info("Sources %s (%d): %s", outcome, len(names), ", ".join(names) or "none")
+    rebuild_combined(directory)
+    if not status["refreshed"] and (status["cached"] or status["failed"]):
+        logging.error("Every attempted provider refresh failed")
+        return 1
+    return 0
+
+def rebuild_combined(directory=Path("datasets")):
+    """Build the searchable export from the latest saved provider snapshots."""
+    output = directory / "combined.json"
+    live_names = [config["filename"] for config in SCRAPE_TARGETS.values()]
+    paths = sorted(
+        (path for path in directory.glob("*.json") if path != output),
+        key=lambda path: (live_names.index(path.stem) if path.stem in live_names
+                          else len(live_names), path.name),
     )
+    if not paths:
+        raise ValueError(f"No provider datasets found in {directory}")
+
+    fields = {"dump_name", "record_count", "info", "description", "source",
+              *DATE_FIELDS.values()}
+    count = 0
+    temporary_path = None
+    try:
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory,
+                                prefix=".combined-", delete=False) as temporary:
+            temporary_path = Path(temporary.name)
+            temporary.write("[")
+            for path in paths:
+                coverage = {kind: Counter() for kind in DATE_FIELDS}
+                with path.open(encoding="utf-8") as source_file:
+                    rows = json.load(source_file)
+                if not isinstance(rows, list):
+                    raise ValueError(f"Expected a list of records in {path}")
+                for row in rows:
+                    record = {key: value for key, value in row.items() if key in fields}
+                    if path.stem not in live_names or not record.get("source"):
+                        record["source"] = path.stem
+                    dates = normalize_dates(row, path.stem, coverage)
+                    if dates:
+                        record["dates"] = dates
+                    if count:
+                        temporary.write(",")
+                    temporary.write(json.dumps(record, separators=(",", ":")))
+                    count += 1
+                logging.info("%s (%d rows) date coverage %s", path.stem, len(rows),
+                             {kind: dict(stats) for kind, stats in coverage.items() if stats})
+            temporary.write("]")
+        if not count:
+            raise ValueError("Cannot rebuild combined.json from empty datasets")
+        temporary_path.chmod((output.stat().st_mode & 0o777) if output.exists() else 0o644)
+        temporary_path.replace(output)
+        logging.info("Saved %d records to %s", count, output)
+    finally:
+        if temporary_path is not None:
+            temporary_path.unlink(missing_ok=True)
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Update known breach datasets")
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "-t",
         "--target",
         choices=["all", *SCRAPE_TARGETS],
         default="all",
         help="scrape one source, or all sources (default: all)",
     )
+    mode.add_argument("--rebuild-only", action="store_true",
+                      help="rebuild combined.json from saved datasets without scraping")
     args = parser.parse_args()
 
     # initialize logging
@@ -421,6 +543,10 @@ if __name__ == "__main__":
         format='%(asctime)s - %(levelname)s - %(message)s'
     )
 
+    if args.rebuild_only:
+        rebuild_combined()
+        raise SystemExit(0)
+
     if args.target != "all":
         try:
             scrape_single_target(args.target)
@@ -428,227 +554,7 @@ if __name__ == "__main__":
             logging.error("Single-target scrape failed: %s", str(e))
             logging.debug("Traceback: %s", traceback.format_exc())
             raise SystemExit(1)
+        logging.info("Single-target refresh complete")
         raise SystemExit(0)
 
-    # init breaches
-    breaches = []
-    if "FLARESOLVERR_URL" in os.environ:
-        # scrape datasets from BreachDirectory
-        logging.info("Scraping BreachDirectory.org")
-        try:
-            bd_result = scrape_breachdirectory()
-            if bd_result:
-                breaches += bd_result
-                logging.info("Saving results to file")
-                with open("datasets/BreachDirectory.json", "w") as f:
-                    json.dump(bd_result, f)
-                with open("datasets/BreachDirectory.csv", "w") as f:
-                    writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","source"])
-                    writer.writeheader()
-                    writer.writerows(bd_result)
-                logging.info("Successfully scraped %d breaches from BreachDirectory.org", len(bd_result))
-            else:
-                logging.error("Scraping BreachDirectory failed")
-        except Exception as e:
-            logging.error('Error occurred while scraping BreachDirectory: %s', str(e))
-            logging.error('Traceback: %s', traceback.format_exc())
-
-        # scrape datasets from Leakcheck
-        logging.info("Scraping LeakCheck.io")
-        try:
-            lc_result = scrape_leakcheck()
-            if lc_result:
-                breaches += lc_result
-                logging.info("Saving results to file")
-                with open("datasets/LeakCheck.io.json", "w") as f:
-                    json.dump(lc_result, f)
-                with open("datasets/LeakCheck.io.csv", "w") as f:
-                    writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","source"])
-                    writer.writeheader()
-                    writer.writerows(lc_result)
-                logging.info("Successfully scraped %d breaches from LeakCheck.io", len(lc_result))
-            else:
-                logging.error("Scraping Leakcheck failed")
-        except Exception as e:
-            logging.error('Error occurred while scraping LeakCheck: %s', str(e))
-            logging.error('Traceback: %s', traceback.format_exc())
-
-        # scrape datasets from Leaked.Domains
-        logging.info("Scraping Leaked.Domains")
-        try:
-            ld_result = scrape_leaked_domains()
-            if ld_result:
-                breaches += ld_result
-                logging.info("Saving results to file")
-                with open("datasets/Leaked.Domains.json", "w") as f:
-                    json.dump(ld_result, f)
-                with open("datasets/Leaked.Domains.csv", "w") as f:
-                    writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","info","source"])
-                    writer.writeheader()
-                    writer.writerows(ld_result)
-                logging.info("Successfully scraped %d breaches from Leaked.Domains", len(ld_result))
-            else:
-                logging.error("Scraping Leaked.Domains failed")
-        except Exception as e:
-            logging.error("Error occurred while scraping Leaked.Domains: %s", str(e))
-
-    # scrape datasets from 9Ghz
-    logging.info("Scraping 9Ghz.com")
-    nineghz_result = None
-    try:
-        nineghz_result = scrape_9ghz()
-        if nineghz_result:
-            breaches += nineghz_result
-            logging.info("Saving results to file")
-            with open("datasets/9Ghz.json", "w") as f:
-                json.dump(nineghz_result, f)
-            with open("datasets/9Ghz.csv", "w") as f:
-                writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","info","source"])
-                writer.writeheader()
-                writer.writerows(nineghz_result)
-            logging.info("Successfully scraped %d breaches from 9Ghz.com", len(nineghz_result))
-        else:
-            logging.error("Scraping 9ghz failed")
-    except Exception as e:
-        logging.error("Error occurred while scraping 9ghz: %s", str(e))
-        logging.error('Traceback: %s', traceback.format_exc())
-
-    # Keep the last successful dataset in the combined output when the live
-    # endpoint is temporarily unavailable.
-    if not nineghz_result:
-        try:
-            with open("datasets/9Ghz.json", "r") as f:
-                cached_nineghz_result = json.load(f)
-            breaches += cached_nineghz_result
-            logging.info(
-                "Using cached 9Ghz dataset containing %d breaches",
-                len(cached_nineghz_result)
-            )
-        except Exception as e:
-            logging.error("Unable to load cached 9Ghz dataset: %s", str(e))
-
-    # scrape datasets from dehashed
-    logging.info("Scraping Dehashed.com (this will take some time)")
-    try:
-        dehashed_result = scrape_dehashed()
-        if dehashed_result:
-            breaches += dehashed_result
-            logging.info("Saving results to file")
-            with open("datasets/Dehashed.json", "w") as f:
-                json.dump(dehashed_result, f)
-            with open("datasets/Dehashed.csv", "w") as f:
-                writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","info","source"])
-                writer.writeheader()
-                writer.writerows(dehashed_result)
-            logging.info("Successfully scraped %d breaches from Dehashed.com", len(dehashed_result))
-        else:
-            logging.error("Scraping dehashed failed")
-    except Exception as e:
-        logging.error("Error occurred while scraping dehashed: %s", str(e))
-    
-    # scrape datasets from ScatteredSecrets
-    logging.info("Scraping ScatteredSecrets.com")
-    try:
-        ss_result = scrape_scatteredsecrets()
-        if ss_result:
-            breaches += ss_result
-            logging.info("Saving results to file")
-            with open("datasets/ScatteredSecrets.json", "w") as f:
-                json.dump(ss_result, f)
-            with open("datasets/ScatteredSecrets.csv", "w") as f:
-                writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","source"])
-                writer.writeheader()
-                writer.writerows(ss_result)
-            logging.info("Successfully scraped %d breaches from ScatteredSecrets", len(ss_result))
-        else:
-            logging.error("Scraping ScatteredSecrets failed")
-    except Exception as e:
-        logging.error('Error occurred while scraping ScatteredSecrets: %s', str(e))
-        logging.error('Traceback: %s', traceback.format_exc())
-
-    # scrape datasets from Hashmob
-    if "HASHMOB_API_KEY" in os.environ:
-        logging.info("Scraping Hashmob.net")
-        try:
-            hm_result = scrape_hashmob_official()
-            if hm_result:
-                breaches += hm_result
-                logging.info("Saving results to file")
-                with open("datasets/Hashmob.json", "w") as f:
-                    json.dump(hm_result, f)
-                with open("datasets/Hashmob.csv", "w") as f:
-                    writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","source","info"])
-                    writer.writeheader()
-                    writer.writerows(hm_result)
-                logging.info("Successfully scraped %d breaches from Hashmob", len(hm_result))
-            else:
-                logging.error("Scraping Hashmob failed")
-        except Exception as e:
-            logging.error('Error occurred while scraping Hashmob: %s', str(e))
-            logging.error('Traceback: %s', traceback.format_exc())
-
-    # scrape datasets from HaveIBeenPwned
-    logging.info("Scraping HaveIBeenPwned.com")
-    try:
-        hibp_result = scrape_hibp()
-        if hibp_result:
-            breaches += hibp_result
-            logging.info("Saving results to file")    
-            with open("datasets/HaveIBeenPwned.json", "w") as f:
-                json.dump(hibp_result, f)
-            with open("datasets/HaveIBeenPwned.csv", "w") as f:
-                writer = csv.DictWriter(f, fieldnames=["dump_name","breach_date","record_count","info","index_date","description","source"])
-                writer.writeheader()
-                writer.writerows(hibp_result)
-            logging.info("Successfully scraped %d breaches from HaveIBeenPwned.com", len(hibp_result))
-        else:
-            logging.error("Scraping of HaveIBeenPwned failed")
-    except Exception as e:
-        logging.error('Error occurred while scraping HaveIBeenPwned: %s', str(e))
-        logging.error('Traceback: %s', traceback.format_exc())
-    
-    # scrape datasets from LeakLookup
-    logging.info("Scraping Leak-Lookup.com")
-    try:
-        ll_result = scrape_leaklookup()
-        breaches += ll_result
-        if ll_result:
-            logging.info("Saving results to file")
-            with open("datasets/Leak-Lookup.json", "w") as f:
-                json.dump(ll_result, f)
-            with open("datasets/Leak-Lookup.csv", "w") as f:
-                writer = csv.DictWriter(f, fieldnames=["dump_name","record_count","index_date","source"])
-                writer.writeheader()
-                writer.writerows(ll_result)
-            logging.info("Successfully scraped %d breaches from Leak-Lookup.com", len(ll_result))
-        else:
-            logging.error("Scraping of leak-lookup failed")
-    except Exception as e:
-        logging.error('Error occurred while scraping Leak-Lookup: %s', str(e))
-        logging.error('Traceback: %s', traceback.format_exc())
-
-    # load static datasets
-    # loop through each JSON file in the datasets/ directory
-    ignore_files = ["combined.json","HaveIBeenPwned.json","Dehashed.json","Leak-Lookup.json","BreachDirectory.json","Hashmob.json","LeakCheck.io.json","ScatteredSecrets.json","Leaked.Domains.json","9Ghz.json"]
-    for file in os.listdir("datasets/"):
-        if file.endswith(".json") and file not in ignore_files:
-            logging.info("Loading %s", file)
-            try:
-                with open("datasets/{}".format(file), "r") as f:
-                    json_data = json.loads(f.read())
-                    for entry in json_data:
-                        entry["source"] = file.replace(".json","")
-                    breaches += json_data
-                    logging.info("Extracted %d breaches from %s", len(json_data), file)
-            except Exception as e:
-                logging.error('Error occurred while loading %s: %s', file, str(e))
-                logging.error('Traceback: %s', traceback.format_exc())
-
-    # save combined results 
-    breaches = clean_json(breaches)
-
-    logging.info("Saving combined results to file")
-    with open("datasets/combined.json", "w") as f:
-        f.write(json.dumps(breaches, separators=(',', ':')))
-
-    logging.info("Done :)")
+    raise SystemExit(scrape_all())
