@@ -1,106 +1,981 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>
-            Known Breaches
-        </title>
-        <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.11.5/css/jquery.dataTables.min.css">
-        <link rel="stylesheet" type="text/css" href="bootstrap.min.css">
-        <script type="text/javascript" charset="utf8" src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-        <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
-        <script src="https://sql.js.org/dist/sql-wasm.js"></script>
-        <script type="text/javascript" charset="utf8" src="main.js"></script>
-        <style>
-            /* Add sorting cursor to indicate sortable columns */
-            #breach_table thead th {
-                cursor: pointer;
-            }
-            /* Style for sorted columns */
-            #breach_table thead th.sorting_asc,
-            #breach_table thead th.sorting_desc {
-                background-color: #f8f9fa;
-            }
-        </style>
-    </head>
-    <body onload="initDB()">
-        <div class="container">
-            <br>
-            <h3>Known Data Breaches</h3>
-            <p class="lead">Collection of known data breaches from <a href="https://dehashed.com/" target="_blank">Dehashed.com</a>, <a href="https://leak-lookup.com" target="_blank">Leak-Lookup.com</a>, <a href="https://haveibeenpwned.com/" target="_blank">HaveIBeenPwned.com</a>, Vigilante.pw and many more.</p>
-            <hr>
-            <p><h4>Raw Datasets</h4></p>
-            <table>
-                <tr>
-                    <td style="padding:15px">
-                        <li><a href="datasets/Dehashed.json">Dehashed.json (Live)</a></li>
-                        <li><a href="datasets/HaveIBeenPwned.json">HaveIBeenPwned.json (Live)</a></li>
-                        <li><a href="datasets/Leak-Lookup.json">leaklookup.json (Live)</a></li>
-                        <li><a href="datasets/BreachDirectory.json">BreachDirectory.json (Live)</a></li>
-                        <li><a href="datasets/DarkScout.json">DarkScout.json (Live)</a></li>
-                        <li><a href="datasets/DataBreach.com.json">DataBreach.com.json (Live)</a></li>
-                        <li><a href="datasets/Hashmob.json">Hashmob.json (Live)</a></li>
-                        <li><a href="datasets/LeakCheck.io.json">LeakCheck.io.json (Live)</a></li>
-                        <li><a href="datasets/ScatteredSecrets.json">ScatteredSecrets.json (Live)</a></li>
-                        <li><a href="datasets/XposedOrNot.json">XposedOrNot.json (Live)</a></li>
-                        <li><a href="datasets/Keeper.json">Keeper.json</a></li>
-                    </td>
-                    <td style="padding:15px">
-                        <li><a href="datasets/Hacked-Emails.json">Hacked-Emails.json</a></li>
-                        <li><a href="datasets/vigilante-pw.json">vigilante-pw.json</a></li>
-                        <li><a href="datasets/leakfind.json">leakfind.json</a></li>
-                        <li><a href="datasets/WeLeakInfo_2.json">WeLeakInfo_2.json</a></li>
-                        <li><a href="datasets/Snusbase.json">Snusbase.json</a></li>
-                        <li><a href="datasets/Citadel.pw.json">Citadel.pw.json</a></li>
-                        <li><a href="datasets/databases.today.json">databases.today.json</a></li>
-                        <li><a href="datasets/Siphon.json">Siphon.json</a></li>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Known Breaches</title>
+    <script>
+        (() => {
+            const storageKey = 'known-breaches-theme';
+            const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+            const root = document.documentElement;
+            let preference;
+            let toggle;
 
-                    </td>
-                    <td style="padding:15px">
-                        <li><a href="datasets/DataViper.io.json">DataViper.io.json</a></li>
-                        <li><a href="datasets/DeepSearch.json">DeepSearch.json</a></li>
-                        <li><a href="datasets/vigilante-pw.json">vigilante-pw.json</a></li>
-                        <li><a href="datasets/BreachAware.json">BreachAware.json</a></li>
-                        <li><a href="datasets/HackNotice.com.json">HackNotice.com.json</a></li>
-                        <li><a href="datasets/RaidForums.json">RaidForums.json</a></li>
-                        <li><a href="datasets/xam.json">xam.json</a></li>
-                        <li><a href="datasets/Cit0day.json">Cit0day.json</a></li>
+            try {
+                const saved = localStorage.getItem(storageKey);
+                if (saved === 'light' || saved === 'dark') preference = saved;
+            } catch {
+                // The toggle still works when browser storage is unavailable.
+            }
 
-                    </td>
-                    <td style="padding:15px">
-                        <li><a href="datasets/LeakBase.pw.json">LeakBase.pw.json</a></li>
-                        <li><a href="datasets/BreachNet.pw.json">BreachNet.pw.json</a></li>
-                        <li><a href="datasets/WeLeakInfo_1.json">WeLeakInfo_1.json</a></li>
-                        <li><a href="datasets/LeakCheck.net.json">LeakCheck.net.json</a></li>
-                        <li><a href="datasets/Hashes.org.json">Hashes.org.json</a></li>
-                        <li><a href="datasets/combined.json">combined.json</a></li>
-                        <li><a href="https://github.com/notdls/known-breaches/tree/main/datasets">Original Files</a></li>
-                    </td>
-                </tr>
-            </table>
-            <ul>
-            </ul>
-            <hr>
-            <h4>Breach Search</h4>
-            <form id="date-filters" hidden>
-                <label for="date-kind">Date type</label>
-                <select id="date-kind">
-                    <option value="breach">Breach date</option>
-                    <option value="index">Index date</option>
-                    <option value="publication">Publication date</option>
-                </select>
-                <label for="date-from">From</label>
-                <input id="date-from" type="text" placeholder="YYYY-MM-DD" aria-describedby="date-filter-help">
-                <label for="date-to">To</label>
-                <input id="date-to" type="text" placeholder="YYYY-MM-DD" aria-describedby="date-filter-help">
-                <button type="submit">Apply</button>
-                <p id="date-filter-help">Use a year, year and month, or full date. Approximate dates match if their range overlaps.</p>
-                <p id="date-filter-status" role="status"></p>
-            </form>
-            <div id="breach_div">
-                <p>Loading breaches...</p>
-                <img src="loading.gif" id="loading_img" style="display:block;margin-left:auto;margin-right:auto;">
-            </div>
-            <hr>
+            function applyTheme() {
+                const theme = preference ?? (systemTheme.matches ? 'dark' : 'light');
+                root.dataset.theme = theme;
+                toggle?.setAttribute('aria-pressed', String(theme === 'dark'));
+            }
+
+            applyTheme();
+            systemTheme.addEventListener('change', applyTheme);
+            document.addEventListener('DOMContentLoaded', () => {
+                toggle = document.getElementById('theme-toggle');
+                applyTheme();
+                toggle.hidden = false;
+                toggle.addEventListener('click', () => {
+                    preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+                    applyTheme();
+                    try {
+                        localStorage.setItem(storageKey, preference);
+                    } catch {
+                        // Keep the preference for this page when storage is unavailable.
+                    }
+                });
+            });
+        })();
+    </script>
+    <style>
+        :root {
+            color-scheme: light;
+            --page: #f5f7fa;
+            --surface: #fff;
+            --ink: #17243a;
+            --muted: #526176;
+            --line: #dbe2ea;
+            --subtle: #eff3f8;
+            --accent: #234fad;
+            --accent-light: #eaf0ff;
+            --control-line: #c6d1de;
+            --placeholder: #626f82;
+            --row-hover: #f9fbfe;
+            --error: #a02732;
+            --backdrop: rgb(23 36 58 / .42);
+            --radius: 12px;
+            font: 15px/1.5 system-ui, -apple-system, sans-serif;
+        }
+
+        :root[data-theme="dark"] {
+            color-scheme: dark;
+            --page: #101722;
+            --surface: #182230;
+            --ink: #edf2f9;
+            --muted: #b1bdd0;
+            --line: #344155;
+            --subtle: #222f41;
+            --accent: #a5bfff;
+            --accent-light: #273c62;
+            --control-line: #627189;
+            --placeholder: #a2afc2;
+            --row-hover: #1e2a3a;
+            --error: #ff9ca5;
+            --backdrop: rgb(0 0 0 / .65);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; background: var(--page); color: var(--ink); }
+        h1, h2, p { margin: 0; }
+        button, input, select { font: inherit; }
+        button, select, summary, input[type="checkbox"] { cursor: pointer; }
+        button:disabled, button[aria-disabled="true"] { cursor: default; opacity: .55; }
+        :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        a { color: var(--accent); text-underline-offset: .18em; }
+        [hidden] { display: none !important; }
+
+        .shell { width: min(100% - 64px, 1440px); margin-inline: auto; }
+        .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+        .topbar .shell, .brand, .topbar nav {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .topbar .shell { min-height: 66px; justify-content: space-between; }
+        .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+        .brand svg { color: var(--accent); }
+        .topbar nav { gap: 18px; font-size: .9rem; }
+        .topbar nav a { color: var(--muted); text-decoration: none; }
+        .topbar nav a:hover { text-decoration: underline; }
+
+        main.shell { padding-block: 38px 48px; }
+        .intro { margin-bottom: 22px; }
+        h1 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.045em; line-height: 1.1; }
+        .intro p { margin-top: 8px; color: var(--muted); }
+
+        .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+        .search-panel { padding: 16px 18px; margin-bottom: 20px; }
+        fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+        .search-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 12px; }
+        label, .field-label { font-size: .84rem; font-weight: 650; }
+        .search-box { position: relative; }
+        .search-box svg { position: absolute; left: 12px; top: 13px; color: var(--muted); pointer-events: none; }
+        input:not([type="checkbox"]), select {
+            width: 100%;
+            min-width: 0;
+            min-height: 40px;
+            border: 1px solid var(--control-line);
+            border-radius: 7px;
+            padding: 7px 10px;
+            color: var(--ink);
+            background: var(--surface);
+        }
+        input::placeholder { color: var(--placeholder); }
+        .search-box input { padding-left: 38px; }
+        .search-controls label, .date-controls label { display: block; margin-bottom: 5px; }
+        .dates { margin-top: 12px; }
+        .dates summary { width: fit-content; color: var(--accent); font-size: .86rem; font-weight: 650; }
+        .dates summary span { margin-inline-start: 5px; }
+        .date-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+        .field-help { margin-top: 8px; font-size: .82rem; color: var(--muted); }
+        .error { color: var(--error); font-size: .86rem; }
+        .error:not(:empty) { margin-top: 6px; }
+        .filter-note:empty { display: none; }
+        .filter-note { color: var(--muted); }
+
+        .workspace { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
+        .datasets > summary {
+            padding: 15px 16px 12px;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+        .datasets > summary::-webkit-details-marker { display: none; }
+        .datasets > summary { display: flex; align-items: center; gap: 8px; list-style: none; }
+        .chevron { margin-left: auto; color: var(--muted); transform: rotate(-90deg); }
+        .datasets[open] .chevron { transform: none; }
+        .source-selection { font-size: .76rem; font-weight: 650; color: var(--accent); background: var(--accent-light); padding: 2px 7px; border-radius: 5px; }
+        .source-controls { padding-inline: 16px; }
+        .source-controls input { min-height: 36px; font-size: .86rem; }
+        .source-actions { display: flex; gap: 12px; margin-block: 9px 10px; }
+        .text-button { background: transparent; border: 0; padding: 0; color: var(--accent); font-size: .82rem; font-weight: 650; }
+        .text-button:not([aria-disabled="true"]):hover { text-decoration: underline; text-underline-offset: .18em; }
+        .source-list { list-style: none; margin: 0; padding: 0 6px; max-height: 396px; overflow-y: auto; }
+        .source-option {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding-right: 8px;
+            border-radius: 6px;
+        }
+        .source-option:hover, .source-option:focus-within { background: var(--subtle); }
+        .source-option label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 0 7px 10px;
+            min-width: 0;
+            flex: 1;
+            font-size: .84rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .source-option input { accent-color: var(--accent); margin: 0; width: 15px; height: 15px; flex: none; }
+        .source-name { overflow-wrap: anywhere; }
+        .source-count { margin-left: auto; font-size: .77rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+        .source-option button { font-size: .74rem; }
+        .source-empty { padding: 8px 16px; font-size: .85rem; color: var(--muted); }
+        .source-footer { border-top: 1px solid var(--line); margin-top: 8px; padding: 11px 16px 13px; }
+
+        .results-header, .results-footer {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px 16px;
+            padding: 13px 16px;
+        }
+        .results-header h2 { font-size: 1.05rem; }
+        .results-header p, .results-footer { color: var(--muted); font-size: .84rem; }
+        .results-header label { display: flex; align-items: center; gap: 8px; }
+        .results-header select { width: auto; min-height: 34px; padding: 4px 8px; }
+        .scroll-hint { display: none; }
+        .table-scroll { overflow: auto; }
+        table { width: 100%; min-width: 810px; border-collapse: collapse; text-align: left; }
+        th, td { border-block-start: 1px solid var(--line); padding: 11px 14px; vertical-align: top; }
+        th { background: var(--subtle); padding-block: 0; white-space: nowrap; }
+        th:first-child, td:first-child { padding-left: 16px; }
+        th button {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border: 0;
+            background: none;
+            color: var(--muted);
+            padding: 10px 0;
+            font-size: .83rem;
+            font-weight: 700;
+        }
+        th button:hover, th[aria-sort] button { color: var(--accent); }
+        td { font-size: .88rem; overflow-wrap: anywhere; }
+        tbody tr:hover { background: var(--row-hover); }
+        td:first-child { font-weight: 650; width: 24%; }
+        th:nth-child(3), td:nth-child(3) { text-align: right; }
+        td:nth-child(3) { width: 14%; white-space: nowrap; font-variant-numeric: tabular-nums; }
+        td.date-cell { width: 13%; font-variant-numeric: tabular-nums; }
+        td:nth-child(6) { width: 15%; }
+        .details-cell, .missing { color: var(--muted); }
+        .details-preview { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .details-cell details summary { color: var(--accent); font-size: .8rem; margin-top: 4px; }
+        .details-cell details[open] > p { margin-top: 6px; }
+        .source-tag { display: inline-block; background: var(--subtle); line-height: 1.35; padding: 3px 7px; border-radius: 5px; font-size: .79rem; }
+        .results-footer { border-top: 1px solid var(--line); }
+        .results-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+        .pagination { display: flex; align-items: center; gap: 8px; }
+        .pagination button, .outline-button {
+            color: var(--ink);
+            background: var(--surface);
+            border: 1px solid var(--control-line);
+            border-radius: 7px;
+            padding: 5px 10px;
+            min-height: 34px;
+            font-size: .84rem;
+            font-weight: 650;
+        }
+        .pagination button:not(:disabled):hover, .outline-button:hover { background: var(--subtle); }
+        .theme-toggle[aria-pressed="true"] { color: var(--accent); background: var(--accent-light); }
+        .result-message { border-top: 1px solid var(--line); padding: 36px 16px; text-align: center; color: var(--muted); }
+        .result-message button { margin-top: 8px; }
+
+        dialog {
+            width: min(560px, calc(100% - 32px));
+            max-height: calc(100% - 32px);
+            padding: 18px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            color: var(--ink);
+            background: var(--surface);
+        }
+        dialog::backdrop { background: var(--backdrop); }
+        .dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+        .dialog-header h2 { font-size: 1.15rem; }
+        .export-form { display: grid; gap: 14px; margin-top: 12px; }
+        .export-format { display: grid; gap: 5px; max-width: 160px; }
+        .export-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); gap: 8px 12px; }
+        .export-fields legend { margin-bottom: 6px; font-size: .84rem; font-weight: 650; }
+        .export-fields label { display: flex; align-items: center; gap: 7px; font-weight: 500; }
+        .export-fields input { margin: 0; accent-color: var(--accent); }
+        .export-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; }
+        .export-download { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+        .export-download:hover { background: var(--ink); }
+        .raw-list { padding: 0; margin: 12px 0 0; list-style: none; }
+        .raw-list li { border-top: 1px solid var(--line); padding: 5px 0; overflow-wrap: anywhere; }
+        .raw-list a { display: inline-block; padding-block: 3px; }
+        .repo-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: .88rem; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+        @media (max-width: 850px) {
+            .shell { width: calc(100% - 36px); }
+            .workspace { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+            .source-list { max-height: 222px; }
+        }
+        @media (max-width: 848px), (min-width: 851px) and (max-width: 1175px) {
+            .scroll-hint { display: block; padding: 0 12px 7px; color: var(--muted); font-size: .79rem; }
+        }
+        @media (max-width: 500px) {
+            main.shell { padding-block: 25px 28px; }
+            .topbar .shell { min-height: 56px; }
+            .topbar nav { gap: 10px; }
+            .search-panel { padding: 12px; margin-bottom: 14px; }
+            .search-controls { grid-template-columns: 1fr; gap: 8px; }
+            .date-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .date-controls > :first-child { grid-column: 1 / -1; }
+            .results-header, .results-footer { padding-inline: 12px; }
+        }
+        @media (max-width: 360px) {
+            .brand svg { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <div class="shell">
+            <a class="brand" href="./index.html">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <ellipse cx="12" cy="5.5" rx="8" ry="3"></ellipse>
+                    <path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path>
+                </svg>
+                <span>Known Breaches</span>
+            </a>
+            <nav aria-label="Project">
+                <button class="outline-button theme-toggle" id="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
+                <a href="https://github.com/notdls/known-breaches">GitHub ↗</a>
+            </nav>
         </div>
-    </body>
+    </header>
+
+    <main class="shell">
+        <div class="intro">
+            <h1>Search data breaches</h1>
+            <p>Browse breach metadata collected from public indexes and lookup services.</p>
+        </div>
+
+        <form class="panel search-panel" id="search-form" role="search" aria-label="Breach search">
+            <fieldset id="search-controls" disabled>
+                <div class="search-controls">
+                    <div>
+                        <label for="query">Search breaches</label>
+                        <div class="search-box">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                                <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                                <path d="m16 16 4.5 4.5"></path>
+                            </svg>
+                            <input id="query" type="search" placeholder="e.g. example.com" autocomplete="off">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="search-field">Search in</label>
+                        <select id="search-field">
+                            <option value="all">Name, details or source</option>
+                            <option value="name">Breach name</option>
+                            <option value="info">Details</option>
+                            <option value="source">Source name</option>
+                        </select>
+                    </div>
+                </div>
+
+                <details class="dates" id="dates">
+                    <summary>Date filters <span class="filter-note" id="date-note"></span></summary>
+                    <div class="date-controls">
+                        <div>
+                            <label for="date-kind">Date type</label>
+                            <select id="date-kind">
+                                <option value="breach">Breach date</option>
+                                <option value="index">Index date</option>
+                                <option value="publication">Publication date</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="date-from">From</label>
+                            <input id="date-from" type="text" placeholder="YYYY-MM-DD" autocomplete="off" aria-describedby="date-help date-error">
+                        </div>
+                        <div>
+                            <label for="date-to">To</label>
+                            <input id="date-to" type="text" placeholder="YYYY-MM-DD" autocomplete="off" aria-describedby="date-help date-error">
+                        </div>
+                    </div>
+                    <p class="field-help" id="date-help">Use YYYY, YYYY-MM or YYYY-MM-DD. Approximate dates match if their range overlaps.</p>
+                    <p class="error" id="date-error" role="status"></p>
+                </details>
+                <button type="submit" hidden>Apply filters</button>
+            </fieldset>
+        </form>
+
+        <div class="workspace">
+            <aside aria-label="Dataset filters">
+                <details class="panel datasets" id="datasets" open>
+                    <summary>
+                        Datasets <span class="source-selection" id="source-selection" hidden></span>
+                        <svg class="chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="m4 6 4 4 4-4"></path>
+                        </svg>
+                    </summary>
+                    <fieldset id="source-controls" disabled>
+                        <div class="source-controls">
+                            <label class="sr-only" for="source-query">Find datasets</label>
+                            <input id="source-query" type="search" placeholder="Find datasets…" autocomplete="off">
+                            <div class="source-actions">
+                                <button class="text-button" id="select-all" type="button">Select all</button>
+                                <button class="text-button" id="deselect-all" type="button">Deselect all</button>
+                            </div>
+                        </div>
+                        <ul class="source-list" id="source-list" aria-label="Available datasets"></ul>
+                        <p class="source-empty" id="source-empty" hidden>No datasets match.</p>
+                    </fieldset>
+                    <div class="source-footer">
+                        <button class="text-button" id="open-raw" type="button">Raw datasets ↗</button>
+                    </div>
+                </details>
+            </aside>
+
+            <section class="panel" aria-labelledby="results-heading">
+                <div class="results-header">
+                    <div>
+                        <h2 id="results-heading">Results</h2>
+                        <p id="results-summary" role="status">Loading breach data…</p>
+                    </div>
+                    <label id="page-size-label" for="page-size" hidden>
+                        Rows per page
+                        <select id="page-size">
+                            <option value="25">25</option>
+                            <option value="50">50</option>
+                            <option value="100">100</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="result-message" id="result-message" hidden>
+                    <p id="message-text"></p>
+                    <button class="outline-button" id="message-action" type="button"></button>
+                </div>
+                <p class="scroll-hint" id="scroll-hint" hidden>Scroll sideways for more columns.</p>
+                <div class="table-scroll" id="table-scroll" role="region" aria-label="Breach results table" tabindex="0" hidden>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col"><button type="button" data-sort="name">Breach name <span aria-hidden="true"></span></button></th>
+                                <th scope="col"><button type="button" data-sort="info">Details <span aria-hidden="true"></span></button></th>
+                                <th scope="col"><button type="button" data-sort="count">Records <span aria-hidden="true"></span></button></th>
+                                <th scope="col"><button type="button" data-sort="date"><span id="date-heading">Breach date</span> <span aria-hidden="true"></span></button></th>
+                                <th scope="col"><button type="button" data-sort="indexDate">Index date <span aria-hidden="true"></span></button></th>
+                                <th scope="col"><button type="button" data-sort="source">Source <span aria-hidden="true"></span></button></th>
+                            </tr>
+                        </thead>
+                        <tbody id="result-rows"></tbody>
+                    </table>
+                </div>
+                <div class="results-footer" id="results-footer" hidden>
+                    <div class="results-actions">
+                        <p id="page-range" role="status"></p>
+                        <button class="outline-button" id="open-export" type="button" aria-haspopup="dialog">Export results</button>
+                    </div>
+                    <nav class="pagination" aria-label="Result pages">
+                        <button id="previous-page" type="button">← Previous</button>
+                        <button id="next-page" type="button">Next →</button>
+                    </nav>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <dialog id="raw-dialog" aria-labelledby="raw-title">
+        <div class="dialog-header">
+            <h2 id="raw-title">Raw datasets</h2>
+            <form method="dialog"><button class="outline-button" type="submit" autofocus>Close</button></form>
+        </div>
+        <div class="repo-links">
+            <a href="datasets/combined.json">Combined JSON</a>
+            <a href="https://github.com/notdls/known-breaches/tree/main/datasets">Original files</a>
+        </div>
+        <ul class="raw-list" id="raw-list"></ul>
+    </dialog>
+
+    <dialog id="export-dialog" aria-labelledby="export-title">
+        <div class="dialog-header"><h2 id="export-title">Export search results</h2></div>
+        <p class="field-help" id="export-summary"></p>
+        <form class="export-form" id="export-form">
+            <label class="export-format">
+                Format
+                <select id="export-format" name="format" autofocus>
+                    <option value="csv">CSV</option>
+                    <option value="json">JSON</option>
+                </select>
+            </label>
+            <fieldset class="export-fields">
+                <legend>Fields to include</legend>
+                <label><input type="checkbox" name="field" value="dump_name" checked> Breach name</label>
+                <label><input type="checkbox" name="field" value="info" checked> Details</label>
+                <label><input type="checkbox" name="field" value="record_count" checked> Records</label>
+                <label><input type="checkbox" name="field" value="breach_date" checked> Breach date</label>
+                <label><input type="checkbox" name="field" value="index_date" checked> Index date</label>
+                <label><input type="checkbox" name="field" value="published_mo_yr"> Publication date</label>
+                <label><input type="checkbox" name="field" value="source" checked> Source</label>
+            </fieldset>
+            <p class="error" id="export-error" role="status" hidden>Select at least one field.</p>
+            <div class="export-actions">
+                <button class="outline-button" type="submit" formmethod="dialog">Cancel</button>
+                <button class="outline-button export-download" id="export-download" type="submit">Download</button>
+            </div>
+        </form>
+    </dialog>
+
+    <noscript><p class="shell">Enable JavaScript to search, or <a href="datasets/combined.json">open the combined JSON</a>.</p></noscript>
+    <script>
+        const byId = id => document.getElementById(id);
+        const number = new Intl.NumberFormat();
+        const alphabet = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
+        const dateFields = { breach: 'breach_date', index: 'index_date', publication: 'published_mo_yr' };
+        const dateKind = byId('date-kind');
+        const dateFrom = byId('date-from');
+        const dateTo = byId('date-to');
+        const query = byId('query');
+        const searchField = byId('search-field');
+        const sourceQuery = byId('source-query');
+        const selectedSources = new Set();
+        const sources = new Map();
+        const rawDialog = byId('raw-dialog');
+        const sortButtons = document.querySelectorAll('[data-sort]');
+        const resultRows = byId('result-rows');
+        const pageSize = byId('page-size');
+        const previousPage = byId('previous-page');
+        const nextPage = byId('next-page');
+        const exportDialog = byId('export-dialog');
+        const exportForm = byId('export-form');
+        const exportFields = {
+            dump_name: row => row.name,
+            info: row => row.info || null,
+            record_count: row => row.count,
+            breach_date: row => displayDate(row, 'breach'),
+            index_date: row => displayDate(row, 'index'),
+            published_mo_yr: row => displayDate(row, 'publication'),
+            source: row => row.source
+        };
+        const dateColumnKeys = Object.values(dateFields);
+
+        let rows = [];
+        let matches = [];
+        let sortKey = 'count';
+        let sortDirection = -1;
+        let appliedSort = '';
+        let page = 0;
+        let searchTimer;
+        let exportFieldsCustomized = false;
+
+        function formatDate({ start, end, precision }) {
+            if (precision === 'year') return start.slice(0, 4);
+            if (precision === 'month') return start.slice(0, 7);
+            if (precision === 'range') return start.slice(0, 4) + '–' + end.slice(0, 4);
+            return start;
+        }
+
+        function dateBound(value, upper) {
+            if (!value) return null;
+            const parts = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value);
+            if (!parts || Number(parts[1]) === 0) throw new Error('Enter dates as YYYY, YYYY-MM or YYYY-MM-DD.');
+            const year = Number(parts[1]);
+            const month = parts[2] ? Number(parts[2]) : upper ? 12 : 1;
+            const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+            const days = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+            const day = parts[3] ? Number(parts[3]) : upper ? days[month - 1] : 1;
+            if (month < 1 || month > 12 || day < 1 || day > days[month - 1]) {
+                throw new Error('Enter a valid calendar date.');
+            }
+            return parts[1] + '-' + String(month).padStart(2, '0') + '-' + String(day).padStart(2, '0');
+        }
+
+        function recordCount(value) {
+            const text = String(value ?? '').trim();
+            if (!/^(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?$/.test(text)) return null;
+            const count = Math.trunc(Number(text.replaceAll(',', '')));
+            return Number.isSafeInteger(count) ? count : null;
+        }
+
+        function normalizeRow(entry, index) {
+            return {
+                index,
+                name: String(entry.dump_name || 'Unknown'),
+                source: String(entry.source || 'Unknown'),
+                count: recordCount(entry.record_count),
+                info: String(entry.info ?? ''),
+                dates: entry.dates,
+                raw: Object.fromEntries(Object.entries(dateFields).map(([kind, field]) => [kind, entry[field]]))
+            };
+        }
+
+        function dateRanges(row, kind) {
+            return row.dates?.[kind] ?? [];
+        }
+
+        function displayDate(row, kind) {
+            const ranges = dateRanges(row, kind);
+            if (ranges.length) return ranges.map(formatDate).join(', ');
+            return row.raw[kind] ? String(row.raw[kind]) : null;
+        }
+
+        function primaryDateKind() {
+            return dateKind.value === 'publication' ? 'publication' : 'breach';
+        }
+
+        function dateSortValue(row, kind) {
+            return dateRanges(row, kind).reduce((earliest, range) => (
+                earliest === null || range.start < earliest ? range.start : earliest
+            ), null);
+        }
+
+        function sortRows(kind) {
+            const sortDate = sortKey === 'indexDate' ? 'index' : sortKey === 'date' ? kind : '';
+            const signature = sortKey + ':' + sortDirection + ':' + sortDate;
+            if (signature === appliedSort) return;
+            if (sortDate) {
+                for (const row of rows) row[sortKey] = dateSortValue(row, sortDate);
+            }
+            rows.sort((a, b) => {
+                const left = a[sortKey];
+                const right = b[sortKey];
+                if (left === right) return a.index - b.index;
+                if (left === null || left === '') return 1;
+                if (right === null || right === '') return -1;
+                const comparison = sortKey === 'count' ? left - right : alphabet.compare(left, right);
+                return sortDirection * comparison || a.index - b.index;
+            });
+            appliedSort = signature;
+        }
+
+        function buildSources() {
+            sources.clear();
+            selectedSources.clear();
+            const counts = new Map();
+            for (const { source } of rows) counts.set(source, (counts.get(source) ?? 0) + 1);
+            const ranked = [...counts].sort((a, b) => b[1] - a[1] || alphabet.compare(a[0], b[0]));
+            const list = document.createDocumentFragment();
+            const files = document.createDocumentFragment();
+
+            for (const [source, count] of ranked) {
+                const item = document.createElement('li');
+                item.className = 'source-option';
+                const label = document.createElement('label');
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.checked = true;
+                checkbox.setAttribute('aria-label', source);
+                checkbox.addEventListener('change', () => {
+                    if (checkbox.checked) selectedSources.add(source);
+                    else selectedSources.delete(source);
+                    updateSelection();
+                });
+                const name = document.createElement('span');
+                name.className = 'source-name';
+                name.textContent = source;
+                const total = document.createElement('span');
+                total.className = 'source-count';
+                total.textContent = number.format(count);
+                label.append(checkbox, name, total);
+
+                const only = document.createElement('button');
+                only.className = 'text-button';
+                only.type = 'button';
+                only.textContent = 'Only';
+                only.setAttribute('aria-label', 'Include only ' + source);
+                only.addEventListener('click', () => selectSources(name => name === source));
+
+                item.append(label, only);
+                list.append(item);
+                sources.set(source, { item, checkbox });
+                selectedSources.add(source);
+            }
+
+            for (const source of [...counts.keys()].sort(alphabet.compare)) {
+                if (source === 'Unknown') continue;
+                const file = source === '9Ghz.com' ? '9Ghz' : source;
+                const item = document.createElement('li');
+                const link = document.createElement('a');
+                link.href = 'datasets/' + encodeURIComponent(file) + '.json';
+                link.textContent = file + '.json';
+                item.append(link);
+                files.append(item);
+            }
+            byId('source-list').replaceChildren(list);
+            byId('raw-list').replaceChildren(files);
+        }
+
+        function updateSelection() {
+            const badge = byId('source-selection');
+            badge.hidden = false;
+            badge.textContent = selectedSources.size + ' of ' + sources.size;
+            badge.setAttribute('aria-label', badge.textContent + ' datasets selected');
+            // Keep bulk controls focusable as their availability changes.
+            byId('select-all').setAttribute('aria-disabled', String(selectedSources.size === sources.size));
+            byId('deselect-all').setAttribute('aria-disabled', String(selectedSources.size === 0));
+            refreshResults();
+        }
+
+        function selectSources(include) {
+            selectedSources.clear();
+            for (const [source, { checkbox }] of sources) {
+                checkbox.checked = include(source);
+                if (checkbox.checked) selectedSources.add(source);
+            }
+            updateSelection();
+        }
+
+        function showMessage(message, label) {
+            byId('result-message').hidden = !message;
+            byId('message-text').textContent = message;
+            byId('message-action').hidden = !label;
+            byId('message-action').textContent = label ?? '';
+            byId('table-scroll').hidden = Boolean(message);
+            byId('scroll-hint').hidden = Boolean(message);
+            byId('results-footer').hidden = Boolean(message);
+        }
+
+        function refreshResults() {
+            clearTimeout(searchTimer);
+            searchTimer = undefined;
+            page = 0;
+            const kind = dateKind.value;
+            const tableDateKind = primaryDateKind();
+            const fromText = dateFrom.value.trim();
+            const toText = dateTo.value.trim();
+            byId('date-heading').textContent = tableDateKind === 'publication' ? 'Publication date' : 'Breach date';
+            byId('date-note').textContent = fromText || toText ? '· Active' : '';
+            byId('date-error').textContent = '';
+            dateFrom.removeAttribute('aria-invalid');
+            dateTo.removeAttribute('aria-invalid');
+            let from, to;
+            let dateInput = dateFrom;
+            try {
+                from = dateBound(fromText, false);
+                dateInput = dateTo;
+                to = dateBound(toText, true);
+                if (from && to && from > to) throw new Error('To must be on or after From.');
+            } catch (error) {
+                dateInput.setAttribute('aria-invalid', 'true');
+                matches = [];
+                byId('date-error').textContent = error.message;
+                byId('results-summary').textContent = 'Check the date filters.';
+                showMessage('Enter a valid date range to continue.', 'Clear dates');
+                byId('page-size-label').hidden = true;
+                return;
+            }
+
+            const term = query.value.trim().toLowerCase();
+            const field = searchField.value;
+            sortRows(tableDateKind);
+            matches = rows.filter(row => {
+                if (!selectedSources.has(row.source)) return false;
+                if (term) {
+                    const found = field === 'all'
+                        ? row.name.toLowerCase().includes(term) || row.info.toLowerCase().includes(term) || row.source.toLowerCase().includes(term)
+                        : row[field].toLowerCase().includes(term);
+                    if (!found) return false;
+                }
+                return (!from && !to) || dateRanges(row, kind).some(({ start, end }) => (
+                    (!from || end >= from) && (!to || start <= to)
+                ));
+            });
+
+            const suffix = selectedSources.size === 1 ? ' dataset' : ' datasets';
+            byId('results-summary').textContent = number.format(matches.length) + ' of ' + number.format(rows.length)
+                + ' entries · ' + number.format(selectedSources.size) + suffix + ' selected';
+            byId('page-size-label').hidden = matches.length === 0;
+            if (!selectedSources.size) {
+                showMessage('Select at least one dataset to see results.', 'Select all datasets');
+            } else if (!matches.length) {
+                showMessage('No breaches match the current filters.', 'Clear search and dates');
+            } else {
+                showMessage('');
+                renderPage();
+            }
+            for (const button of sortButtons) {
+                const active = button.dataset.sort === sortKey;
+                const header = button.closest('th');
+                button.lastElementChild.textContent = active ? sortDirection === 1 ? '↑' : '↓' : '↕';
+                if (active) header.setAttribute('aria-sort', sortDirection === 1 ? 'ascending' : 'descending');
+                else header.removeAttribute('aria-sort');
+            }
+        }
+
+        function renderPage() {
+            const limit = Number(pageSize.value);
+            const offset = page * limit;
+            const end = Math.min(offset + limit, matches.length);
+            const kind = primaryDateKind();
+            const fragment = document.createDocumentFragment();
+            for (const row of matches.slice(offset, end)) {
+                const tr = document.createElement('tr');
+                tr.insertCell().textContent = row.name;
+                const info = tr.insertCell();
+                info.className = 'details-cell';
+                if (row.info.length > 180) {
+                    const preview = document.createElement('span');
+                    preview.className = 'details-preview';
+                    preview.textContent = row.info.slice(0, 177).trimEnd() + '…';
+                    const details = document.createElement('details');
+                    const summary = document.createElement('summary');
+                    summary.textContent = 'Show full details';
+                    const full = document.createElement('p');
+                    full.textContent = row.info;
+                    details.addEventListener('toggle', () => {
+                        preview.hidden = details.open;
+                        summary.textContent = details.open ? 'Hide full details' : 'Show full details';
+                    });
+                    details.append(summary, full);
+                    info.append(preview, details);
+                } else {
+                    info.textContent = row.info || '—';
+                }
+
+                const count = tr.insertCell();
+                count.classList.toggle('missing', row.count === null);
+                count.textContent = row.count === null ? '—' : number.format(row.count);
+
+                for (const dateType of [kind, 'index']) {
+                    const date = tr.insertCell();
+                    const label = displayDate(row, dateType);
+                    date.className = label === null ? 'date-cell missing' : 'date-cell';
+                    date.textContent = label ?? '—';
+                }
+
+                const tag = document.createElement('span');
+                tag.className = 'source-tag';
+                tag.textContent = row.source;
+                tr.insertCell().append(tag);
+                fragment.append(tr);
+            }
+            resultRows.replaceChildren(fragment);
+            byId('page-range').textContent = number.format(offset + 1) + '–' + number.format(end)
+                + ' of ' + number.format(matches.length);
+            previousPage.disabled = page === 0;
+            nextPage.disabled = end >= matches.length;
+        }
+
+        function changePage(direction) {
+            page += direction;
+            renderPage();
+            if (document.activeElement === previousPage && previousPage.disabled) nextPage.focus();
+            if (document.activeElement === nextPage && nextPage.disabled) previousPage.focus();
+        }
+
+        function csvCell(value) {
+            const text = String(value ?? '');
+            // Keep dataset text from becoming a formula when opened in a spreadsheet.
+            const safe = typeof value === 'string' && /^(?:[\t\r\n]|\s*[=+\-@])/u.test(text)
+                ? "'" + text
+                : text;
+            return '"' + safe.replaceAll('"', '""') + '"';
+        }
+
+        function exportResults(format, fields) {
+            const json = format === 'json';
+            const columns = fields.map(field => [field, exportFields[field]]);
+            const parts = [json ? '[\n' : '\uFEFF' + fields.map(csvCell).join(',') + '\r\n'];
+            const batchSize = 1000;
+            for (let start = 0; start < matches.length; start += batchSize) {
+                const batch = matches.slice(start, start + batchSize);
+                if (json) {
+                    if (start) parts.push(',\n');
+                    parts.push(batch.map(row => JSON.stringify(Object.fromEntries(
+                        columns.map(([field, read]) => [field, read(row)])
+                    ))).join(',\n'));
+                } else {
+                    parts.push(batch.map(row => columns.map(([, read]) => csvCell(read(row))).join(',')).join('\r\n') + '\r\n');
+                }
+            }
+            if (json) parts.push('\n]\n');
+            const blob = new Blob(parts, { type: json ? 'application/json' : 'text/csv;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const download = document.createElement('a');
+            download.href = url;
+            download.download = 'known-breaches-results.' + format;
+            document.body.append(download);
+            download.click();
+            download.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 30_000);
+        }
+
+        function updateExportFields() {
+            const chosen = exportForm.querySelector('input[name="field"]:checked');
+            byId('export-download').disabled = !chosen;
+            byId('export-error').hidden = Boolean(chosen);
+        }
+
+        async function loadData() {
+            byId('result-message').hidden = true;
+            byId('results-summary').textContent = 'Loading breach data…';
+            try {
+                const response = await fetch('datasets/combined.json');
+                if (!response.ok) throw new Error('Dataset request returned HTTP ' + response.status);
+                rows = (await response.json()).map(normalizeRow);
+                appliedSort = '';
+                buildSources();
+                byId('search-controls').disabled = false;
+                byId('source-controls').disabled = false;
+                updateSelection();
+            } catch (error) {
+                console.error('Could not load breach data:', error);
+                byId('search-controls').disabled = true;
+                byId('source-controls').disabled = true;
+                byId('page-size-label').hidden = true;
+                byId('results-summary').textContent = 'Dataset unavailable';
+                showMessage('Could not load the combined dataset.', 'Retry');
+            }
+        }
+
+        if (matchMedia('(max-width: 850px)').matches) byId('datasets').open = false;
+        byId('open-export').addEventListener('click', () => {
+            if (searchTimer !== undefined) refreshResults();
+            if (!matches.length) return;
+            if (!exportFieldsCustomized) {
+                const tableDate = dateFields[primaryDateKind()];
+                for (const checkbox of exportForm.querySelectorAll('input[name="field"]')) {
+                    if (dateColumnKeys.includes(checkbox.value)) {
+                        checkbox.checked = checkbox.value === tableDate || checkbox.value === dateFields.index;
+                    }
+                }
+            }
+            byId('export-summary').textContent = number.format(matches.length) + ' matching '
+                + (matches.length === 1 ? 'entry' : 'entries') + ' across all pages.';
+            updateExportFields();
+            exportDialog.showModal();
+        });
+        exportForm.addEventListener('change', event => {
+            if (event.target.name !== 'field') return;
+            exportFieldsCustomized = true;
+            updateExportFields();
+        });
+        exportForm.addEventListener('submit', event => {
+            if (event.submitter?.formMethod === 'dialog') return;
+            event.preventDefault();
+            const options = new FormData(exportForm);
+            const fields = options.getAll('field');
+            if (!fields.length) return;
+            exportResults(options.get('format'), fields);
+            exportDialog.close();
+        });
+        byId('open-raw').addEventListener('click', () => rawDialog.showModal());
+        byId('select-all').addEventListener('click', () => {
+            if (selectedSources.size < sources.size) selectSources(() => true);
+        });
+        byId('deselect-all').addEventListener('click', () => {
+            if (selectedSources.size) selectSources(() => false);
+        });
+        sourceQuery.addEventListener('input', () => {
+            const term = sourceQuery.value.trim().toLowerCase();
+            let visible = 0;
+            for (const [source, { item }] of sources) {
+                item.hidden = !source.toLowerCase().includes(term);
+                if (!item.hidden) visible += 1;
+            }
+            byId('source-empty').hidden = visible > 0;
+            byId('source-list').scrollTop = 0;
+        });
+        query.addEventListener('input', () => {
+            clearTimeout(searchTimer);
+            searchTimer = setTimeout(refreshResults, 150);
+        });
+        for (const field of [searchField, dateKind, dateFrom, dateTo]) {
+            field.addEventListener('change', refreshResults);
+        }
+        byId('search-form').addEventListener('submit', event => {
+            event.preventDefault();
+            refreshResults();
+        });
+        for (const button of sortButtons) {
+            button.addEventListener('click', () => {
+                const key = button.dataset.sort;
+                sortDirection = key === sortKey ? -sortDirection : ['count', 'date', 'indexDate'].includes(key) ? -1 : 1;
+                sortKey = key;
+                refreshResults();
+            });
+        }
+        pageSize.addEventListener('change', () => {
+            page = 0;
+            renderPage();
+        });
+        previousPage.addEventListener('click', () => changePage(-1));
+        nextPage.addEventListener('click', () => changePage(1));
+        byId('message-action').addEventListener('click', () => {
+            if (byId('search-controls').disabled) {
+                loadData();
+            } else if (!selectedSources.size && !byId('date-error').textContent) {
+                selectSources(() => true);
+                query.focus();
+            } else {
+                if (!byId('date-error').textContent) {
+                    query.value = '';
+                    searchField.value = 'all';
+                }
+                dateFrom.value = '';
+                dateTo.value = '';
+                refreshResults();
+                query.focus();
+            }
+        });
+        loadData();
+    </script>
+</body>
 </html>
