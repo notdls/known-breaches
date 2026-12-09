@@ -1,4 +1,17 @@
 dump_name,breach_date,record_count,source,info
+jb.com.vn [bcrypt],,10621,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+jandeane81.com [vBulletin],,1538,Hashmob,vBulletin >= v3.8.5
+hammerpizza.de [md5],,470,Hashmob,MD5
+hammerpizza.de [Wordpress],,9733,Hashmob,phpass
+expodisplayservice.ch [Wordpress-bcrypt],,204,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+events.smovey.com [Wordpress-bcrypt],,136,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+digitalyacht.de  [Wordpress-bcrypt],,396,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+dev.kontaktil.com [Wordpress],,574,Hashmob,phpass
+dev.kontaktil.com [Wordpress-bcrypt],,192,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+deutsches-ehrenamt.de [Wordpress-bcrypt],,144,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+carpratik.com [md5],,78086,Hashmob,MD5
+byled.fr [PrestaShop],,69415,Hashmob,MD5
+byled.fr [Bcrypt],,7576,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 atara.bg [md5],,724,Hashmob,MD5
 atara.bg [Bcrypt],,128,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 hydraulik-store.de [Wordpress-bcrypt],,288,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
