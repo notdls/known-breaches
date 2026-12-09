@@ -1,8 +1,11 @@
 import os 
 import json
 
+from scraper import SCRAPE_TARGETS
+
 ignore = ['combined.json']
-live = sorted(['HaveIBeenPwned.json','Dehashed.json','Hashmob.json','BreachDirectory.json','DarkScout.json','DataBreach.com.json','LeakCheck.io.json','ScatteredSecrets.json','Leak-Lookup.json','Leaked.Domains.json','9Ghz.json','XposedOrNot.json'], key=str.lower)
+live = sorted((f"{config['filename']}.json" for config in SCRAPE_TARGETS.values()),
+              key=str.lower)
 
 TABLE_HEADER = """| Service Name | Breach Count | Total Records | Automatic Updates |
 | ------------ | ------------ | ------------- |        :--:       |\n"""
@@ -11,6 +14,8 @@ readme_table = TABLE_HEADER
 
 # do live datasets
 for file in live:
+    if not os.path.isfile(f'datasets/{file}'):
+        continue
     print(f"Loading datasets/{file}")
     data = json.loads(open(f'datasets/{file}','r').read())
     breach_count = len(data)

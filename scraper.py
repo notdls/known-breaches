@@ -220,6 +220,40 @@ def scrape_hibp(session=generate_requests_session()):
         raise RuntimeError(f"HaveIBeenPwned returned HTTP {response.status_code}")
 
 
+def scrape_haveibeenransomed(session=generate_requests_session()):
+    """Fetch the public HaveIBeenRansomed breach catalog."""
+    response = session.get("https://haveibeenransom.com/breaches/full",
+                           timeout=REQUEST_TIMEOUT)
+    response.raise_for_status()
+    data = response.json()
+    if not isinstance(data, dict) or not isinstance(data.get("breaches"), list):
+        raise ValueError("HaveIBeenRansomed returned an invalid breach list")
+
+    breaches = []
+    for number, entry in enumerate(data["breaches"], start=1):
+        if not isinstance(entry, dict):
+            raise ValueError(f"HaveIBeenRansomed returned an invalid breach at row {number}")
+        name = entry.get("post_title")
+        count = entry.get("doc_count")
+        if (not isinstance(name, str) or not name.strip()
+                or type(count) is not int or count < 0):
+            raise ValueError(f"HaveIBeenRansomed returned invalid breach metadata at row {number}")
+
+        # Use the provider's discovery date as its breach timeline date.
+        discovered = entry.get("discovered")
+        indexed = entry.get("indexed")
+        breaches.append({
+            "dump_name": name.strip(),
+            "record_count": count,
+            "breach_date": datetime.fromisoformat(discovered).date().isoformat() if discovered else None,
+            "index_date": datetime.fromisoformat(indexed).isoformat() if indexed else None,
+            "description": entry.get("description", ""),
+            "info": " / ".join(filter(None, (entry.get("type"), entry.get("group_name")))),
+            "source": "HaveIBeenRansomed",
+        })
+    return breaches
+
+
 def dehashed_retry_delay(headers, attempt):
     retry_after = headers.get("Retry-After", "").strip()
     if retry_after.isascii() and retry_after.isdecimal():
@@ -608,6 +642,11 @@ SCRAPE_TARGETS = {
         "scraper": scrape_hibp,
         "filename": "HaveIBeenPwned",
         "fieldnames": ["dump_name", "breach_date", "record_count", "info", "index_date", "description", "source"],
+    },
+    "haveibeenransomed": {
+        "scraper": scrape_haveibeenransomed,
+        "filename": "HaveIBeenRansomed",
+        "fieldnames": ["dump_name", "breach_date", "index_date", "record_count", "description", "info", "source"],
     },
     "leaklookup": {
         "scraper": scrape_leaklookup,
