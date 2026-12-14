@@ -1,4 +1,5 @@
 dump_name,breach_date,record_count,source,info
+jokergameth.com [vBulletin],,133347,Hashmob,vBulletin >= v3.8.5
 Wajas.com,,216060,Hashmob,MD5
 1a-singleboerse.de [sha256(md5($pass))],,2352708,Hashmob,sha256(md5($pass))
 1a-singleboerse.de [SHA2-512],,6345,Hashmob,SHA2-512
@@ -13,7 +14,7 @@ dev.kontaktil.com [Wordpress],,574,Hashmob,phpass
 dev.kontaktil.com [Wordpress-bcrypt],,192,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 deutsches-ehrenamt.de [Wordpress-bcrypt],,144,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 carpratik.com [md5],,78086,Hashmob,MD5
-byled.fr [PrestaShop],,69415,Hashmob,MD5
+byled.fr [PrestaShop],,84133,Hashmob,MD5
 byled.fr [Bcrypt],,7576,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 atara.bg [md5],,724,Hashmob,MD5
 atara.bg [Bcrypt],,128,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -29,7 +30,7 @@ forum.gg.pl [vBulletin],,6376,Hashmob,vBulletin < v3.8.5
 forum.gg.pl [Argon2],,1211,Hashmob,Argon2
 filmskimaraton.com [vBulletin],,47304,Hashmob,vBulletin >= v3.8.5
 filmskimaraton.com [Argon2],,705,Hashmob,Argon2
-ernaehrungs-umschau.de [Wordpress-bcrypt],,6158,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
+ernaehrungs-umschau.de [Wordpress-bcrypt],,6152,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 entspannungs-shop.de [Wordpress-bcrypt],,1675,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 entspannungs-shop.de [WordPress],,912,Hashmob,phpass
 dynamomitglieder.de [vBulletin],,9626,Hashmob,vBulletin >= v3.8.5
@@ -41,7 +42,7 @@ dgm-forum.org [bcrypt],,4107,Hashmob,bcrypt(md5($pass))
 dgm-forum.org [Argon2],,3877,Hashmob,Argon2
 chocolate-valley.de [WordPress],,1173,Hashmob,phpass
 chocolate-valley.de [WordPress-bcrypt],,292,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
-macubez.de [WordPress],,93382,Hashmob,phpass
+macubez.de [WordPress],,93379,Hashmob,phpass
 macubez.de [WordPress-bcrypt],,2236,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 chicago5thgen.com [vBulletin],,1142,Hashmob,vBulletin < v3.8.5
 chicago5thgen.com [Argon2],,909,Hashmob,Argon2
@@ -52,7 +53,7 @@ akademie.staatsanzeiger.de [WordPress-bcrypt],,2003,Hashmob,Wordpress bcrypt(hma
 Aquafun.mafis-digital.de,,3908,Hashmob,phpass
 Aquafun.mafis-digital.de [Wordpress-bcrypt],,9685,Hashmob,Wordpress bcrypt(hmac-sha384($pass))
 izgodni.bg_sha1,,145976,Hashmob,SHA1
-infomaxparis.com [prestashop],,72927,Hashmob,MD5
+infomaxparis.com [prestashop],,73686,Hashmob,MD5
 infomaxparis.com [bcrypt],,167367,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 imprime.com [prestashop],,8291,Hashmob,PrestaShop
 good73.net [md5($salt.$pass.$salt)],,10107,Hashmob,md5($salt.$pass.$salt)
@@ -66,7 +67,7 @@ classewig.com,,170225,Hashmob,md5($salt.$pass)
 bloggomio.de,,56,Hashmob,phpass
 pianostreet.com [md5],,2498,Hashmob,MD5
 pianostreet.com [Wordpress],,115081,Hashmob,phpass
-pianostreet.com [SMF],,27957,Hashmob,sha1($salt.$pass)
+pianostreet.com [SMF],,28127,Hashmob,sha1($salt.$pass)
 gamesfree.ca [md5],,100024,Hashmob,MD5
 gamesfree.ca [bcrypt],,91632,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 gamesfree.ca [SHA1],,473194,Hashmob,SHA1
@@ -79,36 +80,36 @@ hair-nails.pl [prestashop],,15122,Hashmob,PrestaShop
 hair-nails.pl [osCommerce],,11225,Hashmob,"osCommerce, xt:Commerce"
 hair-nails.pl [bcrypt],,4764,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 balik.ch [bcrypt],,11304,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-expert4house.com [prestashop],,23990,Hashmob,MD5
+expert4house.com [prestashop],,24106,Hashmob,MD5
 expert4house.com [bcrypt],,20740,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 browsermmorpg.net,,13383,Hashmob,MD5
-Findfemboys.com [vBulletin],,34413,Hashmob,vBulletin < v3.8.5
+Findfemboys.com [vBulletin],,34414,Hashmob,vBulletin < v3.8.5
 Findfemboys.com [phpass],,5545,Hashmob,phpass
 LegionProxy.io [bcrypt],,4767,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Durantistore.com [bcrypt],,38307,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Dogzer.net [md5],,2574626,Hashmob,MD5
-Artistsnclients.com [bcrypt],,94079,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Artistsnclients.com [bcrypt],,94078,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Raaga.com,,2328350,Hashmob,MD5
 dcdpaznokcie.pl [prestashop],,14976,Hashmob,PrestaShop
-dcdpaznokcie.pl [osCommerce],,11189,Hashmob,md5($salt.$pass)
+dcdpaznokcie.pl [osCommerce],,11421,Hashmob,md5($salt.$pass)
 dcdpaznokcie.pl [bcrypt],,15305,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-WorkL.com,,28620,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+WorkL.com,,28578,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Deardevice.com [phpass],,3809,Hashmob,phpass
 AnimeAD.com,,15717,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Paidwork.com [bcrypt],,11404580,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Investsocial.com [vBulletin],,164642,Hashmob,vBulletin >= v3.8.5
+Paidwork.com [bcrypt],,7204775,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Investsocial.com [vBulletin],,164676,Hashmob,vBulletin >= v3.8.5
 Forum.kodi.tv [vBulletin],,334685,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Casual.bg [prestashop],,7436,Hashmob,PrestaShop
 Armeec.ru [md5],,452228,Hashmob,MD5
 casual.bg [bcrypt],,254,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-AnimuTank.com [vBulletin],,170025,Hashmob,vBulletin < v3.8.5
+AnimuTank.com [vBulletin],,170036,Hashmob,vBulletin < v3.8.5
 AnimuTank.com [bcrypt],,623,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 azialo.com [prestashop],,52630,Hashmob,PrestaShop
 azialo.com [bcrypt],,271255,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 ai2art.art [Magento],,31161,Hashmob,md5($salt.$pass)
-Tanzpartner.de [md5($pass.$salt)],,16149,Hashmob,md5($pass.$salt)
+Tanzpartner.de [md5($pass.$salt)],,16181,Hashmob,md5($pass.$salt)
 Advio-shop.de [phpass],,1895,Hashmob,phpass
-Atlasmenu.net,,64264,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Atlasmenu.net,,64209,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Im.solar [bcrypt],,5274,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 insperio.pl [bcrypt],,23510,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 inspectapi.bmitech.com [bcrypt],,782,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -117,16 +118,16 @@ indigonails.fr [bcrypt],,171897,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 impresorasymas.com.mx [prestashop],,284,Hashmob,md5($salt.$pass)
 impresorasymas.com.mx [bcrypt],,2235,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 imgbox.de [Vbulletin],,28177,Hashmob,vBulletin < v3.8.5
-imaticalospalacios.com [prestashop],,52078,Hashmob,MD5
+imaticalospalacios.com [prestashop],,52316,Hashmob,MD5
 imaticalospalacios.com [bcrypt],,9133,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 ilpetalorosa.it [prestashop],,4442,Hashmob,PrestaShop
-ijam.com.au [md5($salt.$pass)],,18217,Hashmob,md5($salt.$pass)
+ijam.com.au [md5($salt.$pass)],,18619,Hashmob,md5($salt.$pass)
 forum.megaxus.com [vbulletin],,185661,Hashmob,vBulletin >= v3.8.5
 eco-nord.com [bcrypt],,11765,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Zoozk.com [md5],,171876,Hashmob,MD5
 Zastavki.com [md5],,85128,Hashmob,MD5
 Yugioh-deck.com [md5],,7036,Hashmob,MD5
-Xtremecam.com [md5],,14617,Hashmob,md5($salt.$pass)
+Xtremecam.com [md5],,15143,Hashmob,md5($salt.$pass)
 Xclan.org [Vbulletin],,14315,Hashmob,vBulletin >= v3.8.5
 Worldtravels.com [phpass],,31816,Hashmob,phpass
 Worldtravels.com [md5],,163389,Hashmob,MD5
@@ -137,28 +138,28 @@ Ulektzcampus.com [md5],,305403,Hashmob,MD5
 UK-Exhibitionist.com [Vbulletin],,169285,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 UFCFightClub.com [md5],,175420,Hashmob,vBulletin < v3.8.5
 Torontogolfnuts.com [bcrypt],,11104,Hashmob,bcrypt(md5($pass))
-Torontogolfnuts.com [Vbulletin],,41360,Hashmob,vBulletin < v3.8.5
-Torogames.es [Vbulletin],,97845,Hashmob,md5(md5($salt).md5(md5($pass)))
+Torontogolfnuts.com [Vbulletin],,41376,Hashmob,vBulletin < v3.8.5
+Torogames.es [Vbulletin],,104913,Hashmob,md5(md5($salt).md5(md5($pass)))
 Theopportunityhub.uk [phpass],,8998,Hashmob,phpass
-Thelegendofmir.com [Vbulletin],,63673,Hashmob,vBulletin < v3.8.5
+Thelegendofmir.com [Vbulletin],,63686,Hashmob,vBulletin < v3.8.5
 Thekeeprpg.com [md5],,9936,Hashmob,MD5
 Sunwell.pl [phpass],,25863,Hashmob,phpass
 Sunwell.pl [bcrypt],,4211,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Storagefront.com [sha256],,136074,Hashmob,Django (PBKDF2-SHA256)
-Sonyuserforum.de [Vbulletin],,50847,Hashmob,vBulletin < v3.8.5
+Sonyuserforum.de [Vbulletin],,50848,Hashmob,vBulletin < v3.8.5
 Slivup.net [ipb],,124289,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Shoppo.com [Sha512],,94032,Hashmob,Python passlib pbkdf2-sha512
 Sancturaryradio.com [Vbulletin],,33463,Hashmob,vBulletin >= v3.8.5
 Rule34hentai.net [md5],,8005,Hashmob,MD5
-Rule34hentai.net [bcrypt],,207282,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Rule34hentai.net [bcrypt],,206799,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Royalwholesalecandy.com [sha256],,27736,Hashmob,sha256($salt.$pass)
-Royalwholesalecandy.com [md5],,11979,Hashmob,md5($salt.$pass)
-Rosaceagroup.org [Vbulletin],,42521,Hashmob,vBulletin < v3.8.5
+Royalwholesalecandy.com [md5],,11997,Hashmob,md5($salt.$pass)
+Rosaceagroup.org [Vbulletin],,42527,Hashmob,vBulletin < v3.8.5
 Rivercomics.com [bcrypt],,15390,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ridgitforums.com [bcrypt],,12878,Hashmob,bcrypt(md5($pass))
-Ibeton.davidculie.fr [prestashop],,14401,Hashmob,MD5
-Ibeton.davidculie.fr [bcrypt],,2625,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Hwesta.eu [prestashop],,47255,Hashmob,MD5
+Ibeton.davidculie.fr [prestashop],,14432,Hashmob,MD5
+Ibeton.davidculie.fr [bcrypt],,2614,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Hwesta.eu [prestashop],,47708,Hashmob,MD5
 Hwesta.eu [bcrypt],,44992,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Husator.pl [bcrypt],,2185,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Gaytell.com [md5],,14411,Hashmob,MD5
@@ -169,38 +170,38 @@ Galerialazienek.pl [bcrypt],,1407,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Devoucoux.com [prestashop],,121439,Hashmob,PrestaShop
 Devoucoux.com [SHA1],,54551,Hashmob,SHA1
 Butyplus.pl [prestashop],,10624,Hashmob,md5($salt.$pass)
-Butyplus.pl [bcrypt],,3021,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Butyplus.pl [bcrypt],,3019,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Booksale.pl [md5],,65938,Hashmob,MD5
-Ridgitforums.com [Vbulletin],,75879,Hashmob,vBulletin < v3.8.5
-Haijiao.com [bcrypt],,15760041,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Ridgitforums.com [Vbulletin],,75916,Hashmob,vBulletin < v3.8.5
+Haijiao.com [bcrypt],,15097907,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Rctankwarfare.co.uk [phpass],,7575,Hashmob,phpass
 Ratakan.com [md5],,16399,Hashmob,MD5
-Pornboard.net [Vbulletin],,24031,Hashmob,vBulletin >= v3.8.5
+Pornboard.net [Vbulletin],,25421,Hashmob,vBulletin >= v3.8.5
 Popreach.com [bcrypt],,13136,Hashmob,bcrypt(md5($pass))
 Popreach.com [Vbulletin],,2246,Hashmob,vBulletin < v3.8.5
 Pokermagia.com [phpass],,641482,Hashmob,phpass
-Pokermagia.com [md5],,23851,Hashmob,vBulletin < v3.8.5
+Pokermagia.com [md5],,24125,Hashmob,vBulletin < v3.8.5
 Pokermagia.com [Vbulletin],,661833,Hashmob,vBulletin >= v3.8.5
-Pokemasters.net [Vbulletin],,9595,Hashmob,vBulletin < v3.8.5
+Pokemasters.net [Vbulletin],,9615,Hashmob,vBulletin < v3.8.5
 Podcastgarden.com [sha256],,53458,Hashmob,SHA2-256
 Pocketgames.me [Vbulletin],,99672,Hashmob,vBulletin < v3.8.5
 Pkmn.net [sha1],,27681,Hashmob,SMF (Simple Machines Forum) > v1.1
 Pkmn.net [md5],,22225,Hashmob,HMAC-MD5 (key = $pass)
-Pinnaclegameprofiler.com [Vbulletin],,34554,Hashmob,vBulletin >= v3.8.5
+Pinnaclegameprofiler.com [Vbulletin],,34555,Hashmob,vBulletin >= v3.8.5
 Photigy.com [phpass],,45161,Hashmob,phpass
-Pesserbia.com [Vbulletin],,68371,Hashmob,vBulletin < v3.8.5
+Pesserbia.com [Vbulletin],,68402,Hashmob,vBulletin < v3.8.5
 Paladium-pvp.fr [bcrypt],,26663,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Oasisgames-partner.com [md5],,28417,Hashmob,md5($pass.$salt)
+Oasisgames-partner.com [md5],,28446,Hashmob,md5($pass.$salt)
 Naradieshop.sk [md5],,65884,Hashmob,MD5
 Naradieshop.sk [Bcrypt],,77846,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Mypirateforums.com [md5],,503725,Hashmob,vBulletin < v3.8.5
-Multihulls4us.com [Vbulletin],,15133,Hashmob,vBulletin < v3.8.5
-Msworld.org [Vbulletin],,54283,Hashmob,vBulletin < v3.8.5
+Multihulls4us.com [Vbulletin],,15134,Hashmob,vBulletin < v3.8.5
+Msworld.org [Vbulletin],,54668,Hashmob,vBulletin < v3.8.5
 Middleschools.org.uk [md5],,25946,Hashmob,MD5
 Magic-custom.com [md5],,44012,Hashmob,MD5
 Magic-custom.com [bcrypt],,7885,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Longboardz.de [bcrypt],,607,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Longboardz.de [Vbulletin],,31325,Hashmob,vBulletin >= v3.8.5
+Longboardz.de [Vbulletin],,31329,Hashmob,vBulletin >= v3.8.5
 Idenvironnement.fr [prestashop],,6619,Hashmob,md5($salt.$pass)
 Idenvironnement.fr [bcrypt],,6868,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Idealdesign.pl [prestashop],,5289,Hashmob,md5($salt.$pass)
@@ -208,22 +209,22 @@ Idealdesign.pl [bcrypt],,1550,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Lilwaynehq.com [Vbulletin],,39989,Hashmob,vBulletin >= v3.8.5
 Kwrev.com [md5],,64333,Hashmob,MD5
 Kwrev.com [bcrypt],,29024,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Knoppix.net [Vbulletin],,29940,Hashmob,vBulletin < v3.8.5
+Knoppix.net [Vbulletin],,30327,Hashmob,vBulletin < v3.8.5
 Knopftruhe.de [md5],,28792,Hashmob,MD5
 Knopftruhe.de [bcrypt],,37104,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 KSFclan.com [Vbulletin],,21935,Hashmob,vBulletin >= v3.8.5
 Justskins.com [Vbulletin],,10090,Hashmob,vBulletin >= v3.8.5
-Jcfonline.com [Vbulletin],,79049,Hashmob,vBulletin >= v3.8.5
+Jcfonline.com [Vbulletin],,79054,Hashmob,vBulletin >= v3.8.5
 Ironfactor.cz [phpass],,28710,Hashmob,phpass
 Ironfactor.cz [bcrypt],,97156,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Insidethegame.it [Vbulletin],,75342,Hashmob,md5($pass.$salt)
+Insidethegame.it [Vbulletin],,75344,Hashmob,md5($pass.$salt)
 Howindialives.com [phpass],,149,Hashmob,phpass
 Howindialives.com [md5],,953,Hashmob,MD5
 Howindialives.com [bcrypt],,4481,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Homesgofast.com [md5],,2041,Hashmob,MD5
 Homesgofast.com [bcrypt],,7332,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Homesgofast.com [SHA512],,3867,Hashmob,SHA2-512
-Hiluxsurf.co.uk [vbulletin],,14196,Hashmob,vBulletin < v3.8.5
+Hiluxsurf.co.uk [vbulletin],,14197,Hashmob,vBulletin < v3.8.5
 Hifitest.de [phpass],,46,Hashmob,phpass
 Hifitest.de [md5],,54914,Hashmob,MD5
 Hidplanet.com [bcrypt],,11486,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -231,11 +232,11 @@ Heyplay.games [Bcrypt],,50510,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Herculesca.ca [md5],,21,Hashmob,MD5
 Herculesca.ca [bcrypt],,2119,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Hentaicloud.com [bcrypt],,36467,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Hauntworld.com [Vbulletin],,5640,Hashmob,vBulletin < v3.8.5
+Hauntworld.com [Vbulletin],,5642,Hashmob,vBulletin < v3.8.5
 Haijiao.com [md5],,367081,Hashmob,MD5
 GsmKnight.com [Vbulletin],,16405,Hashmob,vBulletin >= v3.8.5
 Gskill.us [bcrypt],,2359,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Gskill.us [Vbulletin],,45089,Hashmob,vBulletin < v3.8.5
+Gskill.us [Vbulletin],,45092,Hashmob,vBulletin < v3.8.5
 Gskill.com [md5],,7401,Hashmob,MD5
 Gloryofgods.com [md5],,56905,Hashmob,MD5
 Getpaidto.com [Vbulletin],,92806,Hashmob,vBulletin >= v3.8.5
@@ -244,20 +245,20 @@ Gataweb.com [md5],,24500,Hashmob,MD5
 Gamekiss.com [bcrypt],,8760,Hashmob,bcrypt(md5($pass))
 Freeuseporn.com [md5],,30672,Hashmob,MD5
 Freehostforum.com [bcrypt],,4605,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Freehostforum.com [Vbulletin],,91402,Hashmob,vBulletin < v3.8.5
+Freehostforum.com [Vbulletin],,91411,Hashmob,vBulletin < v3.8.5
 Free.ee [md5],,19348,Hashmob,MD5
-Forums.gamevil.com [Vbulletin],,763015,Hashmob,vBulletin >= v3.8.5
+Forums.gamevil.com [Vbulletin],,836149,Hashmob,vBulletin >= v3.8.5
 Fan-likes.de [md5],,30518,Hashmob,MD5
-Factory-360.com [joomla],,51892,Hashmob,md5($pass.$salt)
+Factory-360.com [joomla],,51893,Hashmob,md5($pass.$salt)
 Euchips.com [md5],,16202,Hashmob,MD5
 Emps-world.net [sha1],,4952,Hashmob,SHA1
 Emps-world.net [bcrypt],,5151,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Easternfront.org [SMF],,68546,Hashmob,SHA1
+Easternfront.org [SMF],,69095,Hashmob,SHA1
 Dpgroup.org [Vbulletin],,59079,Hashmob,vBulletin >= v3.8.5
 Dota2hentai.com [phpass],,724,Hashmob,phpass
 Diyfishkeepers.com [Vbulletin],,22476,Hashmob,vBulletin >= v3.8.5
 Digitalnintendo.com [phpass],,23737,Hashmob,phpass
-Cyemen.com [Vbulletin],,36075,Hashmob,vBulletin < v3.8.5
+Cyemen.com [Vbulletin],,36158,Hashmob,vBulletin < v3.8.5
 Cyberphoenix.com [bcrypt],,5454,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Cyberphoenix.com [Vbulletin],,40873,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Cunydb.com [Bcrypt],,188795,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -268,25 +269,25 @@ Codfans.ir [Vbulletin],,17932,Hashmob,vBulletin >= v3.8.5
 Cizimokulu.com [md5],,204060,Hashmob,MD5
 Cheerleading.com [sha512],,19832,Hashmob,SHA2-512
 Cchsoft.com [bcrypt],,59864,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Calibratedpower.com [md5],,11033,Hashmob,md5($salt.$pass)
-Buffyforums.net [Vbulletin],,27208,Hashmob,vBulletin < v3.8.5
+Calibratedpower.com [md5],,11051,Hashmob,md5($salt.$pass)
+Buffyforums.net [Vbulletin],,27209,Hashmob,vBulletin < v3.8.5
 Brisbanebbs.com [md5],,321742,Hashmob,vBulletin < v3.8.5
 Bkc-game.net [md5],,7278,Hashmob,MD5
-Birthright.net [Vbulletin],,15082,Hashmob,vBulletin >= v3.8.5
+Birthright.net [Vbulletin],,15091,Hashmob,vBulletin >= v3.8.5
 Bayernzone.com [Vbulletin],,7637,Hashmob,vBulletin >= v3.8.5
 Battleroyaleforums.com [sha256],,994,Hashmob,sha256(sha256($pass).$salt)
 Battleroyaleforums.com [bcrypt],,5360,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Battleroyaleforums.com [Vbulletin],,44997,Hashmob,vBulletin >= v3.8.5
 Avantisportswear.com [sha1],,6861,Hashmob,OpenCart
-Autobodystore.com [Vbulletin],,21945,Hashmob,vBulletin < v3.8.5
+Autobodystore.com [Vbulletin],,21949,Hashmob,vBulletin < v3.8.5
 Atspace.com [sha1],,2222331,Hashmob,SHA1
 Atlas.ps [bcrypt],,12860,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Atlas-menu.net [bcrypt],,64294,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Asusxperts.com [Vbulletin],,18777,Hashmob,vBulletin < v3.8.5
+Atlas-menu.net [bcrypt],,64239,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Asusxperts.com [Vbulletin],,18784,Hashmob,vBulletin < v3.8.5
 Armagnac.com [md5],,68554,Hashmob,md5($salt.$pass)
 Arcadeneblog.com [phpass],,13108,Hashmob,phpass
-Alphaconfidence.com [Vbulletin],,143938,Hashmob,vBulletin < v3.8.5
-Allaboutsymbian.com [Vbulletin],,218311,Hashmob,vBulletin < v3.8.5
+Alphaconfidence.com [Vbulletin],,145119,Hashmob,vBulletin < v3.8.5
+Allaboutsymbian.com [Vbulletin],,218399,Hashmob,vBulletin < v3.8.5
 Airschool.com [bcrypt],,6035,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Adda.com [md5],,828226,Hashmob,MD5
 Ababyonline.com [md5],,25454,Hashmob,MD5
@@ -315,7 +316,7 @@ SmolderForge.com [phpass],,8346,Hashmob,phpass
 SmolderForge.com [bcrypt],,1268,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 RevScene.com [vbulletin],,110841,Hashmob,vBulletin < v3.8.5
 RSGame.com [vbulletin],,260505,Hashmob,vBulletin < v3.8.5
-Playtheplanet.org [vb],,120589,Hashmob,vBulletin < v3.8.5
+Playtheplanet.org [vb],,120590,Hashmob,vBulletin < v3.8.5
 Pampling.com [md5] ,,72117,Hashmob,MD5
 Narutohentaidb.com [md5],,21362,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Home-furnishing-direct.co.uk [prestashop],,5200,Hashmob,md5($salt.$pass)
@@ -355,7 +356,7 @@ Forum.play-il.co.il [vbulletin],,16903,Hashmob,vBulletin >= v3.8.5
 Forum.play-il.co.il [bcrypt],,4713,Hashmob,bcrypt(md5($pass))
 Forum.esignal.com [vbulletin],,3992,Hashmob,vBulletin < v3.8.5
 Forum.esignal.com [bcrypt],,9273,Hashmob,bcrypt(md5($pass))
-Edmunds.com [Unknown],,80727,Hashmob,SHA1
+Edmunds.com [Unknown],,80724,Hashmob,SHA1
 DojoApp.com [md5],,42697,Hashmob,MD5
 Computerowiec.com.pl [prestashop],,1607,Hashmob,PrestaShop
 Computerowiec.com.pl [bcrypt],,4990,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -418,7 +419,7 @@ Fuzion.it [bcrypt],,9437,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ajarn.com [md5],,173912,Hashmob,MD5
 Ajarn.com [bcrypt],,9988,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 67logos.com [md5],,17795,Hashmob,MD5
-Ek-onlineshop.at [bcrypt],,54356,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Ek-onlineshop.at [bcrypt],,54355,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 000webhost.com forum [vBulletin],,33915,Hashmob,vBulletin < v3.8.5
 Fullmeltbubble.com [vBulletin],,11300,Hashmob,vBulletin >= v3.8.5
 Cleverhouse24.pl [prestashop],,5940,Hashmob,md5($salt.md5($pass.$salt))
@@ -431,7 +432,7 @@ Fuegos.pl [prestashop],,1517,Hashmob,PrestaShop
 Fuegos.pl [bcrypt],,5988,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Euromatik.fr [prestashop],,101706,Hashmob,md5($salt.$pass)
 Euromatik.fr [bcrypt],,19135,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Eterno.pl [bcrypt],,4996,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Eterno.pl [bcrypt],,4995,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Discgolfmetrix.com [phpass],,2153,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 Blue-aqua-sports.de [phpass],,1380,Hashmob,phpass
 Blu.com.pl [prestashop],,261,Hashmob,MD5
@@ -439,7 +440,7 @@ Blu.com.pl [bcrypt],,4966,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Biurogo.pl [prestashop],,886,Hashmob,PrestaShop
 Biurogo.pl [bcrypt],,53732,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Birthdaycomp.com [md5],,21531,Hashmob,md5(md5(md5($pass)))
-Bestadsontv.com [md5],,204035,Hashmob,MD5
+Bestadsontv.com [md5],,204034,Hashmob,MD5
 B2b.insell.pl [bcrypt],,12126,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Abc-meubles.com [prestashop],,55403,Hashmob,MD5
 Abc-meubles.com [bcrypt],,4484,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -451,10 +452,10 @@ Fromages-constant.fr [bcrypt],,4617,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Food.sasakonnect.net [bcrypt],,75277,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Filmifen.com [md5(md5($pass))],,116,Hashmob,md5(md5($pass))
 Filmifen.com [bcrypt],,1988,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-E-military.eu [prestashop],,3992,Hashmob,md5($salt.md5($pass.$salt))
+E-military.eu [prestashop],,3993,Hashmob,md5($salt.md5($pass.$salt))
 E-military.eu [oscommerce],,9547,Hashmob,md5($salt.$pass)
 Katzen-deko.com [prestashop],,2363,Hashmob,PrestaShop
-Katzen-deko.com [bcrypt],,5226,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Katzen-deko.com [bcrypt],,5225,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Dvdprime.com [mysql],,101884,Hashmob,MySQL4.1/MySQL5
 Domori.com [bcrypt],,17187,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Braasch.sh [md5],,1287,Hashmob,MD5
@@ -486,12 +487,12 @@ Francecasse.fr [bcrypt],,1874476,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Foto-tip.pl [prestashop],,8094,Hashmob,md5($salt.$pass)
 Foto-tip.pl [bcrypt],,16463,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fossier.com [bcrypt],,14897,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Fossier.com  [prestashop],,14748,Hashmob,MD5
+Fossier.com  [prestashop],,14749,Hashmob,MD5
 Forums.decagames.com [vBulletin],,355867,Hashmob,vBulletin >= v3.8.5
 Forum-schlafapnoe.de [bcrypt],,21008,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Farmavalley.com [bcrypt],,22955,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Erobot-piscine.fr [prestashop],,15822,Hashmob,MD5
-Erobot-piscine.fr [bcrypt],,15184,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Erobot-piscine.fr [bcrypt],,15182,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Amenager-ma-maison.com [bcrypt],,5447,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Amenager-ma-maison.com  [prestashop],,23201,Hashmob,md5($salt.$pass)
 TVInfo.de,,240440,Hashmob,sha1(md5($pass).$salt)
@@ -513,12 +514,12 @@ Edabea.com [bcrypt],,16239,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Divissima.it [prestashop],,21443,Hashmob,"osCommerce, xt:Commerce"
 Divissima.it [bcrypt],,340718,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Chartare.com [prestashop],,11678,Hashmob,md5($salt.$pass)
-Chartare.com [bcrypt],,12626,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Chartare.com [bcrypt],,12625,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Artiligne.com [bcrypt],,2436,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Artiligne.com  [prestashop],,4766,Hashmob,PrestaShop
 Afteressentials.com [bcrypt],,1586,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Afteressentials.com  [prestashop],,3512,Hashmob,md5($salt.$pass)
-Realdoll24.de [md5],,714,Hashmob,MD5
+Realdoll24.de [md5],,713,Hashmob,MD5
 Realdoll24.de [bcrypt],,47832,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Micronsystems.de [md5],,133,Hashmob,MD5
 Micronsystems.de [bcrypt],,9712,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -529,7 +530,7 @@ Biereartisanale.ch [bcrypt],,3995,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Benson-shoes.be [md5],,8856,Hashmob,MD5
 Benson-shoes.be [bcrypt],,6015,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Belmeb.pl [prestashop],,647,Hashmob,md5($salt.$pass)
-Belmeb.pl [bcrypt],,24372,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Belmeb.pl [bcrypt],,24369,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 1000brico.it [prestashop],,4022,Hashmob,MD5
 1000brico.it [bcrypt],,9089,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Body-cosmetic.ch [bcrypt],,5067,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -540,8 +541,8 @@ Evoxtech.com [prestashop],,4791,Hashmob,PrestaShop
 Evoxtech.com [bcrypt],,3072,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Cloture-privee.com [bcrypt],,16558,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Campingforum.at [vBulletin],,4638,Hashmob,vBulletin < v3.8.5
-Artmaxturbo.de [prestashop],,12244,Hashmob,PrestaShop
-Artmaxturbo.de [bcrypt],,27567,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Artmaxturbo.de [prestashop],,12245,Hashmob,PrestaShop
+Artmaxturbo.de [bcrypt],,27566,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Forum.presta-tr.com [vBulletin],,14691,Hashmob,vBulletin >= v3.8.5
 Forum.northnet.ru [vBulletin],,11642,Hashmob,vBulletin < v3.8.5
 Forum.muss2.vn [vBulletin],,42031,Hashmob,vBulletin >= v3.8.5
@@ -550,11 +551,11 @@ Forstbekleidungschmidt-shop.de [bcrypt],,59410,Hashmob,"bcrypt $2*$, Blowfish (U
 Foro.noticias3d.com [vBulletin],,135394,Hashmob,vBulletin < v3.8.5
 Fleurs-en-deuil.com [bcrypt],,32157,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Emporiopan.it [prestashop],,732,Hashmob,md5($salt.$pass)
-Emporiopan.it [bcrypt],,50854,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Emporiopan.it [bcrypt],,50853,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Cafe345.com [mysql],,1029766,Hashmob,MySQL4.1/MySQL5
 Cafe345.com [bcrypt],,12321,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Nartorolkowy.pl [prestashop],,3463,Hashmob,md5($salt.$pass)
-Nartorolkowy.pl [bcrypt],,3940,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Nartorolkowy.pl [bcrypt],,3939,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Forex09.com [vBulletin],,198892,Hashmob,vBulletin >= v3.8.5
 Forex-pak.com [vBulletin],,40139,Hashmob,vBulletin >= v3.8.5
 Brasmarketonline.com [magento],,14903,Hashmob,md5($salt.$pass)
@@ -566,7 +567,7 @@ Forevermoto.it [prestashop],,2279,Hashmob,PrestaShop
 Forevermoto.it [bcrypt],,7347,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Follownature.com.pt [prestashop],,10345,Hashmob,PrestaShop
 Follownature.com.pt [oscommerce],,530,Hashmob,"osCommerce, xt:Commerce"
-Fleursdedragees.com [prestashop],,172166,Hashmob,PrestaShop
+Fleursdedragees.com [prestashop],,172167,Hashmob,PrestaShop
 Fleursdedragees.com [bcrypt],,233702,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fire-and-steel.de [bcrypt],,11236,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fccvarna.bg [sha1],,28816,Hashmob,SHA1
@@ -582,21 +583,21 @@ Fahrradanhaenger-freiburg.de [bcrypt],,57737,Hashmob,"bcrypt $2*$, Blowfish (Uni
 Farmalive.it [prestashop],,12018,Hashmob,md5($pass.$salt)
 Farmalive.it [bcrypt],,21045,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Eurmoma.it,,37151,Hashmob,md5($salt.$pass)
-Dna-solutions.it [bcrypt],,13417,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Designer.graphicsprings.com [md5],,67060,Hashmob,MD5
+Dna-solutions.it [bcrypt],,13416,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Designer.graphicsprings.com [md5],,67059,Hashmob,MD5
 Failheap-challenge.com [vbulletin],,131550,Hashmob,vBulletin >= v3.8.5
 Eos-numerique.com [Vbulletin],,73534,Hashmob,vBulletin < v3.8.5
 Energy-torrent.com (md5($salt.$pass.$salt)),,94541,Hashmob,md5($salt.$pass.$salt)
 Emso.de (sha1),,58062,Hashmob,SHA1
-Emso.de (bcrypt),,18829,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Emso.de (bcrypt),,18828,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Emove.esicm.org (phpass),,46070,Hashmob,phpass
 Emove.esicm.org (bcrypt),,8072,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Eisailearn.com  (sha2-256),,18878,Hashmob,SHA2-256
+Eisailearn.com  (sha2-256),,16712,Hashmob,SHA2-256
 Eisailearn.com  (md5),,44679,Hashmob,MD5
 Eisailearn.com  (bcrypt),,17846,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Eisailearn.com  (MySQL5),,28557,Hashmob,MySQL4.1/MySQL5
 Eisailearn.com  (MySQL323),,28772,Hashmob,MySQL323
-Avetorrents.com,,68177,Hashmob,md5($salt.$pass.$salt)
+Avetorrents.com,,68178,Hashmob,md5($salt.$pass.$salt)
 Eguzkilorejoya.com (bcrypt),,9814,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Eguzkilorejoya.com  (Prestashop),,6398,Hashmob,PrestaShop
 xyya.net,,298239,Hashmob,md5(md5($pass))
@@ -610,8 +611,8 @@ Dronestore.cl [prestashop],,14906,Hashmob,md5($salt.$pass)
 Dronestore.cl [bcrypt],,26605,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Dragonshield.com [prestashop],,21702,Hashmob,PrestaShop
 Dragonshield.com [bcrypt],,27874,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-brandstores.de [bcrypt],,12417,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-brandstores.de [Presta],,80605,Hashmob,md5($salt.$pass)
+brandstores.de [bcrypt],,12415,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+brandstores.de [Presta],,80606,Hashmob,md5($salt.$pass)
 auxxxreviews.com (Vbulletin),,94071,Hashmob,vBulletin >= v3.8.5
 Curaden.de,,76388,Hashmob,md5($salt.$pass)
 curadenacademy.com [bcrypt],,10284,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -635,7 +636,7 @@ Gawker.com,,195184,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 slpremium.ru,,738202,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 ShortEdition.com,,55658,Hashmob,sha512($salt.$pass)
 OpenRaid.org [phpBB3],,457078,Hashmob,phpass
-Guntrader.uk,,121116,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+Guntrader.uk,,121115,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 fairytailhentaidb.com,,21363,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 fairytailhentaidb.com [phpBB3],,728,Hashmob,phpass
 Gamergen.com,,935963,Hashmob,phpass
@@ -664,7 +665,7 @@ Storybird.com [djangosha1],,1384815,Hashmob,Django (SHA-1)
 Storenvy.com,,9682746,Hashmob,Ruby on Rails Restful-Authentication
 Forums.xkcd.com,,546466,Hashmob,phpass
 Forums.xkcd.com [bcrypt],,15149,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Cafepress.com,,5902984,Hashmob,"nsldap, SHA-1(Base64), Netscape LDAP SHA"
+Cafepress.com,,5902983,Hashmob,"nsldap, SHA-1(Base64), Netscape LDAP SHA"
 Bitcointalk.org,,450355,Hashmob,"sha256crypt $5$, SHA256 (Unix)"
 Bitcointalk.org [sha1],,44865,Hashmob,SHA1
 Beedoo.com.br,,432120,Hashmob,MD5
@@ -683,7 +684,7 @@ ostrov-shop.by,,765462,Hashmob,"sha512crypt $6$, SHA512 (Unix)"
 mmo-db.com,,28003,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 minecoin.com,,906627,Hashmob,AuthMe sha256
 espresso-jobs.com,,87781,Hashmob,phpass
-espresso-jobs.com [bcrypt],,22136,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+espresso-jobs.com [bcrypt],,22134,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 bhfcouriers.com.au,,11468,Hashmob,MD5
 Zamzamdirect.com,,16272,Hashmob,MD5
 Verygames.com,,21809,Hashmob,vBulletin >= v3.8.5
@@ -702,7 +703,7 @@ Nterone.com,,203091,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Narutorp.net,,98998,Hashmob,vBulletin < v3.8.5
 Multibux.org,,32244,Hashmob,vBulletin < v3.8.5
 Masterforex-v.org,,166699,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-Lifeofpix.com,,175857,Hashmob,phpass
+Lifeofpix.com,,175842,Hashmob,phpass
 Killbillet.com [bcrypt],,33468,Hashmob,bcrypt(md5($pass))
 Killbillet.com,,78297,Hashmob,vBulletin >= v3.8.5
 Goninja.de,,161149,Hashmob,vBulletin < v3.8.5
@@ -711,14 +712,14 @@ Gamershood.com,,85928,Hashmob,vBulletin >= v3.8.5
 Forums.webzen.com,,208900,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fortniteporn.org [phpass],,53696,Hashmob,phpass
 Fortniteporn.org,,21191,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-FoodFood.com,,62370,Hashmob,phpass
+FoodFood.com,,62367,Hashmob,phpass
 Exclusivelygames.com,,13692,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ecb.co.uk,,28328,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Ecb.co.uk [md5],,14069,Hashmob,MD5
 Darkwindforums.com,,112923,Hashmob,MD5
 Czforito.com,,57846,Hashmob,vBulletin < v3.8.5
 Czforito.com [bcrypt],,27085,Hashmob,bcrypt(md5($pass))
-Cpokemon.com [vbulletin],,71371,Hashmob,vBulletin >= v3.8.5
+Cpokemon.com [vbulletin],,71372,Hashmob,vBulletin >= v3.8.5
 Cpokemon.com [bcrypt],,220,Hashmob,bcrypt(md5($pass))
 Cosforums.com,,101009,Hashmob,vBulletin < v3.8.5
 Comunidadzero.com,,57838,Hashmob,vBulletin < v3.8.5
@@ -728,7 +729,7 @@ AlpineReplay.com,,632158,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Monstercars.nl,,17902,Hashmob,"osCommerce, xt:Commerce"
 Tappware.com,,779,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 PurePC.pl,,124310,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-Aussiearcade.com,,18975,Hashmob,vBulletin >= v3.8.5
+Aussiearcade.com,,18976,Hashmob,vBulletin >= v3.8.5
 Aussiearcade.com [bcrypt],,652,Hashmob,bcrypt(md5($pass))
 LupaWorld.com,,523869,Hashmob,vBulletin < v3.8.5
 umebluje.pl [prestashop],,9708,Hashmob,PrestaShop
@@ -752,13 +753,13 @@ ShopSoft24.de,,344,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 AndroidLista.com,,70265,Hashmob,sha1($salt.$pass)
 Zumvu.com,,169892,Hashmob,MD5
 CentralTickets.co.uk,,457144,Hashmob,SHA1
-1Win.com Partners,,523665,Hashmob,SHA2-256
+1Win.com Partners,,443491,Hashmob,SHA2-256
 1Win.com,,73444633,Hashmob,sha256($pass.$salt)
-Nursing.com,,530949,Hashmob,phpass
+Nursing.com,,530948,Hashmob,phpass
 Tvoe.ru,,2268605,Hashmob,"sha512crypt $6$, SHA512 (Unix)"
 FastBalloons.com,,62492,Hashmob,MD5
 AniDub.pro,,56107,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-Freecycle.org,,1807634,Hashmob,MD5
+Freecycle.org,,1807633,Hashmob,MD5
 CrazyHD.com,,263632,Hashmob,MD5
 eSoundz.com,,896,Hashmob,phpass
 AnimeLeague.com,,24213,Hashmob,vBulletin >= v3.8.5
@@ -766,7 +767,7 @@ AnimeLeague.com [bcrypt],,13247,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Bar-Equipment.com [bCrypt],,849,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Subsunacs.net,,27516,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Thelastdoor.com,,130549,Hashmob,phpass
-PureIncubation.com,,3182134,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+PureIncubation.com,,3182133,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 InfinityLearn.com,,723093,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Chudbuds.lol,,3616,Hashmob,Python passlib pbkdf2-sha512
 Bar-Equipment.com,,64755,Hashmob,md5($salt.$pass)
@@ -774,11 +775,11 @@ AuroraFN.dev,,125599,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HubbleConnected.com,,441766,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 JMBullion.com,,485329,Hashmob,phpass
 MegaModels.pl,,176429,Hashmob,SHA1
-UpToSchoolWorksheets.com,,81787,Hashmob,MD5
+UpToSchoolWorksheets.com,,81786,Hashmob,MD5
 RealDudesInc.com,,101872,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 MMGfusion.com [olsnewprod],,10738,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 KitchenPal.com,,146428,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HLTV.org [bcrypt],,248913,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+HLTV.org [bcrypt],,248912,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HLTV.org [GoRainbowThis],,319875,Hashmob,(unsupported) md5(md5($plain).md5($plain).md5($plain).md5($plain).$salt)
 Goku.watch,,87854,Hashmob,SHA1
 Goku.watch [bcrypt],,15885,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -794,7 +795,7 @@ ChiefTalk.com [2711],,7286,Hashmob,vBulletin >= v3.8.5
 ChiefTalk.com [2611],,22678,Hashmob,vBulletin < v3.8.5
 Chibi-Akihabara.com [Presta],,33300,Hashmob,PrestaShop
 Chibi-Akihabara.com [BCrypt],,39407,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-CarParts.bg,,5690,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+CarParts.bg,,5689,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 CarMedia.bg,,4974,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Areavag.com,,91469,Hashmob,vBulletin >= v3.8.5
 AirsoftStation.com,,74271,Hashmob,Django (PBKDF2-SHA256)
@@ -806,7 +807,7 @@ GamePlanet.com,,1691457,Hashmob,md5($salt.$pass)
 CutOut.pro,,1826231,Hashmob,md5($pass.$salt)
 demo.qampus.net,,13078,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 datalinkek.com,,80246,Hashmob,vBulletin >= v3.8.5
-UKScrappers.com,,50438,Hashmob,vBulletin < v3.8.5
+UKScrappers.com,,50439,Hashmob,vBulletin < v3.8.5
 Tendenz.bg,,45671,Hashmob,"osCommerce, xt:Commerce"
 GamingMonk.com,,609360,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fantamatic.com,,57420,Hashmob,MD5
@@ -857,14 +858,14 @@ Capitalgames.com,,448526,Hashmob,vBulletin >= v3.8.5
 Bsaber.com,,624521,Hashmob,phpass
 Boheme.com.ua,,73683,Hashmob,"osCommerce, xt:Commerce"
 CallOfGods.com [MD5],,1823434,Hashmob,MD5
-SlideTeam.net,,1462188,Hashmob,md5($salt.$pass)
+SlideTeam.net,,1462187,Hashmob,md5($salt.$pass)
 SlideTeam.net [Magento],,936,Hashmob,sha256($salt.$pass)
 MagicDuel.com,,109399,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Fitmart.de,,336408,Hashmob,sha512($pass.$salt)
 Fitmart.de [md5],,94637,Hashmob,md5($pass.$salt)
 DreamConsole.com,,240490,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 CBJDiffusion.com,,134467,Hashmob,MD5
-Akargo.com,,10812,Hashmob,OpenCart
+Akargo.com,,10811,Hashmob,OpenCart
 Brews-bros.com,,19629,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 Bourguignonbois.be,,10328,Hashmob,PrestaShop
 BGHelp.co.uk [2711],,34696,Hashmob,vBulletin >= v3.8.5
@@ -890,7 +891,7 @@ LeagueSpy.com,,146555,Hashmob,phpass
 SpaceTimeStudios.com,,7796333,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 level.travel,,317986,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 MovieForums.com,,26287,Hashmob,vBulletin < v3.8.5
-THCTalk.com [2711],,63163,Hashmob,vBulletin >= v3.8.5
+THCTalk.com [2711],,63164,Hashmob,vBulletin >= v3.8.5
 Rebonz.co.kr,,1128857,Hashmob,MySQL4.1/MySQL5
 PoorShark.com (md5),,2251,Hashmob,MD5
 THCTalk.com [2611],,18693,Hashmob,vBulletin < v3.8.5
@@ -905,7 +906,7 @@ OS-Scape.com,,464480,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 forums.spacetimestudios.com,,181767,Hashmob,vBulletin >= v3.8.5
 GuruFocus.com (md5),,168570,Hashmob,MD5
 mumayi (md5),,132479,Hashmob,MD5
-GuruFocus.com (bcrypt),,1691297,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+GuruFocus.com (bcrypt),,1691296,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 doxbin.com (bcrypt),,51244,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 chattertzu (IPB),,58381,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 BDSMSutra.com,,45512,Hashmob,md5($salt.$pass)
@@ -926,12 +927,12 @@ Youhack.ru,,27131,Hashmob,md5(md5($pass))
 Sythe.org,,403290,Hashmob,vBulletin < v3.8.5
 Ulmon.com,,1274383,Hashmob,bcrypt(sha1($pass))
 toontownalleybanned,,70,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-Verified.cash,,24812,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+Verified.cash,,24813,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 lolzteam.ru,,21321,Hashmob,vBulletin >= v3.8.5
 Kixify.com,,2187803,Hashmob,MD5
 HomeRefill.com.br,,190634,Hashmob,sha512($pass.$salt)
 Onlinetrade.ru,,1100918,Hashmob,MD5
-NFLRush.com,,385977,Hashmob,MD5
+NFLRush.com,,385976,Hashmob,MD5
 happy-hack.ru,,17109,Hashmob,md5(md5($pass))
 avtoto.ru,,459497,Hashmob,MD5
 Exvagos.com,,2122353,Hashmob,vBulletin < v3.8.5
@@ -949,14 +950,14 @@ EpicNPC.com,,400065,Hashmob,vBulletin >= v3.8.5
 datehotbrunettes.com,,1130829,Hashmob,MD5
 community.tribot.org,,22779,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 scufgaming,,2809,Hashmob,phpass
-Neonet.pl salted,,212613,Hashmob,md5(md5($pass).md5($salt))
+Neonet.pl salted,,212614,Hashmob,md5(md5($pass).md5($salt))
 fuelly.com,,192255,Hashmob,vBulletin < v3.8.5
-streamcraft.com bcrypt,,1260298,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+streamcraft.com bcrypt,,1260297,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 ClickASnap.com bcrypt,,232482,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Powerbot.org,,536590,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 ChelseaFCForums.com,,25900,Hashmob,phpass
 dev.dota2.com,,436181,Hashmob,vBulletin >= v3.8.5
-GGCorp.me,,2500521,Hashmob,vBulletin < v3.8.5
+GGCorp.me,,2500520,Hashmob,vBulletin < v3.8.5
 r2sales.com,,20257,Hashmob,sha256($pass.$salt)
 ClashOfClansBuilder.com,,532398,Hashmob,MD5
 evonyp2,,7149358,Hashmob,MD5
@@ -996,12 +997,12 @@ Hjedd.com,,12739823,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 assoc.pension.bg,,55474,Hashmob,MD5
 Text.ru,,3347823,Hashmob,MD5
 devx,,47816,Hashmob,vBulletin < v3.8.5
-deshhosting.com,,131,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+deshhosting.com,,130,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Battlefy.com,,81783,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 1fj.ru mysql5,,85,Hashmob,MySQL4.1/MySQL5
 1fj.ru,,1917,Hashmob,MySQL323
 Battlefy.com sha1,,7766,Hashmob,sha1($salt.$pass)
-rosasidan.ws,,54312,Hashmob,MD5
+rosasidan.ws,,54311,Hashmob,MD5
 jdbbx.com,,2690080,Hashmob,MD5
 smarthome.rt.ru,,262074,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 cardingmafia2017,,186395,Hashmob,vBulletin < v3.8.5
@@ -1012,9 +1013,9 @@ cardingmaestro,,132862,Hashmob,vBulletin < v3.8.5
 webhostingtalk,,600884,Hashmob,vBulletin >= v3.8.5
 nordicgames,,157680,Hashmob,vBulletin < v3.8.5
 thegooddrugsguide,,80125,Hashmob,vBulletin < v3.8.5
-wordlmap,,70541,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+wordlmap,,70540,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 narutoforums,,236107,Hashmob,vBulletin < v3.8.5
-ipmartbg,,172816,Hashmob,vBulletin >= v3.8.5
+ipmartbg,,172815,Hashmob,vBulletin >= v3.8.5
 netdoktor.se,,57831,Hashmob,SHA1
 RedDoorz.com,,4959810,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 dacgroup,,97197,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1028,15 +1029,15 @@ craftsforum,,143138,Hashmob,vBulletin >= v3.8.5
 narutobase,,230443,Hashmob,vBulletin >= v3.8.5
 warcraftmovies,,418315,Hashmob,vBulletin < v3.8.5
 VimeWorld.ru,,2143797,Hashmob,MD5
-dlhforum,,3110583,Hashmob,vBulletin >= v3.8.5
-rnorg,,231238,Hashmob,MD5
+dlhforum,,3110582,Hashmob,vBulletin >= v3.8.5
+rnorg,,231237,Hashmob,MD5
 LGE.com,,61924,Hashmob,NTLM
 scrollsoflore,,60483,Hashmob,vBulletin < v3.8.5
 streamcraft.com,,426580,Hashmob,md5(md5($pass))
 mywordbook,,138133,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-SonicBids.com,,601823,Hashmob,Django (PBKDF2-SHA256)
+SonicBids.com,,601824,Hashmob,Django (PBKDF2-SHA256)
 darkstargaming,,2368,Hashmob,vBulletin < v3.8.5
-hellforum,,1323,Hashmob,SHA1
+hellforum,,1324,Hashmob,SHA1
 ghostmarket,,3280,Hashmob,phpass
 skillpvp,,5063,Hashmob,MD5
 webmastersvnmese,,1812,Hashmob,vBulletin >= v3.8.5
@@ -1047,18 +1048,18 @@ xhbb2b333m3bqobt,,2722,Hashmob,SHA1
 ps3court,,8225,Hashmob,vBulletin < v3.8.5
 toroscoleados,,24115,Hashmob,MD5
 toontownalley,,2484,Hashmob,vBulletin < v3.8.5
-rustyinplaces,,1202,Hashmob,phpass
+rustyinplaces,,1201,Hashmob,phpass
 drakoria,,5227,Hashmob,MD5
 crankgaming,,12443,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 uudhz333oblcbsru,,1120,Hashmob,phpass
 hawkingtech,,8934,Hashmob,MD5
-ummahboard,,157,Hashmob,vBulletin >= v3.8.5
+ummahboard,,156,Hashmob,vBulletin >= v3.8.5
 minecraftnewsforum,,5699,Hashmob,vBulletin >= v3.8.5
 thelovelogic,,928,Hashmob,vBulletin >= v3.8.5
 hostclub,,593,Hashmob,md5($salt.$pass)
 customcombatgaming,,21524,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 renntrack,,4121,Hashmob,vBulletin >= v3.8.5
-gamekeys,,25935,Hashmob,vBulletin >= v3.8.5
+gamekeys,,25934,Hashmob,vBulletin >= v3.8.5
 unidev,,9191,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 poodlecorp,,2342,Hashmob,SHA2-512
 downloadpolitics,,1925,Hashmob,vBulletin >= v3.8.5
@@ -1067,7 +1068,7 @@ vip-cheats,,129,Hashmob,vBulletin >= v3.8.5
 leaguemode,,2968,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 radicalexploitsbcrypt,,2649,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 vb4pixelgoose,,1747,Hashmob,vBulletin >= v3.8.5
-ifkueryn4mbe4ir6,,74,Hashmob,SHA1
+ifkueryn4mbe4ir6,,75,Hashmob,SHA1
 borderlands2forum,,8361,Hashmob,vBulletin >= v3.8.5
 megatorrent,,7693,Hashmob,MD5
 forumsrelicnews,,7280,Hashmob,vBulletin < v3.8.5
@@ -1085,7 +1086,7 @@ matecraft,,1723,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 rsbuddysample,,3874,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 forumwebmaster,,7191,Hashmob,vBulletin < v3.8.5
 runebit,,1194,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-lastlightforum,,15350,Hashmob,vBulletin >= v3.8.5
+lastlightforum,,15349,Hashmob,vBulletin >= v3.8.5
 candypvp,,2955,Hashmob,SHA2-256
 respawnstresser,,359,Hashmob,SHA1
 esportsindo,,2270,Hashmob,vBulletin >= v3.8.5
@@ -1098,13 +1099,13 @@ canva,,53110424,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 linuxmint,,144516,Hashmob,phpass
 ChatBooks.com,,2642634,Hashmob,sha512($pass.$salt)
 crackingitaly,,18130,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-cs-kings,,41123,Hashmob,vBulletin >= v3.8.5
-cod247,,48395,Hashmob,vBulletin >= v3.8.5
+cs-kings,,41122,Hashmob,vBulletin >= v3.8.5
+cod247,,48394,Hashmob,vBulletin >= v3.8.5
 ps3iso,,298167,Hashmob,vBulletin >= v3.8.5
 stresserclub,,1246,Hashmob,sha1(md5($pass))
-gpotato,,1168750,Hashmob,md5($salt.$pass)
+gpotato,,1168749,Hashmob,md5($salt.$pass)
 fragnet,,43901,Hashmob,md5($salt.$pass)
-forumtwt-inc,,4937,Hashmob,vBulletin < v3.8.5
+forumtwt-inc,,4936,Hashmob,vBulletin < v3.8.5
 doublefinish,,496,Hashmob,vBulletin >= v3.8.5
 pingpong,,37965,Hashmob,MD5
 lararforbundet,,225987,Hashmob,MD5
@@ -1118,38 +1119,38 @@ italianhax,,7518,Hashmob,vBulletin >= v3.8.5
 ragebooter,,1281,Hashmob,SHA1
 krypticbooter,,1124,Hashmob,SHA1
 gamesforlife,,35839,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-bfhax,,1365,Hashmob,vBulletin >= v3.8.5
+bfhax,,1364,Hashmob,vBulletin >= v3.8.5
 VuzeVPN.com,,19867,Hashmob,MD5
 cardforums,,133368,Hashmob,vBulletin < v3.8.5
 h1z1forum,,10738,Hashmob,vBulletin < v3.8.5
-justlinux,,76919,Hashmob,vBulletin < v3.8.5
+justlinux,,76918,Hashmob,vBulletin < v3.8.5
 nexxx,,3277,Hashmob,MD5
 uafclan,,1752,Hashmob,vBulletin < v3.8.5
-Telderi.ru,,134715,Hashmob,MD5
-peforum,,15676,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-warseer,,106725,Hashmob,vBulletin < v3.8.5
-tuxedocrew,,149806,Hashmob,vBulletin >= v3.8.5
+Telderi.ru,,134714,Hashmob,MD5
+peforum,,15675,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+warseer,,106724,Hashmob,vBulletin < v3.8.5
+tuxedocrew,,149805,Hashmob,vBulletin >= v3.8.5
 kwork.ru,,148408,Hashmob,MD5
 NVIDIA NTDS,,66358,Hashmob,NTLM
 teamxecuter,,284864,Hashmob,vBulletin < v3.8.5
 tango,,1470,Hashmob,md5(md5($pass))
-paypalsucks,,63546,Hashmob,MySQL323
+paypalsucks,,63545,Hashmob,MySQL323
 repz,,110377,Hashmob,phpass
 rigorandmortis,,415,Hashmob,vBulletin >= v3.8.5
 rutgers,,329240,Hashmob,vBulletin < v3.8.5
-elobuddy,,177371,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+elobuddy,,177370,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 searchdataonline,,490,Hashmob,SHA2-512
 boatlocal,,2231,Hashmob,vBulletin < v3.8.5
-HauteLook,,3906529,Hashmob,md5($pass.$salt)
+HauteLook,,3906528,Hashmob,md5($pass.$salt)
 HauteLook bcrypt,,20187279,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 forumpitofwar,,1308,Hashmob,vBulletin < v3.8.5
-tmoxh4kr5xfnvxun,,82565,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+tmoxh4kr5xfnvxun,,82564,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 psx-scene,,363872,Hashmob,vBulletin >= v3.8.5
 Zacks.com,,1982423,Hashmob,SHA2-256
 Shein.com,,25318749,Hashmob,MD5
 planeetman,,98,Hashmob,vBulletin >= v3.8.5
-vrtalk,,2366,Hashmob,vBulletin >= v3.8.5
-gamerxserver,,4414,Hashmob,vBulletin >= v3.8.5
+vrtalk,,2365,Hashmob,vBulletin >= v3.8.5
+gamerxserver,,4413,Hashmob,vBulletin >= v3.8.5
 pokemonuranium,,23656,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 draftsmarts,,2751,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 blackops2forum,,14255,Hashmob,vBulletin < v3.8.5
@@ -1158,14 +1159,14 @@ futhead,,14670,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 bfdgvsatxh2ure7j,,3703,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 belegal,,1,Hashmob,vBulletin >= v3.8.5
 websanguo,,472533,Hashmob,vBulletin < v3.8.5
-foxitsoftware,,514043,Hashmob,vBulletin < v3.8.5
+foxitsoftware,,514042,Hashmob,vBulletin < v3.8.5
 sumotorrent,,207177,Hashmob,MD5
-carderpro,,73978,Hashmob,vBulletin >= v3.8.5
-epochmod,,21889,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+carderpro,,73977,Hashmob,vBulletin >= v3.8.5
+epochmod,,21888,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 forumsfreeholdentertainment,,1023,Hashmob,vBulletin >= v3.8.5
 grindfactor,,626,Hashmob,vBulletin >= v3.8.5
 united-muscle,,5042,Hashmob,vBulletin >= v3.8.5
-forumspennypop,,8219,Hashmob,vBulletin < v3.8.5
+forumspennypop,,8218,Hashmob,vBulletin < v3.8.5
 co188.com,,6617614,Hashmob,MD5
 gamesforum,,76625,Hashmob,vBulletin < v3.8.5
 webreus,,66608,Hashmob,"descrypt, DES (Unix), Traditional DES"
@@ -1178,13 +1179,13 @@ crackcommunity,,19166,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 thishabbo,,27974,Hashmob,vBulletin >= v3.8.5
 planet3dnow,,110460,Hashmob,vBulletin < v3.8.5
 mmokings,,68164,Hashmob,MD5
-infowars,,43775,Hashmob,MD5
-Wattpad.com bcrypt,,145899381,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+infowars,,43774,Hashmob,MD5
+Wattpad.com bcrypt,,145899380,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 joygames.com,,17551515,Hashmob,vBulletin < v3.8.5
 myheritage,,109968880,Hashmob,sha1($pass.$salt)
 AimWare.net,,246984,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-campgroundmaster,,1092,Hashmob,vBulletin >= v3.8.5
-fashionfantasy,,1223397,Hashmob,MD5
+campgroundmaster,,1091,Hashmob,vBulletin >= v3.8.5
+fashionfantasy,,1223398,Hashmob,MD5
 playsc,,112353,Hashmob,vBulletin < v3.8.5
 LiveAuctioneers.com,,2333011,Hashmob,MD5
 xbox-sky,,33998,Hashmob,vBulletin < v3.8.5
@@ -1192,40 +1193,40 @@ nifgaming,,1335,Hashmob,vBulletin >= v3.8.5
 metruyen,,48083,Hashmob,vBulletin >= v3.8.5
 protemps.com.sg,,4182,Hashmob,MD5
 Eatigo.com,,992029,Hashmob,MD5
-kstaplh572a5g3a2,,1026,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+kstaplh572a5g3a2,,1025,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 hackreviews,,2164,Hashmob,vBulletin >= v3.8.5
 guildwars2pc,,78501,Hashmob,vBulletin >= v3.8.5
 forumprowrestling,,637,Hashmob,vBulletin >= v3.8.5
-quantumbooter,,42152,Hashmob,sha1($pass.$salt)
+quantumbooter,,42151,Hashmob,sha1($pass.$salt)
 forumsnodoubt,,16020,Hashmob,vBulletin < v3.8.5
 Have I been Pwned V8 (NTLM),,847207847,Hashmob,NTLM
 usdhyip,,145,Hashmob,vBulletin >= v3.8.5
 pokegym,,51542,Hashmob,vBulletin >= v3.8.5
-boarduscho,,24268,Hashmob,vBulletin < v3.8.5
+boarduscho,,24267,Hashmob,vBulletin < v3.8.5
 scriptmafia,,1629,Hashmob,md5(md5($pass))
 booter.io,,4478,Hashmob,SHA1
 forumcheatingdome,,1086,Hashmob,vBulletin >= v3.8.5
-zerotohundred,,173406,Hashmob,vBulletin < v3.8.5
+zerotohundred,,173405,Hashmob,vBulletin < v3.8.5
 leakninja,,2391,Hashmob,vBulletin >= v3.8.5
 hidemyass,,35972,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 jaysbooter,,431,Hashmob,SHA1
 mactorrents,,78004,Hashmob,MD5
 flashstresser,,675,Hashmob,SHA1
 dayzforum,,76043,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-snailgames,,957517,Hashmob,MD5
+snailgames,,957516,Hashmob,MD5
 warinc,,10818,Hashmob,vBulletin < v3.8.5
 inkjetmall,,1610,Hashmob,vBulletin >= v3.8.5
-lifeboat,,4330832,Hashmob,MD5
+lifeboat,,4330831,Hashmob,MD5
 ipmartforum,,2081779,Hashmob,vBulletin < v3.8.5
 deathaddict,,3373,Hashmob,vBulletin >= v3.8.5
 chinaeko,,348338,Hashmob,vBulletin < v3.8.5
-teamwarfare,,762,Hashmob,vBulletin >= v3.8.5
+teamwarfare,,761,Hashmob,vBulletin >= v3.8.5
 mechodownload,,435094,Hashmob,vBulletin < v3.8.5
 thebotnet,,96329,Hashmob,vBulletin < v3.8.5
 tupacfanbase,,28,Hashmob,vBulletin >= v3.8.5
 dbi4nsk4lbwdhufr,,4531,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 whmcs,,106219,Hashmob,md5($salt.$pass)
-sirumem,,126403,Hashmob,vBulletin >= v3.8.5
+sirumem,,126402,Hashmob,vBulletin >= v3.8.5
 dumpbase,,799,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 forumscashisonline,,12451,Hashmob,vBulletin < v3.8.5
 zenstudios,,253483,Hashmob,vBulletin >= v3.8.5
@@ -1242,10 +1243,10 @@ sidekicksforum,,540,Hashmob,vBulletin >= v3.8.5
 stoicstudio,,56092,Hashmob,vBulletin >= v3.8.5
 guildwarspcforum,,3380,Hashmob,phpass
 mspaforums,,180901,Hashmob,vBulletin < v3.8.5
-communityplaykot,,13066,Hashmob,vBulletin < v3.8.5
+communityplaykot,,13065,Hashmob,vBulletin < v3.8.5
 battlescape,,2633,Hashmob,vBulletin >= v3.8.5
-badbuzz,,132617,Hashmob,MD5
-autogeekonline,,41201,Hashmob,vBulletin < v3.8.5
+badbuzz,,132616,Hashmob,MD5
+autogeekonline,,41200,Hashmob,vBulletin < v3.8.5
 aternos,,1239886,Hashmob,md5(sha1($salt).md5($pass))
 artificialaiming,,84944,Hashmob,vBulletin < v3.8.5
 arkforums,,3918,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1254,7 +1255,7 @@ anandtech,,365674,Hashmob,vBulletin < v3.8.5
 aippm,,21,Hashmob,vBulletin < v3.8.5
 accountsupplier.com,,1151,Hashmob,sha1($pass.$salt)
 aarinfantasyjoomla,,107013,Hashmob,Joomla < 2.5.18
-4uck,,9896,Hashmob,vBulletin >= v3.8.5
+4uck,,9895,Hashmob,vBulletin >= v3.8.5
 46vnnzhzwdvfe774,,46443,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 360icons.com,,101867,Hashmob,vBulletin < v3.8.5
 212300.com,,709965,Hashmob,vBulletin < v3.8.5
@@ -1268,7 +1269,7 @@ forums.gamesprite.me,,6193055,Hashmob,vBulletin < v3.8.5
 Jefit.com VB,,8529577,Hashmob,vBulletin >= v3.8.5
 autosportwilly.com,,178957,Hashmob,"osCommerce, xt:Commerce"
 applied.world-psychotherapy.com,,12584,Hashmob,phpass
-africadesk.asia,,885,Hashmob,MD5
+africadesk.asia,,886,Hashmob,MD5
 2flashgames.com,,2485,Hashmob,MD5
 Mayngames,,200000,Hashmob,vBulletin < v3.8.5
 Flashbay.com,,208466,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1281,7 +1282,7 @@ car.passo.co.kr,,252170,Hashmob,MySQL323
 GemPlex.tv,,30280,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 Wecreategame.com,,166350,Hashmob,MD5
 Jam Tangan sha256crypt,,151061,Hashmob,"sha256crypt $5$, SHA256 (Unix)"
-Jam Tangan MD5,,235612,Hashmob,MD5
+Jam Tangan MD5,,235613,Hashmob,MD5
 Dubsmash.com (Part 9),,10256723,Hashmob,Django (PBKDF2-SHA256)
 Dubsmash.com (Part 8),,9910456,Hashmob,Django (PBKDF2-SHA256)
 Dubsmash.com (Part 7),,9915665,Hashmob,Django (PBKDF2-SHA256)
@@ -1314,8 +1315,8 @@ AddictedCheats,,1051,Hashmob,vBulletin >= v3.8.5
 CityBee.LT,,97654,Hashmob,SHA1
 Liker.com,,312849,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 JD.com,,63353212,Hashmob,MD5
-HO[99]__Last.fm 2016,,20872317,Hashmob,MD5
-HO[979]__Newseasims.com (2018),,174543,Hashmob,MD5
+HO[99]__Last.fm 2016,,20872316,Hashmob,MD5
+HO[979]__Newseasims.com (2018),,174541,Hashmob,MD5
 HO[978]__Hackbase.cc,,9802,Hashmob,vBulletin < v3.8.5
 HO[977]__Solomid.net,,40157,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[976]__Cheapassgamer.com,,378284,Hashmob,vBulletin < v3.8.5
@@ -1327,7 +1328,7 @@ HO[953]__Velocitygrabber.net,,1851,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[945]__Time Warner Cable Business Class,,3920,Hashmob,MD5
 HO[944]__Stresser.club,,1245,Hashmob,sha1(md5($pass))
 HO[943]__Hemmelig.com,,22801,Hashmob,MD5
-HO[942]__Gamigo,,6091110,Hashmob,MD5
+HO[942]__Gamigo,,6091108,Hashmob,MD5
 HO[937]__Muzhiwan.com,,4920353,Hashmob,vBulletin < v3.8.5
 HO[9248]__Sandpex.ru,,145944,Hashmob,AuthMe sha256
 HO[9247]__Justpex.ru,,2105,Hashmob,AuthMe sha256
@@ -1335,16 +1336,16 @@ HO[9246]__Amateuradultdating.com,,60,Hashmob,MD5
 HO[91]__Dropbox,,28973159,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[9039]__Bbgpoint.com,,1235015,Hashmob,MD5
 HO[9037]__Subadictos.net,,27258,Hashmob,vBulletin >= v3.8.5
-HO[899]__Have I been Pwned V3,,15594215,Hashmob,SHA1
+HO[899]__Have I been Pwned V3,,15592588,Hashmob,SHA1
 HO[8952]__Gsmhosting.com,,2612855,Hashmob,vBulletin < v3.8.5
 HO[8927]__Timepad.ru,,806,Hashmob,MD5
 HO[8926]__Netease (126.com / 163.com),,111002,Hashmob,MD5
-HO[886]__Taringa.net,,17008945,Hashmob,MD5
+HO[886]__Taringa.net,,17008944,Hashmob,MD5
 HO[8862]__Mahluklar.com.tr,,2822,Hashmob,MySQL4.1/MySQL5
 HO[8861]__Elvan.com.tr,,2065,Hashmob,MySQL4.1/MySQL5
 HO[8860]__Cumhuriyet.com.tr,,1877,Hashmob,MySQL4.1/MySQL5
 HO[8859]__Kopya.com.tr,,6176,Hashmob,MySQL4.1/MySQL5
-HO[8858]__Clashofclans.web.tr,,23575,Hashmob,vBulletin >= v3.8.5
+HO[8858]__Clashofclans.web.tr,,23574,Hashmob,vBulletin >= v3.8.5
 HO[8857]__Koeitecmoeurope.com,,69907,Hashmob,vBulletin < v3.8.5
 HO[8846]__Covconnect.covchurch.org,,4940,Hashmob,SHA1
 HO[8844]__Kodyma.od.ua,,3621,Hashmob,MD5
@@ -1381,19 +1382,19 @@ HO[8695]__Catiewayne.com,,24041,Hashmob,phpass
 HO[8694]__Forumcore.net,,34673,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8693]__Cmdbooter.com,,1515,Hashmob,SHA1
 HO[8692]__Chicagovps.net,,2993,Hashmob,SHA1
-HO[8691]__Crack.com,,19173,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[8691]__Crack.com,,19172,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8690]__Mohackz.mo,,5644,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8689]__Memorybreak.com,,32011,Hashmob,MD5
 HO[8688]__Arenabg.com,,21553,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8682]__Os-scape.com,,4525,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8681]__Palidino.com,,148620,Hashmob,vBulletin >= v3.8.5
 HO[8680]__Spicebristol.co.uk,,402,Hashmob,MD5
-HO[865]__Fuska.nu,,47467,Hashmob,MD5
+HO[865]__Fuska.nu,,47466,Hashmob,MD5
 HO[8637]__Dreamscape317.net,,20779,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8636]__Boxee.tv,,157670,Hashmob,vBulletin >= v3.8.5
 HO[8635]__Kryptonic.pw,,1123,Hashmob,SHA1
 HO[8634]__Inattack.ru,,31503,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[8633]__Forums.pocketmine.net,,15693,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[8633]__Forums.pocketmine.net,,15692,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8628]__Bitscircle.com,,34513,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8627]__Bnktothefuture.com,,17243,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8626]__Plutus.it,,1204,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1413,47 +1414,47 @@ HO[8583]__Americanmafia.org,,2173,Hashmob,MD5
 HO[857]__Admindiscussion.com,,8128,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[8576]__romwe-com,,17258513,Hashmob,"osCommerce, xt:Commerce"
 HO[856]__Mac-torrents.com,,77997,Hashmob,MD5
-HO[855]__Muslimmatch.com,,102451,Hashmob,MD5
+HO[855]__Muslimmatch.com,,102450,Hashmob,MD5
 HO[854]__Ownedcore.com,,138711,Hashmob,vBulletin >= v3.8.5
-HO[853]__Threedollarclick.com,,42698,Hashmob,MD5
+HO[853]__Threedollarclick.com,,42696,Hashmob,MD5
 HO[852]__Zoxxe.eu,,61143,Hashmob,MD5
 HO[851]__Xsyon.com,,16349,Hashmob,vBulletin < v3.8.5
 HO[850]__Xsplit.com,,1400339,Hashmob,phpass
 HO[84]__Badoo,,85376998,Hashmob,MD5
 HO[849]__Xronize.com,,17919,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[848]__Xploder.net,,57287,Hashmob,vBulletin >= v3.8.5
-HO[8480]__Rjrco.in,,170592,Hashmob,MD5
+HO[8480]__Rjrco.in,,170591,Hashmob,MD5
 HO[847]__Wpairsoft.com,,2888,Hashmob,vBulletin >= v3.8.5
-HO[8479]__Dialova.net,,136855,Hashmob,MD5
+HO[8479]__Dialova.net,,136853,Hashmob,MD5
 HO[8477]__Carajkumarrathi.com,,135714,Hashmob,MD5
-HO[8476]__Fondazioneadrianolivetti.it,,126968,Hashmob,MD5
-HO[8475]__Help.pornupload.com,,59937,Hashmob,MD5
+HO[8476]__Fondazioneadrianolivetti.it,,126967,Hashmob,MD5
+HO[8475]__Help.pornupload.com,,59936,Hashmob,MD5
 HO[8474]__Thcfinder.com,,39324,Hashmob,vBulletin >= v3.8.5
-HO[8473]__Ajratax.com,,174413,Hashmob,MD5
+HO[8473]__Ajratax.com,,174411,Hashmob,MD5
 HO[8471]__Etalentum.com,,93053,Hashmob,MD5
 HO[8470]__Inlove24.de,,141471,Hashmob,MD5
 HO[846]__Wjunction.com,,21192,Hashmob,vBulletin < v3.8.5
-HO[8469]__Fintax.co.in,,178360,Hashmob,MD5
+HO[8469]__Fintax.co.in,,178359,Hashmob,MD5
 HO[8468]__Exam.3ddl.org,,267574,Hashmob,MD5
-HO[8467]__Cajindaldexclusive.com,,173320,Hashmob,MD5
-HO[8466]__Magsassociates.com,,172802,Hashmob,MD5
+HO[8467]__Cajindaldexclusive.com,,173318,Hashmob,MD5
+HO[8466]__Magsassociates.com,,172801,Hashmob,MD5
 HO[8465]__Fraud-news.com,,62999,Hashmob,vBulletin >= v3.8.5
 HO[8464]__Ramsanjay.com,,174935,Hashmob,MD5
 HO[8463]__Mavpabasket.com,,213754,Hashmob,MD5
-HO[8462]__Suzukidpmbekasi.co.id,,66301,Hashmob,MD5
+HO[8462]__Suzukidpmbekasi.co.id,,66300,Hashmob,MD5
 HO[8461]__Vinexpress.ro,,44187,Hashmob,Joomla < 2.5.18
 HO[845]__Wiiuiso.com,,323153,Hashmob,vBulletin >= v3.8.5
 HO[8458]__Mail.edgeofexistence.org,,196515,Hashmob,phpass
 HO[8457]__Giorgiotave.it,,19744,Hashmob,vBulletin >= v3.8.5
 HO[8456]__Android-indonesia.com,,92086,Hashmob,Joomla < 2.5.18
-HO[8452]__Audiocircuit.com,,236991,Hashmob,MD5
-HO[8451]__Examinfo.donhi.com.tw,,116948,Hashmob,MD5
+HO[8452]__Audiocircuit.com,,236987,Hashmob,MD5
+HO[8451]__Examinfo.donhi.com.tw,,116946,Hashmob,MD5
 HO[8450]__Upnito.sk,,108072,Hashmob,MD5
 HO[8449]__Juviscorp.co.kr,,115666,Hashmob,MySQL4.1/MySQL5
 HO[8448]__Maiestas.org,,60582,Hashmob,vBulletin >= v3.8.5
 HO[8447]__Pornminded.com,,102334,Hashmob,SHA1
-HO[8445]__Cabca.in,,136546,Hashmob,MD5
-HO[8444]__Contest.mmosite.com,,105619,Hashmob,MD5
+HO[8445]__Cabca.in,,136543,Hashmob,MD5
+HO[8444]__Contest.mmosite.com,,105618,Hashmob,MD5
 HO[8443]__Xn--ob0b980af6g6xd.kr,,129620,Hashmob,MD5
 HO[8442]__Globalminwon.com,,129163,Hashmob,MD5
 HO[8441]__Download1.mios.com,,93979,Hashmob,SHA1
@@ -1461,7 +1462,7 @@ HO[8440]__Excitinglives.com,,204422,Hashmob,"osCommerce, xt:Commerce"
 HO[8439]__Teamcrc.com,,70757,Hashmob,MD5
 HO[8438]__Sbntown.com,,68917,Hashmob,vBulletin < v3.8.5
 HO[8437]__Admin.blplibrary.com,,67249,Hashmob,MD5
-HO[8436]__Guitariff.net,,63805,Hashmob,MD5
+HO[8436]__Guitariff.net,,63803,Hashmob,MD5
 HO[8435]__Bomberoscordoba.com.ar,,66881,Hashmob,phpass
 HO[8434]__Fivetier.com,,212286,Hashmob,MD5
 HO[8433]__Kidjob.co.kr,,120127,Hashmob,MySQL4.1/MySQL5
@@ -1471,50 +1472,50 @@ HO[842]__Vintage-erotica-forum.com,,41661,Hashmob,vBulletin < v3.8.5
 HO[8421]__Surinpao.org,,310335,Hashmob,SHA1
 HO[841]__Videoredo.net,,33128,Hashmob,md5(md5(md5($pass)).$salt)
 HO[8419]__Indiana.drivingbrilliance.com,,51329,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[8418]__Casunil.com,,168206,Hashmob,MD5
+HO[8418]__Casunil.com,,168205,Hashmob,MD5
 HO[8417]__Barrdriving.us,,49680,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8416]__Forum.nedug.ru,,49675,Hashmob,vBulletin < v3.8.5
 HO[8415]__Superteachertools.us,,37801,Hashmob,md5($salt.$pass)
-HO[8414]__24-fr.com,,222069,Hashmob,MD5
+HO[8414]__24-fr.com,,222068,Hashmob,MD5
 HO[8412]__Forums.superbetter.com,,74382,Hashmob,vBulletin >= v3.8.5
 HO[8410]__Elchkkg.edu.hk,,167476,Hashmob,md5($pass.$salt)
 HO[840]__Veganforum.com,,2747,Hashmob,vBulletin >= v3.8.5
-HO[8407]__Insolvencyresolutions.com,,148668,Hashmob,MD5
-HO[8406]__Sureshbansalca.com,,146894,Hashmob,MD5
+HO[8407]__Insolvencyresolutions.com,,148665,Hashmob,MD5
+HO[8406]__Sureshbansalca.com,,146892,Hashmob,MD5
 HO[8405]__Iitbrain.com,,378659,Hashmob,MD5
 HO[8404]__Funded.com,,76236,Hashmob,md5($salt.$pass)
-HO[8403]__Owners.ne.jp,,183100,Hashmob,MD5
+HO[8403]__Owners.ne.jp,,183099,Hashmob,MD5
 HO[8401]__Oyunkayit.com,,290811,Hashmob,phpass
 HO[8400]__Radioreference.com,,207388,Hashmob,MD5
 HO[839]__Vbulletin.org,,482767,Hashmob,vBulletin < v3.8.5
-HO[8399]__Outix.co,,189827,Hashmob,MD5
+HO[8399]__Outix.co,,189825,Hashmob,MD5
 HO[8397]__Quicklyuninstall.com,,188866,Hashmob,phpass
-HO[8396]__Streoapp.com,,178345,Hashmob,MD5
+HO[8396]__Streoapp.com,,178343,Hashmob,MD5
 HO[8395]__Uninstallfix.com,,264102,Hashmob,phpass
 HO[8394]__Openfilekit.com,,186044,Hashmob,phpass
-HO[8393]__Casksultania.com,,159523,Hashmob,MD5
+HO[8393]__Casksultania.com,,159522,Hashmob,MD5
 HO[8392]__Emagist.com,,116819,Hashmob,phpass
 HO[8390]__Tokyocreative.jp,,164344,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[838]__Vbulletin.com,,485328,Hashmob,vBulletin < v3.8.5
-HO[8389]__Soniguptaandassociates.com,,143517,Hashmob,MD5
-HO[8388]__Cagsco.com,,147155,Hashmob,MD5
+HO[8389]__Soniguptaandassociates.com,,143516,Hashmob,MD5
+HO[8388]__Cagsco.com,,147154,Hashmob,MD5
 HO[8386]__Chinnapareddyandco.com,,154680,Hashmob,MD5
 HO[8385]__Aptekacentrum.lublin.pl,,176969,Hashmob,MD5
 HO[8384]__Andrei1.ru,,86987,Hashmob,vBulletin >= v3.8.5
 HO[8383]__Parkerstech.com,,128311,Hashmob,md5($salt.$pass)
 HO[8382]__Zp3.com,,167609,Hashmob,MD5
 HO[8381]__Musicians.allaboutjazz.com,,168419,Hashmob,MD5
-HO[8380]__Vresparea.com,,152979,Hashmob,MD5
+HO[8380]__Vresparea.com,,152978,Hashmob,MD5
 HO[837]__Vbulletin-germany.org,,11913,Hashmob,vBulletin >= v3.8.5
-HO[8379]__Noclegi-tiane.com,,195648,Hashmob,MD5
+HO[8379]__Noclegi-tiane.com,,195646,Hashmob,MD5
 HO[8378]__Vcanbuy.com,,115885,Hashmob,sha1($salt.$pass)
 HO[8377]__Lhworld.jp,,108903,Hashmob,SHA1
 HO[8376]__Takethemameal.com,,174218,Hashmob,MD5
-HO[8375]__Sipmassociates.com,,170958,Hashmob,MD5
-HO[8374]__Vysagdeo.co.in,,170828,Hashmob,MD5
-HO[8373]__Ajdcoprofessionals.com,,170819,Hashmob,MD5
-HO[8372]__Rcadelhi.in,,170714,Hashmob,MD5
-HO[8371]__Hamca.co.in,,170723,Hashmob,MD5
+HO[8375]__Sipmassociates.com,,170957,Hashmob,MD5
+HO[8374]__Vysagdeo.co.in,,170825,Hashmob,MD5
+HO[8373]__Ajdcoprofessionals.com,,170816,Hashmob,MD5
+HO[8372]__Rcadelhi.in,,170711,Hashmob,MD5
+HO[8371]__Hamca.co.in,,170722,Hashmob,MD5
 HO[836]__Hacking.rs,,4075,Hashmob,vBulletin >= v3.8.5
 HO[8369]__Flyermeyer.de,,4084,Hashmob,SHA1
 HO[8368]__Chess-tigers.de,,2177,Hashmob,MD5
@@ -1539,7 +1540,7 @@ HO[8351]__Vivagames.me,,494235,Hashmob,vBulletin < v3.8.5
 HO[8350]__Forum.risengames.me,,4997987,Hashmob,vBulletin < v3.8.5
 HO[834]__Vbforums.com,,65396,Hashmob,vBulletin >= v3.8.5
 HO[833]__Unrealengine.com,,521242,Hashmob,vBulletin >= v3.8.5
-HO[8339]__Blackhumor.gr,,61899,Hashmob,MD5
+HO[8339]__Blackhumor.gr,,61897,Hashmob,MD5
 HO[832]__Twcenter.net,,483902,Hashmob,vBulletin >= v3.8.5
 HO[8328]__Volleyball-online.de,,4653,Hashmob,MySQL4.1/MySQL5
 HO[8327]__9811214693.ru,,6518,Hashmob,md5($pass.$salt)
@@ -1548,12 +1549,12 @@ HO[8324]__Ebong.ru,,14219,Hashmob,MD5
 HO[8323]__Orangefarm.co.kr,,10453,Hashmob,MySQL323
 HO[8322]__Pk-kids.com,,18129,Hashmob,MD5
 HO[8321]__Essenzastore.it,,6700,Hashmob,"osCommerce, xt:Commerce"
-HO[8320]__Autodoctor.od.ua,,8591,Hashmob,MD5
+HO[8320]__Autodoctor.od.ua,,8590,Hashmob,MD5
 HO[831]__Triphobo.com,,250156,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8319]__Dailyprayer.us,,26359,Hashmob,phpass
 HO[8318]__Honvsage.usacan.org,,2428,Hashmob,MD5
 HO[8317]__Cmw-angeln.de,,9591,Hashmob,MD5
-HO[8316]__Usedcorvettesonline.com,,18504,Hashmob,MD5
+HO[8316]__Usedcorvettesonline.com,,18503,Hashmob,MD5
 HO[8315]__Photoniceye.ch,,1863,Hashmob,"osCommerce, xt:Commerce"
 HO[8314]__Lavera-shop.com,,3547,Hashmob,"osCommerce, xt:Commerce"
 HO[8312]__Music.larp.ru,,1238,Hashmob,SHA1
@@ -1570,7 +1571,7 @@ HO[8301]__Demo.cm-bauguide.de,,7220,Hashmob,SHA1
 HO[829]__Titanquest.net,,20804,Hashmob,vBulletin >= v3.8.5
 HO[8297]__Militaria-mahnke.de,,2399,Hashmob,"osCommerce, xt:Commerce"
 HO[8295]__Ebookmall.co.kr,,3334,Hashmob,MySQL4.1/MySQL5
-HO[8294]__Medlib.ru,,8300,Hashmob,Drupal7
+HO[8294]__Medlib.ru,,8299,Hashmob,Drupal7
 HO[8293]__Naplesrentals.com,,10184,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8292]__Ironsidecomputers,,20272,Hashmob,"osCommerce, xt:Commerce"
 HO[8291]__Skart-info.ru,,4551,Hashmob,phpass
@@ -1583,7 +1584,7 @@ HO[827]__Thetechgame.com,,63787,Hashmob,MD5
 HO[8278]__Clubdoingresso.com,,76270,Hashmob,MD5
 HO[8277]__Intelliseeds.us,,10969,Hashmob,MD5
 HO[826]__Theflirtingshack2.com,,7283,Hashmob,vBulletin < v3.8.5
-HO[8269]__Seoclerk.com,,460441,Hashmob,MD5
+HO[8269]__Seoclerk.com,,460439,Hashmob,MD5
 HO[8268]__Loanbase.com,,17911,Hashmob,MD5
 HO[8267]__Kontrolfreek.com,,299887,Hashmob,md5($salt.$pass)
 HO[825]__Thefappening.so,,179028,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1600,15 +1601,15 @@ HO[8213]__Meetmaster.ru,,369989,Hashmob,md5(md5($pass))
 HO[8212]__Omni-interconsult.com,,202183,Hashmob,md5($pass.$salt)
 HO[8210]__Techbizvideos.com,,535814,Hashmob,MD5
 HO[820]__Texasguntalk.com,,14507,Hashmob,vBulletin < v3.8.5
-HO[8209]__Museum.solovki.info,,503675,Hashmob,MD5
-HO[8208]__Urmay.com,,255086,Hashmob,MD5
+HO[8209]__Museum.solovki.info,,503674,Hashmob,MD5
+HO[8208]__Urmay.com,,255082,Hashmob,MD5
 HO[8207]__Bullsonemall.com,,85968,Hashmob,SHA2-256
 HO[8206]__Hep2go.com,,242854,Hashmob,SHA1
-HO[8205]__Insuranceandleisure.com,,161287,Hashmob,MD5
+HO[8205]__Insuranceandleisure.com,,161286,Hashmob,MD5
 HO[8203]__Playersdirectory.com,,83659,Hashmob,vBulletin < v3.8.5
 HO[8202]__Travelfelix.com,,18111,Hashmob,MD5
 HO[8201]__Chilifresh.com,,159229,Hashmob,MD5
-HO[8200]__Ve.councilforeconed.org,,195330,Hashmob,MD5
+HO[8200]__Ve.councilforeconed.org,,195328,Hashmob,MD5
 HO[819]__Teens-xxx.org,,8422,Hashmob,vBulletin >= v3.8.5
 HO[8199]__Myshopkart.net,,198950,Hashmob,"osCommerce, xt:Commerce"
 HO[8198]__News.fumubang.com,,200624,Hashmob,vBulletin < v3.8.5
@@ -1616,8 +1617,8 @@ HO[8197]__Fuhengkg.edu.hk,,77886,Hashmob,Joomla < 2.5.18
 HO[8196]__Sanyang-elec.com,,239329,Hashmob,MD5
 HO[818]__Teamextrememc.com,,98820,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[817]__Talkpaintball.com,,2418,Hashmob,vBulletin >= v3.8.5
-HO[8177]__3-3sunlight.com.tw,,581310,Hashmob,MD5
-HO[8176]__Ec.sod.co.jp,,713903,Hashmob,MD5
+HO[8177]__3-3sunlight.com.tw,,581309,Hashmob,MD5
+HO[8176]__Ec.sod.co.jp,,713902,Hashmob,MD5
 HO[8175]__Ptcland.org.tw,,613491,Hashmob,MD5
 HO[816]__Sythe.org,,103327,Hashmob,vBulletin < v3.8.5
 HO[8161]__Have I been Pwned V7,,40972626,Hashmob,SHA1
@@ -1626,25 +1627,25 @@ HO[8159]__Utahgunexchange.com,,275040,Hashmob,phpass
 HO[8158]__Unicocampania.it,,157612,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8157]__Nextgenupdate.com,,928708,Hashmob,vBulletin >= v3.8.5
 HO[8156]__Shockgore.com,,59889,Hashmob,SHA1
-HO[8155]__Rcracing.com,,220491,Hashmob,vBulletin >= v3.8.5
+HO[8155]__Rcracing.com,,220490,Hashmob,vBulletin >= v3.8.5
 HO[8154]__Pluto.tv,,3212761,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8153]__Ordersnapp.com,,1304216,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8152]__K7maths.com,,50667,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8151]__Joinpiggy.com,,1477276,Hashmob,SHA1
 HO[8150]__Jamesdelivery.com.br,,836514,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[814]__Support.pixelentity.com,,8105,Hashmob,vBulletin >= v3.8.5
-HO[8149]__Glofox.com,,1259620,Hashmob,MD5
+HO[8149]__Glofox.com,,1259618,Hashmob,MD5
 HO[813]__Socialengineforum.com,,25642,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[812]__Snowandmud.com,,21127,Hashmob,vBulletin < v3.8.5
 HO[811]__Skypegrab.net,,2997,Hashmob,MD5
 HO[8119]__Geniusu.com,,1195614,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[8117]__Eskimi.com,,10013133,Hashmob,MD5
+HO[8117]__Eskimi.com,,10013128,Hashmob,MD5
 HO[8116]__Elance.de,,885772,Hashmob,SHA1
 HO[8115]__Globalcatalog.com,,220869,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8113]__Rematazo.com,,458423,Hashmob,SHA1
 HO[8112]__Hairmaxforum.com,,57079,Hashmob,vBulletin < v3.8.5
 HO[8111]__Thewinkstore.com,,214537,Hashmob,MD5
-HO[8110]__Darkspace.net,,136682,Hashmob,MD5
+HO[8110]__Darkspace.net,,136681,Hashmob,MD5
 HO[810]__Siriusforum.net,,1284,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[8109]__Lkcollage.com,,17433,Hashmob,phpass
 HO[8108]__Ecuacraft.com,,63071,Hashmob,AuthMe sha256
@@ -1667,8 +1668,8 @@ HO[8063]__Rzd-bonus.ru,,1418298,Hashmob,md5($salt.$pass)
 HO[805]__Shardgaming.com,,9154,Hashmob,md5($salt.$pass)
 HO[8058]__Royal Thai Airforce Military Network,,6011,Hashmob,NTLM
 HO[804]__Shapeshot.com,,8090,Hashmob,MD5
-HO[8041]__123rf.com,,7244493,Hashmob,MD5
-HO[803]__Sexavet.org,,14218,Hashmob,MD5
+HO[8041]__123rf.com,,7244488,Hashmob,MD5
+HO[803]__Sexavet.org,,14217,Hashmob,MD5
 HO[8035]__Animaljam.com (Part 2),,45611376,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
 HO[8027]__Redmart.lazada.sg,,919039,Hashmob,"osCommerce, xt:Commerce"
 HO[801]__Safeskyhacks.com,,4931,Hashmob,vBulletin >= v3.8.5
@@ -1684,7 +1685,7 @@ HO[7949]__Htcmania.com,,1725886,Hashmob,vBulletin < v3.8.5
 HO[793]__RGF.is,,14397,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[792]__Realitymod.com,,25092,Hashmob,vBulletin >= v3.8.5
 HO[791]__Psxscene.org,,70690,Hashmob,vBulletin < v3.8.5
-HO[790]__Prosap-hotel.nl,,145517,Hashmob,MD5
+HO[790]__Prosap-hotel.nl,,145516,Hashmob,MD5
 HO[789]__Pregnancyforum.org.uk,,23763,Hashmob,vBulletin >= v3.8.5
 HO[788]__Pregnancy.com.au,,2571,Hashmob,vBulletin >= v3.8.5
 HO[786]__Pornoboard.net,,24135,Hashmob,vBulletin >= v3.8.5
@@ -1707,7 +1708,7 @@ HO[7721]__Minted.com,,4339366,Hashmob,bcrypt(md5($pass))
 HO[771]__Onverse.com,,300832,Hashmob,vBulletin < v3.8.5
 HO[7719]__Startribune.com,,1821572,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[769]__Ohnefreunde.de,,4195,Hashmob,vBulletin >= v3.8.5
-HO[7692]__Promofarma.com,,1957952,Hashmob,MD5
+HO[7692]__Promofarma.com,,1957948,Hashmob,MD5
 HO[768]__Offspring.com,,63933,Hashmob,vBulletin >= v3.8.5
 HO[767]__nwgt.org,,10128,Hashmob,vBulletin >= v3.8.5
 HO[7672]__Gamersoul.com,,142744,Hashmob,vBulletin >= v3.8.5
@@ -1732,7 +1733,7 @@ HO[7632]__Adhy.pe,,10551,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7631]__1shopram.ga,,1781,Hashmob,MD5
 HO[7630]__2su.co.kr,,500,Hashmob,MD5
 HO[762]__Mywayout.org,,1533,Hashmob,vBulletin >= v3.8.5
-HO[7629]__Aussiethai.com,,17217,Hashmob,MD5
+HO[7629]__Aussiethai.com,,17216,Hashmob,MD5
 HO[761]__Myarcade.nl,,3692,Hashmob,MD5
 HO[760]__Mss.twcbc.com,,4120,Hashmob,MD5
 HO[758]__Mietrecht-hilfe.de,,8303,Hashmob,vBulletin < v3.8.5
@@ -1740,9 +1741,9 @@ HO[7586]__Gfinity.net,,482329,Hashmob,"sha512crypt $6$, SHA512 (Unix)"
 HO[7584]__Bordomavi.net,,47612,Hashmob,vBulletin < v3.8.5
 HO[7583]__Ekipos.com,,4839,Hashmob,MD5
 HO[7582]__Vakinha.com.br,,3855669,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[7581]__Sladur.bg,,189057,Hashmob,MD5
+HO[7581]__Sladur.bg,,189051,Hashmob,MD5
 HO[7580]__Trenchwars.org,,4133025,Hashmob,vBulletin < v3.8.5
-HO[757]__Mc power hosting,,2613,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[757]__Mc power hosting,,2612,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[7579]__Xado.us,,7879,Hashmob,MD5
 HO[7578]__Brandnewtube.com,,222259,Hashmob,SHA1
 HO[7577]__Unkpwned.eu,,9383,Hashmob,phpass
@@ -1753,14 +1754,14 @@ HO[755]__Martialartsplanet.com,,37426,Hashmob,vBulletin < v3.8.5
 HO[7551]__Yotepresto.com,,1444911,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7550]__Swvl.com,,3364013,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[754]__Malwarebytes.org,,106780,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[7549]__Truefire.com,,487837,Hashmob,MD5
+HO[7549]__Truefire.com,,487834,Hashmob,MD5
 HO[7548]__Scentbird.com,,5815616,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7547]__Dave.com,,3707362,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7544]__Proctoru.com,,444275,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7540]__Appen.com,,1226827,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[753]__Majorgeeks.com,,115467,Hashmob,vBulletin < v3.8.5
 HO[7538]__Ggumim.co.kr,,222642,Hashmob,MySQL4.1/MySQL5
-HO[7537]__Hurb.com,,3623381,Hashmob,MD5
+HO[7537]__Hurb.com,,3623377,Hashmob,MD5
 HO[7536]__Drizly.com,,2467578,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[751]__Legion.cm,,23113,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[750]__Lapakbetting.com,,1223,Hashmob,vBulletin >= v3.8.5
@@ -1771,14 +1772,14 @@ HO[7478]__Piggyback.com,,420539,Hashmob,"descrypt, DES (Unix), Traditional DES"
 HO[7477]__Wifelovers.com,,1282843,Hashmob,"descrypt, DES (Unix), Traditional DES"
 HO[746]__Kahrtalk.com,,5037,Hashmob,vBulletin >= v3.8.5
 HO[745]__Jurathek.de,,2275,Hashmob,vBulletin >= v3.8.5
-HO[7455]__Belltreeforum.com,,42019,Hashmob,vBulletin >= v3.8.5
+HO[7455]__Belltreeforum.com,,42018,Hashmob,vBulletin >= v3.8.5
 HO[7454]__Ircforumlari.net,,142858,Hashmob,vBulletin < v3.8.5
-HO[7451]__Games.snail.com,,957168,Hashmob,MD5
+HO[7451]__Games.snail.com,,957166,Hashmob,MD5
 HO[7449]__Omaze.com,,221701,Hashmob,phpass
 HO[7444]__Indabamusic.com,,1141921,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
-HO[7439]__Ambev.com.br,,129530,Hashmob,MD5
-HO[7438]__Alpinereplay.com,,242552,Hashmob,MD5
-HO[7437]__Adzbuzz.com,,86260,Hashmob,MD5
+HO[7439]__Ambev.com.br,,129529,Hashmob,MD5
+HO[7438]__Alpinereplay.com,,242550,Hashmob,MD5
+HO[7437]__Adzbuzz.com,,86259,Hashmob,MD5
 HO[742]__Juicedmuscle.com,,7527,Hashmob,vBulletin >= v3.8.5
 HO[741]__Itchyforum.com,,8890,Hashmob,vBulletin >= v3.8.5
 HO[740]__Iphonemodding.com,,2916,Hashmob,vBulletin < v3.8.5
@@ -1817,20 +1818,20 @@ HO[716]__Forums.relicnews.com,,7065,Hashmob,vBulletin >= v3.8.5
 HO[7166]__Mathway.com,,17057750,Hashmob,phpass
 HO[7163]__Ikov,,313845,Hashmob,md5($pass.$salt)
 HO[7162]__Pokecommunity,,324776,Hashmob,vBulletin < v3.8.5
-HO[7160]__Nexva.com,,55290,Hashmob,MD5
+HO[7160]__Nexva.com,,55289,Hashmob,MD5
 HO[715]__Forums.randi.org,,31935,Hashmob,MD5
 HO[7150]__Forums.freegame2017.com,,1336266,Hashmob,vBulletin < v3.8.5
 HO[714]__Forums.pennypop.com,,8151,Hashmob,vBulletin >= v3.8.5
 HO[7143]__Gogames.me,,3083432,Hashmob,vBulletin < v3.8.5
 HO[713]__Forums.nodoubt.com,,16217,Hashmob,vBulletin >= v3.8.5
 HO[712]__Forums.msdperformance.com,,9309,Hashmob,vBulletin < v3.8.5
-HO[7124]__Minube.com,,2509854,Hashmob,MD5
-HO[7120]__Weddbook.com,,48627,Hashmob,MD5
+HO[7124]__Minube.com,,2509851,Hashmob,MD5
+HO[7120]__Weddbook.com,,48626,Hashmob,MD5
 HO[711]__Forums.gotwoot.net,,6589,Hashmob,vBulletin >= v3.8.5
 HO[7119]__g2rihxhkobxu4tnx.onion (Daniel's Hosting),,7177,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7112]__Njherald.com,,1725,Hashmob,phpass
 HO[7110]__Megavideopass.com,,105194,Hashmob,SHA1
-HO[710]__Forumfree.it,,735249,Hashmob,MD5
+HO[710]__Forumfree.it,,735248,Hashmob,MD5
 HO[7109]__Vkmix.com,,1527117,Hashmob,md5(md5($pass))
 HO[7105]__101sportsgroup.ca,,3240,Hashmob,MD5
 HO[7104]__108health.com,,3834,Hashmob,MD5
@@ -1838,17 +1839,17 @@ HO[7103]__A.href.spb.ru,,4665,Hashmob,MD5
 HO[7101]__Abcstitch.net,,5545,Hashmob,MD5
 HO[7100]__Acromann.com,,16523,Hashmob,"osCommerce, xt:Commerce"
 HO[70]__Have I been Pwned V1,,320294463,Hashmob,SHA1
-HO[709]__Forumcommunity.net,,607335,Hashmob,MD5
+HO[709]__Forumcommunity.net,,607333,Hashmob,MD5
 HO[7099]__Affiliate-toolbox.net,,10763,Hashmob,MD5
 HO[7098]__Albertwisnerlibrary.org,,33197,Hashmob,Drupal7
-HO[7097]__Alco.by,,22913,Hashmob,MD5
+HO[7097]__Alco.by,,22912,Hashmob,MD5
 HO[7096]__alfanord-pt,,19846,Hashmob,phpass
 HO[7094]__Amazingcharts.com,,4239,Hashmob,MD5
 HO[7093]__Americangroupconstructioninc.com,,22995,Hashmob,phpass
 HO[7092]__Amigacd32.com,,32151,Hashmob,phpass
 HO[7091]__Amphasisdesign.com,,6781,Hashmob,MD5
 HO[708]__Forum.yamaha-europe.com,,7558,Hashmob,vBulletin < v3.8.5
-HO[7089]__Anypresentations.com,,13301,Hashmob,MD5
+HO[7089]__Anypresentations.com,,13300,Hashmob,MD5
 HO[7088]__Apgschool.com,,1010,Hashmob,MD5
 HO[7087]__Apluscheats.com,,15060,Hashmob,MD5
 HO[7086]__Archives-de-france.fr,,18682,Hashmob,phpass
@@ -1861,15 +1862,15 @@ HO[707]__Forum.webmaster.in,,7494,Hashmob,vBulletin >= v3.8.5
 HO[7079]__Babybbb.com,,1278,Hashmob,MD5
 HO[7077]__Baratto.occhiaperti.net,,912,Hashmob,MySQL4.1/MySQL5
 HO[7075]__Bearings-industry.com,,18932,Hashmob,MD5
-HO[7074]__Bebismarck.com,,8869,Hashmob,phpass
+HO[7074]__Bebismarck.com,,8870,Hashmob,phpass
 HO[7073]__Biobreak.org,,6695,Hashmob,MD5
 HO[7072]__Birdflubook.org,,7458,Hashmob,MD5
 HO[7071]__Bitconetwork.com,,408,Hashmob,MD5
 HO[7070]__Blindbargains.com,,22169,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[7068]__Blogoola.com,,10091,Hashmob,MD5
-HO[7067]__Blogutils.net,,9169,Hashmob,MD5
-HO[7066]__Botdevelopment.com,,5577,Hashmob,MD5
-HO[7063]__Bt-system.ru,,13944,Hashmob,MD5
+HO[7067]__Blogutils.net,,9168,Hashmob,MD5
+HO[7066]__Botdevelopment.com,,5576,Hashmob,MD5
+HO[7063]__Bt-system.ru,,13943,Hashmob,MD5
 HO[7062]__Buildyourmatrix.com,,5426,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7061]__Campingangegardien.com,,6100,Hashmob,sha1($salt.$pass)
 HO[705]__Forum.twt-inc.com,,4911,Hashmob,vBulletin >= v3.8.5
@@ -1878,12 +1879,12 @@ HO[7057]__Casopisdomov.cz,,26407,Hashmob,phpass
 HO[7056]__Crf.annauniv.edu,,40067,Hashmob,MD5
 HO[7055]__Chemolink.com,,39402,Hashmob,MD5
 HO[7054]__China232.com,,9061,Hashmob,phpass
-HO[7053]__Chinamobilephone.com.ua,,6086,Hashmob,MD5
+HO[7053]__Chinamobilephone.com.ua,,6085,Hashmob,MD5
 HO[7052]__Choice-wines.com,,7470,Hashmob,MD5
 HO[7051]__Christianworldinc.com,,10857,Hashmob,MD5
 HO[7050]__Cityhairextensions.se,,16129,Hashmob,"osCommerce, xt:Commerce"
 HO[704]__Forum.sprintframework.net,,2946,Hashmob,vBulletin < v3.8.5
-HO[7049]__Clickreforma.com.br,,29345,Hashmob,MD5
+HO[7049]__Clickreforma.com.br,,29344,Hashmob,MD5
 HO[7048]__Cn.mydict.com,,17123,Hashmob,MD5
 HO[7046]__Coljoytraining.com.au,,5238,Hashmob,MD5
 HO[7044]__Commax.co.kr,,6866,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -1891,9 +1892,9 @@ HO[7042]__Consigo.com.br,,17450,Hashmob,MD5
 HO[7041]__Cruisedeckplans.com,,19184,Hashmob,phpass
 HO[7040]__Curatorseye.com,,24171,Hashmob,MD5
 HO[703]__Forum.luna-atra.fr,,16856,Hashmob,vBulletin < v3.8.5
-HO[7038]__Daddyodeals.com,,12043,Hashmob,MD5
+HO[7038]__Daddyodeals.com,,12042,Hashmob,MD5
 HO[7037]__Daugava90.lv,,3691,Hashmob,MD5
-HO[7035]__Design215.com,,31020,Hashmob,MD5
+HO[7035]__Design215.com,,31019,Hashmob,MD5
 HO[7034]__Dev.notjustchurchsuits.com,,5325,Hashmob,MD5
 HO[7033]__Deviltuning.hu,,5300,Hashmob,MD5
 HO[7032]__Digilib.stikom.edu,,11512,Hashmob,MD5
@@ -1901,7 +1902,7 @@ HO[7031]__Diskutnici.cz,,8201,Hashmob,MD5
 HO[7030]__Divineapparelinc.com,,5329,Hashmob,MD5
 HO[702]__Forum.longevity-inc.com,,2913,Hashmob,vBulletin < v3.8.5
 HO[7029]__Dlcquickplay.com,,11458,Hashmob,MD5
-HO[7028]__Dm-t.com,,5195,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+HO[7028]__Dm-t.com,,5193,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[7027]__Dominosolutions.it,,4822,Hashmob,MD5
 HO[7026]__Doneck.ukrmisto.net,,3976,Hashmob,MD5
 HO[7025]__Dosenation.com,,5281,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
@@ -1922,7 +1923,7 @@ HO[7012]__Enclavecultura.com,,6901,Hashmob,MD5
 HO[7011]__English.casm.ac.cn,,8404,Hashmob,MD5
 HO[7010]__Enrichment.org,,4419,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[700]__Forum.isilo.com,,15896,Hashmob,vBulletin < v3.8.5
-HO[7009]__Escaquejant.com,,10598,Hashmob,MD5
+HO[7009]__Escaquejant.com,,10597,Hashmob,MD5
 HO[7008]__E-serviemanuals.com,,23156,Hashmob,MD5
 HO[7007]__Estore.sbs.bg,,9177,Hashmob,MD5
 HO[7006]__Etd.unsyiah.ac.id,,27181,Hashmob,MD5
@@ -1931,7 +1932,7 @@ HO[7004]__Exmid.com,,4685,Hashmob,MD5
 HO[7003]__Fashionbags2018.cn,,4805,Hashmob,MD5
 HO[7002]__Feirasbrasil.com.br,,5918,Hashmob,MD5
 HO[7000]__Fire.holdgold.ru,,5317,Hashmob,MD5
-HO[69]__PayAsUGym,,241195,Hashmob,MD5
+HO[69]__PayAsUGym,,241194,Hashmob,MD5
 HO[699]__Forum.graceonthemoon.com,,13137,Hashmob,vBulletin >= v3.8.5
 HO[6999]__Fliggerty.com,,20510,Hashmob,phpass
 HO[6997]__Flyingfoxcafe.com.au,,23132,Hashmob,MD5
@@ -1951,7 +1952,7 @@ HO[6983]__Hedaet.com,,939,Hashmob,MD5
 HO[6981]__Hellenic-world.com,,8822,Hashmob,MD5
 HO[6980]__Hiyaapp.com.au,,4624,Hashmob,"osCommerce, xt:Commerce"
 HO[6979]__Homeold.com,,7481,Hashmob,vBulletin < v3.8.5
-HO[6978]__Hothandbag.cn,,5328,Hashmob,MD5
+HO[6978]__Hothandbag.cn,,5327,Hashmob,MD5
 HO[6977]__Howtocallabroad.com,,8312,Hashmob,phpass
 HO[6976]__Hp.antex.ru,,6417,Hashmob,md5(md5($pass))
 HO[6975]__Hpiracing.co.uk,,5633,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
@@ -1982,17 +1983,17 @@ HO[6951]__Koaci.com,,12710,Hashmob,MD5
 HO[694]__Fileice Forums,,5002,Hashmob,phpass
 HO[6949]__Konnect.one,,11451,Hashmob,SHA1
 HO[6948]__Koreadoctors.org,,9651,Hashmob,MySQL4.1/MySQL5
-HO[6947]__Kronoservice.com,,16202,Hashmob,MD5
+HO[6947]__Kronoservice.com,,16201,Hashmob,MD5
 HO[6946]__Kuizhai.skatevideosite.com,,36524,Hashmob,MD5
 HO[6945]__Lensesforless.com,,17016,Hashmob,"osCommerce, xt:Commerce"
 HO[6944]__Lesshadoks.com,,5210,Hashmob,MD5
 HO[6942]__Libroparlato.org,,5320,Hashmob,MD5
 HO[6941]__Litkreativ.ru,,5930,Hashmob,MD5
-HO[6940]__Love.r52.ru,,3925,Hashmob,MD5
+HO[6940]__Love.r52.ru,,3923,Hashmob,MD5
 HO[6939]__Ludifolie.com,,34163,Hashmob,MySQL4.1/MySQL5
 HO[6938]__Lufctalk.com,,2125,Hashmob,SHA2-256
 HO[6936]__Manuelphp.com,,12312,Hashmob,SHA1
-HO[6935]__Market-snab.ru,,8632,Hashmob,MD5
+HO[6935]__Market-snab.ru,,8631,Hashmob,MD5
 HO[6933]__Mastercardfdn.innocentive.com,,8326,Hashmob,MD5
 HO[6932]__Masterful-magazine.com,,4216,Hashmob,phpass
 HO[6931]__Maz-sound.com,,6048,Hashmob,MD5
@@ -2000,8 +2001,8 @@ HO[6930]__Mdb.gov.my,,4165,Hashmob,MD5
 HO[692]__Fightsite.hr,,3435,Hashmob,vBulletin >= v3.8.5
 HO[6929]__Mebel-cher.ru,,2395,Hashmob,MD5
 HO[6928]__Medworm.com,,25734,Hashmob,SHA1
-HO[6927]__Mercadeoypublicidad.com,,5829,Hashmob,MD5
-HO[6925]__Mile-high.co.uk,,4337,Hashmob,MD5
+HO[6927]__Mercadeoypublicidad.com,,5828,Hashmob,MD5
+HO[6925]__Mile-high.co.uk,,4336,Hashmob,MD5
 HO[6923]__Mln.com.au,,19370,Hashmob,MD5
 HO[6922]__Mobishield.net,,4935,Hashmob,MD5
 HO[6920]__Musi.accept.ge,,7209,Hashmob,md5(md5($pass))
@@ -2009,7 +2010,7 @@ HO[691]__Feathercoin,,16279,Hashmob,SHA1
 HO[6919]__Musicboy.co.uk,,10008,Hashmob,MD5
 HO[6918]__Mycar2.com,,5335,Hashmob,MySQL4.1/MySQL5
 HO[6917]__Nagano-tabi.net,,3824,Hashmob,MD5
-HO[6916]__Newbergreport.com,,14156,Hashmob,MD5
+HO[6916]__Newbergreport.com,,14155,Hashmob,MD5
 HO[6915]__Newposts.ge,,10281,Hashmob,SHA1
 HO[6914]__Nitasrattanakosin.com,,4019,Hashmob,MD5
 HO[6913]__Openingodds.com,,6420,Hashmob,MD5
@@ -2021,23 +2022,23 @@ HO[6909]__Pametinc.ph,,1490,Hashmob,MD5
 HO[6908]__Panthanivas.com,,16389,Hashmob,MD5
 HO[6907]__Parsley-krawatten.de,,11381,Hashmob,MD5
 HO[6906]__Party105.com,,16287,Hashmob,MD5
-HO[6905]__Pcram.net,,4580,Hashmob,MD5
-HO[6904]__Pefka.net,,18850,Hashmob,MD5
+HO[6905]__Pcram.net,,4579,Hashmob,MD5
+HO[6904]__Pefka.net,,18849,Hashmob,MD5
 HO[6903]__Pescagonismo.it,,7264,Hashmob,MD5
 HO[6902]__Phenix.int-evry.fr,,5141,Hashmob,MD5
 HO[6901]__Pinxinternational.com,,17060,Hashmob,Drupal7
 HO[6900]__Poliba.it,,10708,Hashmob,Drupal7
 HO[68]__Linkedin,,61766123,Hashmob,SHA1
 HO[689]__Epicnpc.com,,186384,Hashmob,md5($pass.$salt)
-HO[6898]__Popviralist.com,,21774,Hashmob,MD5
+HO[6898]__Popviralist.com,,21772,Hashmob,MD5
 HO[6896]__Profitaccount.ru,,12886,Hashmob,MD5
-HO[6895]__Progressivetorrents.com,,38254,Hashmob,MD5
+HO[6895]__Progressivetorrents.com,,38253,Hashmob,MD5
 HO[6894]__Psikusy.cz,,10510,Hashmob,phpass
 HO[6893]__Pureweddingindex.co.uk,,7482,Hashmob,phpass
 HO[6892]__Queroabogado.es,,9316,Hashmob,Joomla < 2.5.18
 HO[6891]__Rabotuvsem.ru,,11922,Hashmob,MD5
 HO[6890]__Radiodetail.ru,,19612,Hashmob,MD5
-HO[688]__Epicbot.com,,752804,Hashmob,vBulletin >= v3.8.5
+HO[688]__Epicbot.com,,752803,Hashmob,vBulletin >= v3.8.5
 HO[6888]__Rcbot.bots-united.com,,6114,Hashmob,MD5
 HO[6887]__Re.textom.co.kr,,3935,Hashmob,MySQL4.1/MySQL5
 HO[6886]__Registry.rebelscum.com,,6840,Hashmob,MD5
@@ -2045,7 +2046,7 @@ HO[6885]__Rentrochester.com,,37373,Hashmob,md5($pass.$salt)
 HO[6884]__Reservation.letsrelaxspa.com,,18836,Hashmob,MD5
 HO[6883]__Reviewerclub.net,,13161,Hashmob,MD5
 HO[6882]__Ribnblues.co.nz,,24546,Hashmob,MD5
-HO[6881]__Ricta.ru,,16060,Hashmob,MD5
+HO[6881]__Ricta.ru,,16059,Hashmob,MD5
 HO[6880]__Ridesmart.info,,8098,Hashmob,md5($salt.$pass)
 HO[687]__Elvinelol.com,,4291,Hashmob,vBulletin >= v3.8.5
 HO[6878]__Rockin1000.com,,11382,Hashmob,MD5
@@ -2054,7 +2055,7 @@ HO[6876]__Rpgsource.net,,20980,Hashmob,MD5
 HO[6875]__Safeguardnorthwest.com,,2920,Hashmob,MD5
 HO[6874]__Samedanltd.com,,4686,Hashmob,MD5
 HO[6873]__Saspi.cz,,5131,Hashmob,MD5
-HO[6872]__Saunamajuri.com,,11400,Hashmob,phpass
+HO[6872]__Saunamajuri.com,,11401,Hashmob,phpass
 HO[6871]__Savjest.com,,4590,Hashmob,MD5
 HO[686]__Elluel.net,,10197,Hashmob,vBulletin >= v3.8.5
 HO[6869]__Schoenaich-handball.de,,8721,Hashmob,MD5
@@ -2066,14 +2067,14 @@ HO[6863]__Serweb.dyndns.org,,10941,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[6862]__Seznamkatalogu.cz,,5954,Hashmob,MD5
 HO[6861]__Sideorder.com,,24645,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[6860]__Skafy.ru,,8350,Hashmob,MD5
-HO[685]__Ecaytrade.com,,33649,Hashmob,MD5
+HO[685]__Ecaytrade.com,,33648,Hashmob,MD5
 HO[6859]__Smit.com.cn,,11532,Hashmob,MD5
 HO[6857]__Softrak.com,,12991,Hashmob,MD5
 HO[6856]__Software-ng.com,,5553,Hashmob,MD5
 HO[6855]__Soundohm.com,,11141,Hashmob,MD5
 HO[6854]__Sportpesaguru.com,,3539,Hashmob,phpass
-HO[6853]__Starblade.pl,,8345,Hashmob,MD5
-HO[6852]__Stevedollar.com,,3676,Hashmob,MD5
+HO[6853]__Starblade.pl,,8344,Hashmob,MD5
+HO[6852]__Stevedollar.com,,3675,Hashmob,MD5
 HO[6851]__Stitchtherapyneedlepoint.com,,800,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[6850]__Stroy-volgograd.ru,,4407,Hashmob,MD5
 HO[684]__Eazysubs.com,,19115,Hashmob,vBulletin < v3.8.5
@@ -2084,7 +2085,7 @@ HO[6846]__Sxdrv.com,,898,Hashmob,MD5
 HO[6845]__Songster.sk,,4347,Hashmob,MD5
 HO[6843]__Targetinsholdings.com,,4235,Hashmob,Drupal7
 HO[6842]__Tasoeur.biz,,9615,Hashmob,MD5
-HO[6841]__Tbm-snacks.pl,,979,Hashmob,phpass
+HO[6841]__Tbm-snacks.pl,,980,Hashmob,phpass
 HO[6840]__Teddyhouse.com,,9578,Hashmob,MD5
 HO[683]__Eastbound88.com,,1030,Hashmob,vBulletin >= v3.8.5
 HO[6839]__Textom.co.kr,,4139,Hashmob,MySQL4.1/MySQL5
@@ -2093,7 +2094,7 @@ HO[6837]__Thealpinaregister.com,,38177,Hashmob,MD5
 HO[6836]__Thebonsaigarden.com,,10904,Hashmob,MD5
 HO[6835]__Thecomicguru.co.uk,,8310,Hashmob,MD5
 HO[6834]__Thedarikalliance.net,,774,Hashmob,MD5
-HO[6833]__Thedreamcentre.co.uk,,13387,Hashmob,phpass
+HO[6833]__Thedreamcentre.co.uk,,13388,Hashmob,phpass
 HO[6832]__Touslesdeces.com,,18828,Hashmob,MD5
 HO[6831]__Transportmodels.co.uk,,3602,Hashmob,"osCommerce, xt:Commerce"
 HO[6830]__Tutopt.ru,,3337,Hashmob,MD5
@@ -2109,11 +2110,11 @@ HO[6822]__Usblab.ru,,7108,Hashmob,MD5
 HO[6821]__Uscs.edu.br,,3858,Hashmob,MD5
 HO[6820]__Ushindibet.com,,3874,Hashmob,phpass
 HO[681]__District37ama.org,,1037,Hashmob,vBulletin >= v3.8.5
-HO[6819]__Utopiaresource.com,,16908,Hashmob,MD5
+HO[6819]__Utopiaresource.com,,16907,Hashmob,MD5
 HO[6818]__Vatalent.com,,2486,Hashmob,MD5
 HO[6817]__Vbuy.hk,,18009,Hashmob,MD5
 HO[6816]__Veroved.ru,,13215,Hashmob,Joomla < 2.5.18
-HO[6814]__Videolesxi.gr,,4104,Hashmob,MD5
+HO[6814]__Videolesxi.gr,,4103,Hashmob,MD5
 HO[6813]__Vinarijaaleksandrovic.rs,,958,Hashmob,MD5
 HO[6812]__Virtualcol.com,,11542,Hashmob,MD5
 HO[6810]__Visualartsource.com,,8066,Hashmob,MD5
@@ -2131,7 +2132,7 @@ HO[67]__Amzreviewtrader.com,,41778,Hashmob,MySQL4.1/MySQL5
 HO[679]__DDO.com,,699696,Hashmob,vBulletin < v3.8.5
 HO[6798]__Zwartewaterruiters.nl,,7552,Hashmob,MD5
 HO[6797]__Zycieismierc.com.pl,,10856,Hashmob,MD5
-HO[6795]__Dressupgirl.net,,211377,Hashmob,MD5
+HO[6795]__Dressupgirl.net,,211374,Hashmob,MD5
 HO[678]__Darkstar-gaming.com,,2364,Hashmob,vBulletin >= v3.8.5
 HO[6784]__Allsearch.nu,,2049,Hashmob,MD5
 HO[6783]__Coldfrag,,928,Hashmob,MD5
@@ -2156,7 +2157,7 @@ HO[6764]__Ungdomar.se,,48095,Hashmob,md5($salt.$pass)
 HO[675]__Crochetalk.com,,17343,Hashmob,vBulletin >= v3.8.5
 HO[6759]__Plusikassan.se,,45150,Hashmob,MD5
 HO[6750]__Texasfbt.com,,1201,Hashmob,bcrypt(md5($pass))
-HO[674]__Counterstrike.cn,,239397,Hashmob,MD5
+HO[674]__Counterstrike.cn,,239395,Hashmob,MD5
 HO[6743]__Reboot.hr,,1220,Hashmob,bcrypt(md5($pass))
 HO[6741]__Poker.org,,1787,Hashmob,bcrypt(md5($pass))
 HO[6740]__Planetavelo.com,,1031,Hashmob,bcrypt(md5($pass))
@@ -2239,7 +2240,7 @@ HO[6608]__Tagszn.ru,,1117,Hashmob,MD5
 HO[6607]__Gamingspaceshop.com,,1213,Hashmob,MD5
 HO[6606]__Gnallspik.se,,899,Hashmob,SHA1
 HO[6605]__Kollect.my,,1323,Hashmob,MD5
-HO[6604]__Mimirb2b.com,,1254,Hashmob,phpass
+HO[6604]__Mimirb2b.com,,1255,Hashmob,phpass
 HO[6603]__Arbitration.org.tw,,1121,Hashmob,MD5
 HO[6602]__Dospel.pl,,1346,Hashmob,MD5
 HO[6601]__Makedesignedobjects.com,,1343,Hashmob,MD5
@@ -2272,7 +2273,7 @@ HO[6575]__Freepoc.org,,1405,Hashmob,phpass
 HO[6574]__Words.amniisia.com,,1353,Hashmob,MD5
 HO[6573]__Ido4idea-phuket.com,,1206,Hashmob,MD5
 HO[6572]__Dospel-comfort.com,,1550,Hashmob,MD5
-HO[6571]__Chuck-germany.net,,1457,Hashmob,phpass
+HO[6571]__Chuck-germany.net,,1456,Hashmob,phpass
 HO[6570]__Dospelprofessional.com,,1560,Hashmob,MD5
 HO[656]__Bleachmyasylum.com,,2202,Hashmob,vBulletin >= v3.8.5
 HO[6569]__Ogusta.com,,1530,Hashmob,MD5
@@ -2304,24 +2305,24 @@ HO[6545]__Sdonmez.com,,1743,Hashmob,MD5
 HO[6544]__Testyzucetnictvi.cz,,1676,Hashmob,MD5
 HO[6543]__Multiboutic.com,,1786,Hashmob,MD5
 HO[6542]__Scott-county-tn.com,,1719,Hashmob,MD5
-HO[6541]__I-software.com.hk,,1800,Hashmob,MD5
+HO[6541]__I-software.com.hk,,1799,Hashmob,MD5
 HO[6540]__Scminfoserver.com,,1945,Hashmob,MD5
 HO[653]__Birdphotographers.net,,1988,Hashmob,vBulletin >= v3.8.5
 HO[6538]__Datasoft-forum.com,,1864,Hashmob,MD5
 HO[6537]__Bultzatu.euskalapps.net,,1864,Hashmob,phpass
 HO[6536]__Tpqtools.com,,1871,Hashmob,MD5
 HO[6535]__Xn--72c0anadaah6exa7dbb2fcfo2xrc0eh.ga,,1669,Hashmob,MD5
-HO[6534]__Aromathailand.com,,1902,Hashmob,phpass
+HO[6534]__Aromathailand.com,,1903,Hashmob,phpass
 HO[6533]__Landroverwinch.com,,1319,Hashmob,MD5
 HO[6532]__Zoomaru5.com,,1418,Hashmob,MD5
-HO[6531]__Kangatraining.info,,971,Hashmob,sha1($salt.$pass)
+HO[6531]__Kangatraining.info,,972,Hashmob,sha1($salt.$pass)
 HO[6530]__Fotomagaz.ru,,1669,Hashmob,MD5
 HO[652]__Bdph.de,,2308,Hashmob,vBulletin < v3.8.5
 HO[6529]__Anabolik-shop.com,,1972,Hashmob,MD5
 HO[6528]__Criticalnetwork.co.uk,,1821,Hashmob,MD5
 HO[6527]__Yocarz.in,,1136,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[6526]__Forcom-bg.com,,2105,Hashmob,MD5
-HO[6525]__Thumbtourism.org,,1954,Hashmob,phpass
+HO[6525]__Thumbtourism.org,,1953,Hashmob,phpass
 HO[6524]__Ochlifting.com,,1514,Hashmob,SHA1
 HO[6523]__Thehomeoffragrances.com,,1635,Hashmob,SHA1
 HO[6521]__Richplanet.net,,1843,Hashmob,"osCommerce, xt:Commerce"
@@ -2334,7 +2335,7 @@ HO[6515]__Bwfk.ch,,1986,Hashmob,phpass
 HO[6514]__Humor.co.il,,2058,Hashmob,MD5
 HO[6513]__Mbuniverse.co.uk,,2055,Hashmob,MD5
 HO[6512]__Ipp-netzwerk.hamburg.de,,1880,Hashmob,MD5
-HO[6511]__Solo-k.ru,,2111,Hashmob,MD5
+HO[6511]__Solo-k.ru,,2110,Hashmob,MD5
 HO[6510]__Oldweb.oae.go.th,,1156,Hashmob,Joomla < 2.5.18
 HO[650]__Backpack.tf,,13931,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[6509]__Shamsunalarabia.org,,2189,Hashmob,MD5
@@ -2406,7 +2407,7 @@ HO[6442]__Coolwebscripts.com,,2978,Hashmob,MD5
 HO[6441]__Lvpei.org,,2947,Hashmob,MD5
 HO[6440]__Unity.enya.com,,1977,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[643]__Asuslaptop.co.uk,,3954,Hashmob,md5($salt.$pass)
-HO[6439]__Santis.be,,3411,Hashmob,MD5
+HO[6439]__Santis.be,,3410,Hashmob,MD5
 HO[6438]__Usacareers.acornstairlifts.com,,3302,Hashmob,MD5
 HO[6436]__Bosukjewelry.com,,2929,Hashmob,SHA1
 HO[6435]__Ubspress.com,,1377,Hashmob,SHA1
@@ -2417,17 +2418,17 @@ HO[6431]__Collectionsprojects.org.uk,,3788,Hashmob,MD5
 HO[6430]__Danhausen.de,,2949,Hashmob,SHA1
 HO[642]__Asterisk-france.org,,2464,Hashmob,vBulletin >= v3.8.5
 HO[6429]__Planetashop.cz,,3650,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
-HO[6428]__Ph4.org,,3663,Hashmob,phpass
+HO[6428]__Ph4.org,,3664,Hashmob,phpass
 HO[6427]__Trekkingchile.com,,3693,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[6426]__Cinemacatala.net,,3388,Hashmob,MD5
 HO[6425]__Aw-gaming.net,,3626,Hashmob,MD5
 HO[6424]__Hafniumcity.com,,3966,Hashmob,MD5
 HO[6423]__Bapujidental.edu,,3768,Hashmob,phpass
-HO[6421]__Kinoman.net,,3475,Hashmob,MD5
+HO[6421]__Kinoman.net,,3474,Hashmob,MD5
 HO[6420]__Psychotherapy.ruspsy.net,,2866,Hashmob,phpass
 HO[641]__Askgamblers.com,,25343,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[6419]__3dmotive.com,,2175,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[6418]__Outils.easycup.fr,,3742,Hashmob,phpass
+HO[6418]__Outils.easycup.fr,,3741,Hashmob,phpass
 HO[6417]__Justfolio.com,,2174,Hashmob,MD5
 HO[6416]__Lokal.games-workshop.de,,3974,Hashmob,MD5
 HO[6415]__Collection-appareils.fr,,3906,Hashmob,phpass
@@ -2442,7 +2443,7 @@ HO[6408]__Vladagent.ru,,3265,Hashmob,Joomla < 2.5.18
 HO[6407]__Germany.mycouponway.com,,3378,Hashmob,Joomla < 2.5.18
 HO[6406]__Euromince.info,,1576,Hashmob,SHA2-512
 HO[6405]__Tscprinters.com,,36133,Hashmob,MD5
-HO[63]__Avitron.fr,,2405,Hashmob,MD5
+HO[63]__Avitron.fr,,2404,Hashmob,MD5
 HO[639]__Angler-glueck.de,,7120,Hashmob,vBulletin >= v3.8.5
 HO[6399]__Gody.vn,,9188,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[6398]__Tic.co.th,,1367,Hashmob,MD5
@@ -2456,11 +2457,11 @@ HO[637]__Amt-games.com,,4184,Hashmob,vBulletin >= v3.8.5
 HO[6378]__Nulled.ch,,36522,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[636]__Alwafd.org,,3908,Hashmob,Joomla < 2.5.18
 HO[6353]__Stalker.so,,1154743,Hashmob,sha1($salt.$pass)
-HO[6352]__Wishbone.io,,6449254,Hashmob,MD5
+HO[6352]__Wishbone.io,,6449250,Hashmob,MD5
 HO[634]__AllAboutTheGames.co.uk,,1193,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[6346]__Av-tw.net,,66004,Hashmob,vBulletin < v3.8.5
 HO[6344]__Keyalghe.it,,60453,Hashmob,MD5
-HO[6343]__Cavusvinifera.com,,88904,Hashmob,MD5
+HO[6343]__Cavusvinifera.com,,88901,Hashmob,MD5
 HO[6342]__Gohouse.com.tw,,2352,Hashmob,MD5
 HO[6341]__Abhishekdagrawal.com,,95619,Hashmob,MD5
 HO[6340]__Pope.cpbc.co.kr,,109205,Hashmob,MySQL323
@@ -2474,7 +2475,7 @@ HO[628]__ABCDomain.am,,1705,Hashmob,MD5
 HO[627]__9teens.org,,6326,Hashmob,vBulletin >= v3.8.5
 HO[625]__vectorlinux.com,,18135,Hashmob,sha1($salt.$pass)
 HO[624]__projectpokemon.org,,19055,Hashmob,vBulletin < v3.8.5
-HO[6231]__Petflow.com,,756421,Hashmob,MD5
+HO[6231]__Petflow.com,,756420,Hashmob,MD5
 HO[621]__OVH.com,,438338,Hashmob,vBulletin < v3.8.5
 HO[61]__Bestbooter.com,,134,Hashmob,SHA1
 HO[6195]__Docweather.com,,55884,Hashmob,MD5
@@ -2483,18 +2484,18 @@ HO[6193]__Dreamcodes.biz,,21788,Hashmob,MD5
 HO[6192]__Christianflatshare.org,,55386,Hashmob,MD5
 HO[6191]__Getcrafty.com,,54633,Hashmob,MD5
 HO[6190]__Thework.com,,36210,Hashmob,phpass
-HO[6189]__Solucionesytrucos.org,,80373,Hashmob,MD5
+HO[6189]__Solucionesytrucos.org,,80370,Hashmob,MD5
 HO[6188]__Uptoschoolworksheets.com,,67077,Hashmob,MD5
 HO[6187]__Rfinance.ru,,76877,Hashmob,MD5
-HO[6186]__Huntinglebanese.com,,68412,Hashmob,MD5
+HO[6186]__Huntinglebanese.com,,68411,Hashmob,MD5
 HO[6185]__Media.mynameischance.com,,36517,Hashmob,MD5
 HO[6183]__Forest.ku.ac.th,,27114,Hashmob,Joomla < 2.5.18
 HO[6182]__Gomel.belarusgo.com,,87987,Hashmob,MD5
 HO[6181]__Digitalworld.fr,,104048,Hashmob,MD5
 HO[6180]__Sabusinesshub.co.za,,96927,Hashmob,phpass
 HO[6179]__Iasscore.in,,96531,Hashmob,MD5
-HO[6178]__Fftoday.com,,120917,Hashmob,MD5
-HO[6177]__Shorttask.com,,223766,Hashmob,MD5
+HO[6178]__Fftoday.com,,120914,Hashmob,MD5
+HO[6177]__Shorttask.com,,223764,Hashmob,MD5
 HO[6176]__Ultraflix.com,,543645,Hashmob,MySQL4.1/MySQL5
 HO[6150]__Sminecraft.com,,217686,Hashmob,md5(md5($pass))
 HO[611]__game-tuts.com,,2242427,Hashmob,vBulletin >= v3.8.5
@@ -2505,12 +2506,12 @@ HO[607]__Funimation.com,,2346397,Hashmob,vBulletin >= v3.8.5
 HO[606]__Shadi.com,,1136091,Hashmob,SHA1
 HO[6061]__Finest.se,,14767,Hashmob,phpass
 HO[6060]__Wildstar-online.com,,740765,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[605]__Cfire.mail.ru,,8048095,Hashmob,vBulletin < v3.8.5
+HO[605]__Cfire.mail.ru,,7991656,Hashmob,vBulletin < v3.8.5
 HO[604]__Subagames.com,,1768419,Hashmob,vBulletin >= v3.8.5
 HO[6034]__Cryptostar.asia,,20394,Hashmob,MD5
 HO[600]__Frozencraft.ru,,23279,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[59]__Ararchive.com,,310,Hashmob,MD5
-HO[599]__PE Forums,,15409,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[599]__PE Forums,,15408,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5995]__Action-network.com,,479763,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[5994]__Webkinz.com,,22840317,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[5967]__Aptoide.com (Part 1),,5185100,Hashmob,SHA1
@@ -2518,37 +2519,37 @@ HO[594]__AviatorCraft,,1221,Hashmob,sha1($salt.$pass)
 HO[593]__Starblast.fr,,18194,Hashmob,MD5
 HO[592]__Cannabis.com,,56174,Hashmob,vBulletin < v3.8.5
 HO[5923]__Exerion.pl,,155963,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
-HO[5921]__Mobifriends.com,,2682773,Hashmob,MD5
-HO[5920]__Tailieu.vn,,2777138,Hashmob,MD5
+HO[5921]__Mobifriends.com,,2682772,Hashmob,MD5
+HO[5920]__Tailieu.vn,,2777136,Hashmob,MD5
 HO[591]__Cannabis.com Passwordhistory,,60514,Hashmob,vBulletin >= v3.8.5
-HO[5919]__Mactorrent.co,,78559,Hashmob,MD5
+HO[5919]__Mactorrent.co,,78558,Hashmob,MD5
 HO[590]__forums.cdprojektred.com,,1870614,Hashmob,vBulletin >= v3.8.5
-HO[588]__PlanetMinecraft.com,,294569,Hashmob,MD5
+HO[588]__PlanetMinecraft.com,,294567,Hashmob,MD5
 HO[587]__Zomato.com,,6327743,Hashmob,"osCommerce, xt:Commerce"
-HO[586]__id.zing.vn,,33802105,Hashmob,MD5
+HO[586]__id.zing.vn,,33802098,Hashmob,MD5
 HO[585]__TGBUS.com,,2200035,Hashmob,vBulletin < v3.8.5
 HO[5839]__500px.com,,249096,Hashmob,MD5
-HO[57]__Airproxboard.org.uk,,9907,Hashmob,MD5
+HO[57]__Airproxboard.org.uk,,9906,Hashmob,MD5
 HO[5762]__Swordfantasy.com,,2402735,Hashmob,vBulletin < v3.8.5
 HO[5760]__Villavu.com,,10050,Hashmob,vBulletin < v3.8.5
 HO[5759]__Hardforum.com,,28776,Hashmob,vBulletin < v3.8.5
 HO[5758]__Botoflegends.com,,31408,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5757]__Crackingforum.com,,102840,Hashmob,vBulletin >= v3.8.5
-HO[5756]__Dcemu.co.uk,,27369,Hashmob,vBulletin < v3.8.5
+HO[5756]__Dcemu.co.uk,,27368,Hashmob,vBulletin < v3.8.5
 HO[5755]__Canadiansoccernews.com,,28257,Hashmob,vBulletin >= v3.8.5
 HO[5754]__Techsupportforum.com,,130610,Hashmob,vBulletin < v3.8.5
 HO[5753]__Phpfreak.com,,15286,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[5752]__W3schools.invisionzone.com,,21415,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[5752]__W3schools.invisionzone.com,,21414,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5751]__Gamewinners.com,,7382,Hashmob,vBulletin < v3.8.5
-HO[5749]__Bit-tech.net,,13617,Hashmob,vBulletin < v3.8.5
-HO[5748]__Bittorrent.com,,17791,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[5749]__Bit-tech.net,,13616,Hashmob,vBulletin < v3.8.5
+HO[5748]__Bittorrent.com,,17790,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5746]__Dragonnoir.planetemu.net,,24069,Hashmob,MD5
 HO[5745]__Alotic.org,,1581,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5744]__Clapalong.com,,37197,Hashmob,MD5
 HO[5743]__Xaleas.com,,2923,Hashmob,MySQL4.1/MySQL5
 HO[5742]__Funplusgame.com,,87265,Hashmob,phpass
 HO[5741]__Travian.com,,892881,Hashmob,vBulletin < v3.8.5
-HO[5740]__Boostbot.org,,340466,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[5740]__Boostbot.org,,340465,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[5739]__Rbx.rocks,,149997,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[5738]__Ongab.ru,,64403,Hashmob,MD5
 HO[56]__AHA,,41580,Hashmob,SHA1
@@ -2557,11 +2558,11 @@ HO[55]__Midinx,,15939,Hashmob,MD5
 HO[558]__Dailymotion,,16121323,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[5581]__Scamxposer.com,,263459,Hashmob,phpass
 HO[557]__8Tracks.com,,17971652,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
-HO[556]__WeHeartIt.com,,1296883,Hashmob,MD5
+HO[556]__WeHeartIt.com,,1296880,Hashmob,MD5
 HO[5506]__Forums.buckeyefirearms.org,,11255,Hashmob,bcrypt(md5($pass))
 HO[5502]__Khelokricket.com.pk,,12694,Hashmob,bcrypt(md5($pass))
 HO[5500]__Electricbike.com,,12913,Hashmob,bcrypt(md5($pass))
-HO[54]__Bullchaonline.com,,1030,Hashmob,MD5
+HO[54]__Bullchaonline.com,,1029,Hashmob,MD5
 HO[5476]__Packagingfloor.com,,20886,Hashmob,bcrypt(md5($pass))
 HO[5469]__Forum.dragonnest.com,,27113,Hashmob,bcrypt(md5($pass))
 HO[5462]__Forum.t-tapp.com,,31632,Hashmob,bcrypt(md5($pass))
@@ -2578,7 +2579,7 @@ HO[5387]__Qj.net,,331707,Hashmob,vBulletin < v3.8.5
 HO[5386]__Forums.socialpointgames.com,,1757969,Hashmob,vBulletin >= v3.8.5
 HO[5385]__Dawnofthedragons.com,,292013,Hashmob,vBulletin >= v3.8.5
 HO[5384]__Dbforums.com,,361834,Hashmob,vBulletin < v3.8.5
-HO[5379]__Fatalityx.org,,14224,Hashmob,vBulletin >= v3.8.5
+HO[5379]__Fatalityx.org,,14223,Hashmob,vBulletin >= v3.8.5
 HO[5354]__Quidd.co,,3794682,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[5353]__Enworld.org,,227136,Hashmob,vBulletin < v3.8.5
 HO[5352]__Worldofthegods.com,,48965,Hashmob,vBulletin >= v3.8.5
@@ -2595,14 +2596,14 @@ HO[528]__Atlasti.com,,1607,Hashmob,vBulletin < v3.8.5
 HO[5286]__Miner-bot.com,,2840,Hashmob,md5($salt.$pass)
 HO[526]__R2Games 2015,,10289977,Hashmob,vBulletin < v3.8.5
 HO[520]__iMesh,,51307407,Hashmob,vBulletin < v3.8.5
-HO[51]__SerraPreschools.com,,19669,Hashmob,MD5
+HO[51]__SerraPreschools.com,,19668,Hashmob,MD5
 HO[517]__Xiaomi,,8281337,Hashmob,vBulletin < v3.8.5
 HO[516]__GFAN.com,,18148610,Hashmob,vBulletin < v3.8.5
 HO[515]__Have I been Pwned V2,,501635899,Hashmob,SHA1
 HO[50]__MangaTraders.com,,628129,Hashmob,MD5
-HO[508]__Youku,,48518159,Hashmob,MD5
-HO[5026]__Arbi-coin.com,,3023,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[49]__Graboid,,5096876,Hashmob,MD5
+HO[508]__Youku,,48518152,Hashmob,MD5
+HO[5026]__Arbi-coin.com,,3024,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+HO[49]__Graboid,,5096875,Hashmob,MD5
 HO[48]__Soulsplit,,114112,Hashmob,SHA1
 HO[47]__xSuse,,373061,Hashmob,MD5
 HO[46]__Job.sy,,49304,Hashmob,MD5
@@ -2610,10 +2611,10 @@ HO[4629]__Mspaforums.com,,180412,Hashmob,vBulletin >= v3.8.5
 HO[4628]__Konduit,,201126,Hashmob,sha256(sha256($pass).$salt)
 HO[4627]__Goninja.de,,4972607,Hashmob,vBulletin < v3.8.5
 HO[4626]__Polycount.com,,181754,Hashmob,vBulletin < v3.8.5
-HO[45]__Gotden,,17091,Hashmob,MD5
+HO[45]__Gotden,,17090,Hashmob,MD5
 HO[4557]__Zynga.com,,76060921,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
 HO[4556]__Codementor.io,,203200,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[44]__Farscapeworld,,14149,Hashmob,MD5
+HO[44]__Farscapeworld,,14148,Hashmob,MD5
 HO[4451]__Colordatingapp.com,,220955,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[4427]__Cristalix.pe,,315212,Hashmob,MD5
 HO[4426]__Tout.com,,797799,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -2623,7 +2624,7 @@ HO[4423]__Flashgame.hehagame.com,,792458,Hashmob,vBulletin < v3.8.5
 HO[4421]__Bubbleshooter.net,,103838,Hashmob,phpass
 HO[4411]__Easygame.su,,58670,Hashmob,sha256(sha256($pass).$salt)
 HO[43]__MMMOOO,,73067,Hashmob,MD5
-HO[4343]__Gearthhacks.com,,253536,Hashmob,vBulletin < v3.8.5
+HO[4343]__Gearthhacks.com,,253535,Hashmob,vBulletin < v3.8.5
 HO[4342]__Vedantu.com,,249037,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[4303]__Forum.thanhhoafc.vn,,338347,Hashmob,vBulletin < v3.8.5
 HO[4302]__Contest.co.nz,,160023,Hashmob,vBulletin >= v3.8.5
@@ -2646,7 +2647,7 @@ HO[4285]__Worldmotorsport.com,,24165,Hashmob,vBulletin >= v3.8.5
 HO[4284]__Thegulfbiz.com,,45841,Hashmob,vBulletin < v3.8.5
 HO[4283]__Ata-k.com,,34258,Hashmob,vBulletin >= v3.8.5
 HO[4282]__Forumdate.ru,,31002,Hashmob,vBulletin >= v3.8.5
-HO[4281]__Underdoglaw.com,,15554,Hashmob,vBulletin >= v3.8.5
+HO[4281]__Underdoglaw.com,,15553,Hashmob,vBulletin >= v3.8.5
 HO[4280]__Forums.jswelt.de,,37842,Hashmob,vBulletin < v3.8.5
 HO[4279]__Defineyolu.club,,37186,Hashmob,vBulletin < v3.8.5
 HO[4278]__Burnerclub.ru,,9704,Hashmob,vBulletin >= v3.8.5
@@ -2658,11 +2659,11 @@ HO[4273]__Scbist.com,,16655,Hashmob,vBulletin < v3.8.5
 HO[4272]__G-shockzone.com,,14583,Hashmob,vBulletin >= v3.8.5
 HO[4271]__Psyforum.org,,4028,Hashmob,vBulletin >= v3.8.5
 HO[4270]__Bottingforce.com,,6709,Hashmob,vBulletin >= v3.8.5
-HO[4269]__Xoninet.com,,7359,Hashmob,vBulletin >= v3.8.5
+HO[4269]__Xoninet.com,,7358,Hashmob,vBulletin >= v3.8.5
 HO[4268]__Coffeefads.co.uk,,8793,Hashmob,vBulletin < v3.8.5
 HO[4266]__Stangbangerz.com,,8501,Hashmob,vBulletin < v3.8.5
 HO[4265]__Hindudharmaforums.com,,7453,Hashmob,vBulletin < v3.8.5
-HO[4264]__Techtrackers.net,,4009,Hashmob,vBulletin >= v3.8.5
+HO[4264]__Techtrackers.net,,4008,Hashmob,vBulletin >= v3.8.5
 HO[4263]__Thebenchtrading.com,,12978,Hashmob,vBulletin < v3.8.5
 HO[4262]__Golfturkiye.net,,10159,Hashmob,vBulletin >= v3.8.5
 HO[4261]__Newenglandfastpitch.com,,8742,Hashmob,vBulletin >= v3.8.5
@@ -2673,8 +2674,8 @@ HO[4257]__Jeepn.com,,4121,Hashmob,vBulletin >= v3.8.5
 HO[4256]__Barmanclub.ir,,10403,Hashmob,vBulletin < v3.8.5
 HO[4255]__Bookarchive.net,,2222,Hashmob,vBulletin >= v3.8.5
 HO[4254]__Alkheeer.com,,7054,Hashmob,vBulletin >= v3.8.5
-HO[4253]__Sochi-com.ru,,6174,Hashmob,vBulletin >= v3.8.5
-HO[4252]__Forumtiryaki.com,,5916,Hashmob,vBulletin >= v3.8.5
+HO[4253]__Sochi-com.ru,,6173,Hashmob,vBulletin >= v3.8.5
+HO[4252]__Forumtiryaki.com,,5915,Hashmob,vBulletin >= v3.8.5
 HO[4251]__Happy-team.org,,5809,Hashmob,vBulletin >= v3.8.5
 HO[4244]__Borkland.com,,85718,Hashmob,sha256(sha256($pass).$salt)
 HO[4227]__Ppcgeeks.com,,487639,Hashmob,vBulletin < v3.8.5
@@ -2685,25 +2686,25 @@ HO[4223]__Forums.thesecretworld.com,,218972,Hashmob,vBulletin < v3.8.5
 HO[4222]__Apforums.net,,53454,Hashmob,vBulletin >= v3.8.5
 HO[4215]__Thedarksidegames.invisionzone.com,,3298,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[4214]__Klerk.ru (some salts might be broken),,591938,Hashmob,vBulletin < v3.8.5
-HO[4213]__Naughtyconnect.com,,559812,Hashmob,MD5
+HO[4213]__Naughtyconnect.com,,559809,Hashmob,MD5
 HO[4212]__Board.freeones.com (2019),,1046275,Hashmob,vBulletin < v3.8.5
 HO[41]__Games,,44233,Hashmob,MySQL4.1/MySQL5
 HO[4173]__Animeindir.com,,6574,Hashmob,vBulletin >= v3.8.5
-HO[4172]__Animesue.com,,5810,Hashmob,vBulletin >= v3.8.5
+HO[4172]__Animesue.com,,5809,Hashmob,vBulletin >= v3.8.5
 HO[4171]__Benchmark.rs,,92147,Hashmob,vBulletin < v3.8.5
 HO[4170]__Bordersdown.com,,12326,Hashmob,vBulletin < v3.8.5
 HO[4169]__Community.tsg.tv,,12314,Hashmob,vBulletin >= v3.8.5
 HO[4168]__Extremegamezone.com,,8689,Hashmob,vBulletin >= v3.8.5
 HO[4167]__Inciniforum.com,,276,Hashmob,vBulletin >= v3.8.5
-HO[4166]__Iranufc.com,,8192,Hashmob,vBulletin >= v3.8.5
+HO[4166]__Iranufc.com,,8191,Hashmob,vBulletin >= v3.8.5
 HO[4165]__Jamplaytalk.com,,338978,Hashmob,vBulletin < v3.8.5
 HO[4164]__Mjakmama24.pl,,54348,Hashmob,vBulletin >= v3.8.5
 HO[4163]__Mobildepo.com,,599232,Hashmob,vBulletin < v3.8.5
 HO[4162]__Poradnikzdrowie.pl,,43798,Hashmob,vBulletin >= v3.8.5
 HO[4161]__Reasonforum.com,,6614,Hashmob,vBulletin >= v3.8.5
 HO[4160]__Sportsfreaksonline.com,,99364,Hashmob,vBulletin < v3.8.5
-HO[4159]__Swrpgnetwork.com,,3356,Hashmob,vBulletin < v3.8.5
-HO[4158]__Thebestcasescenario.com,,18303,Hashmob,vBulletin < v3.8.5
+HO[4159]__Swrpgnetwork.com,,3355,Hashmob,vBulletin < v3.8.5
+HO[4158]__Thebestcasescenario.com,,18302,Hashmob,vBulletin < v3.8.5
 HO[4156]__Forum.ox.pl,,82603,Hashmob,vBulletin < v3.8.5
 HO[4155]__Freesoft-board.de,,117139,Hashmob,vBulletin < v3.8.5
 HO[4153]__Toondoo.com,,6003517,Hashmob,md5($pass.$salt)
@@ -2714,13 +2715,13 @@ HO[4025]__Insomnias.club,,3659,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[3982]__Sharethis.com,,1317813,Hashmob,"descrypt, DES (Unix), Traditional DES"
 HO[3981]__Ringroost.com,,2496,Hashmob,MD5
 HO[3980]__Plu.com.cn,,5501710,Hashmob,vBulletin < v3.8.5
-HO[3978]__Passionsnetwork.com,,754054,Hashmob,MD5
-HO[3977]__Yingjiesheng.com,,701166,Hashmob,MD5
+HO[3978]__Passionsnetwork.com,,595955,Hashmob,MD5
+HO[3977]__Yingjiesheng.com,,701164,Hashmob,MD5
 HO[3976]__Gatehub.net,,1418462,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[3975]__Penguware.xyz,,6667,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[3974]__Innogames.com,,607281,Hashmob,vBulletin < v3.8.5
 HO[3969]__Aula.pl,,9545,Hashmob,MD5
-HO[3965]__Agusiq-torrents.pl,,179041,Hashmob,MD5
+HO[3965]__Agusiq-torrents.pl,,179040,Hashmob,MD5
 HO[3940]__Animeweb.hu,,19113,Hashmob,phpass
 HO[3938]__Forum.multiplayer.it,,504189,Hashmob,vBulletin < v3.8.5
 HO[3937]__Xiledgaming.com,,64641,Hashmob,vBulletin >= v3.8.5
@@ -2743,35 +2744,35 @@ HO[3845]__Shadowcraft.ru,,4628,Hashmob,md5(md5($pass))
 HO[37]__Ohmedia.my,,51381,Hashmob,SHA1
 HO[36]__Punto.pe,,110668,Hashmob,SHA1
 HO[3685]__Forum.musicoff.com,,63037,Hashmob,bcrypt(md5($pass))
-HO[35]__Zoosk.com,,29013018,Hashmob,MD5
+HO[35]__Zoosk.com,,29013017,Hashmob,MD5
 HO[3515]__Luminpdf.com,,118748,Hashmob,bcrypt(sha256($pass))
-HO[34]__TomSawyer.com,,12257,Hashmob,MD5
+HO[34]__TomSawyer.com,,12256,Hashmob,MD5
 HO[3414]__Blackspigot.com,,181002,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[33]__Renault.com.ar,,37334,Hashmob,SHA1
-HO[3342]__Mefeedia.com,,1337964,Hashmob,MD5
+HO[3342]__Mefeedia.com,,1337962,Hashmob,MD5
 HO[3322]__Tunngle.net,,8180023,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[3308]__Reom.ru,,24845,Hashmob,MD5
 HO[3307]__Gamecheats.net.ru,,5329,Hashmob,md5($pass.$salt)
 HO[3306]__Gadzilka.ru,,23320,Hashmob,MD5
 HO[3305]__Pda.ntsk.ru,,15172,Hashmob,md5($pass.$salt)
-HO[3304]__Vettorg.online2biz.ru,,43350,Hashmob,MD5
-HO[3303]__Menzelinsk.ru,,43837,Hashmob,MD5
+HO[3304]__Vettorg.online2biz.ru,,43334,Hashmob,MD5
+HO[3303]__Menzelinsk.ru,,43836,Hashmob,MD5
 HO[3302]__Uyutmarket.ru,,41752,Hashmob,MD5
 HO[3301]__Bsv.pedmix.ru,,34135,Hashmob,MD5
 HO[3300]__Mospsy.ru,,52303,Hashmob,MD5
 HO[32]__MilitarySingles.com,,118375,Hashmob,MD5
 HO[3299]__Tehservis.ru,,28567,Hashmob,MD5
-HO[3298]__Vetlek.ru,,43593,Hashmob,MD5
+HO[3298]__Vetlek.ru,,43581,Hashmob,MD5
 HO[3297]__Ds3d.ru,,46547,Hashmob,phpass
 HO[3296]__Katalogsuvenirov.ru,,44111,Hashmob,md5(md5($pass))
 HO[3295]__Souzpromarmatura.ru,,33851,Hashmob,MD5
 HO[3294]__Wrm.ru,,46860,Hashmob,phpass
 HO[3293]__Moscowfitness.ru,,28193,Hashmob,phpass
-HO[3292]__Diva-m.ru,,67214,Hashmob,MD5
+HO[3292]__Diva-m.ru,,67215,Hashmob,MD5
 HO[3291]__Ritchiblackmore.ru,,22239,Hashmob,MD5
 HO[3290]__Zoojournal.ru,,69707,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[3289]__Ccusa.ru,,48399,Hashmob,md5(md5($pass))
-HO[3251]__Sendpulse.org,,393436,Hashmob,MD5
+HO[3251]__Sendpulse.org,,393434,Hashmob,MD5
 HO[3242]__Spellforce.com,,135169,Hashmob,vBulletin < v3.8.5
 HO[3241]__Mspaforums.com,,180718,Hashmob,vBulletin >= v3.8.5
 HO[3240]__Mrexcel.com,,377687,Hashmob,vBulletin < v3.8.5
@@ -2779,29 +2780,29 @@ HO[3237]__Cracked.to 2018,,28692,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board
 HO[3236]__Ageofwushu.com,,69524,Hashmob,MD5
 HO[3235]__Forums.iobit.com,,35025,Hashmob,vBulletin >= v3.8.5
 HO[3234]__Methodwow.com,,104805,Hashmob,vBulletin < v3.8.5
-HO[31]__Last.fm 2012,,2505599,Hashmob,MD5
+HO[31]__Last.fm 2012,,2505598,Hashmob,MD5
 HO[3108]__Giaiphapexcel.com,,262463,Hashmob,vBulletin >= v3.8.5
 HO[3107]__Futuremark.com,,132555,Hashmob,vBulletin < v3.8.5
 HO[30]__ImsResearch.com,,30217,Hashmob,MD5
 HO[29]__Booz Allen Hamilton,,141458,Hashmob,SHA1
-HO[2955]__DuelingNetwork.com,,3728555,Hashmob,MD5
+HO[2955]__DuelingNetwork.com,,3728549,Hashmob,MD5
 HO[2932]__Emlyhosting.ru,,5941,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[2930]__Zorotex.org,,15540,Hashmob,MD5
-HO[2929]__Oneservers.su,,35012,Hashmob,MD5
+HO[2929]__Oneservers.su,,35011,Hashmob,MD5
 HO[2927]__Borealis.su,,280077,Hashmob,md5(md5($pass))
 HO[2917]__Newlook.com,,843330,Hashmob,SHA1
-HO[28]__Blizzard.com.au,,15956,Hashmob,MD5
-HO[2804]__Whitepages.com,,9261306,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+HO[28]__Blizzard.com.au,,15955,Hashmob,MD5
+HO[2804]__Whitepages.com,,9261303,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[2802]__Roadtrippers.com,,2510187,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[2801]__Sephora.com,,767165,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[2800]__Pobiearmy24.pl,,150825,Hashmob,vBulletin < v3.8.5
 HO[27]__Ahashare.com,,150595,Hashmob,MD5
-HO[2799]__Pixelmon-world.com,,67613,Hashmob,MD5
+HO[2799]__Pixelmon-world.com,,67610,Hashmob,MD5
 HO[2798]__Promofarma.org,,54642,Hashmob,MD5
-HO[2763]__Chegg.com,,28726223,Hashmob,MD5
+HO[2763]__Chegg.com,,28726221,Hashmob,MD5
 HO[2762]__Stockx.com,,6846487,Hashmob,md5($salt.$pass)
 HO[2760]__Datacamp.com,,513513,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[2729]__Offshorebetter.com,,3254,Hashmob,MD5
+HO[2729]__Offshorebetter.com,,3253,Hashmob,MD5
 HO[2728]__Mobilneforum.pl,,186812,Hashmob,vBulletin >= v3.8.5
 HO[2727]__Coachella.com,,579143,Hashmob,vBulletin >= v3.8.5
 HO[26]__Op Northkorea,,6391,Hashmob,MD5
@@ -2812,10 +2813,10 @@ HO[25]__Battlefield,,423567,Hashmob,MD5
 HO[2586]__Onclive.com,,39742,Hashmob,MD5
 HO[2550]__Forumturkiye.com,,116170,Hashmob,vBulletin < v3.8.5
 HO[2549]__Doubleinks.com,,99296,Hashmob,"osCommerce, xt:Commerce"
-HO[2548]__Canis.se,,136477,Hashmob,MD5
+HO[2548]__Canis.se,,136476,Hashmob,MD5
 HO[2531]__Destructoid.com,,68465,Hashmob,vBulletin >= v3.8.5
 HO[2530]__Enhanceviews.com,,21418,Hashmob,vBulletin >= v3.8.5
-HO[2529]__Viphackforums.net,,35103,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[2529]__Viphackforums.net,,35102,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[2527]__Visiteurs.fr,,108867,Hashmob,MD5
 HO[2526]__Cardingmafia.ws,,137560,Hashmob,vBulletin >= v3.8.5
 HO[2525]__Epicgames.com,,268385,Hashmob,vBulletin >= v3.8.5
@@ -2832,7 +2833,7 @@ HO[2513]__Aipai.com,,4692788,Hashmob,MD5
 HO[2512]__Tibia.net.pl,,432198,Hashmob,vBulletin < v3.8.5
 HO[2511]__Minecraft.mix-servers.com,,432951,Hashmob,md5(md5($pass))
 HO[2510]__Hongfire.com,,608902,Hashmob,vBulletin >= v3.8.5
-HO[2509]__Diddl.pl,,71664,Hashmob,MD5
+HO[2509]__Diddl.pl,,71661,Hashmob,MD5
 HO[2508]__Paragon-servers.com,,390429,Hashmob,sha1($salt.$pass)
 HO[2506]__Bravo2zero.au,,38069,Hashmob,vBulletin >= v3.8.5
 HO[24]__FFGBeach,,134548,Hashmob,MD5
@@ -2843,10 +2844,10 @@ HO[2468]__Mcpsp.com,,178583,Hashmob,vBulletin < v3.8.5
 HO[2467]__Coloradogamblingforum.com,,166426,Hashmob,MD5
 HO[2466]__Lattycraft.com,,165736,Hashmob,sha256(sha256($pass).$salt)
 HO[2463]__Penderelstrust.org.uk,,45648,Hashmob,md5(md5($pass))
-HO[2441]__Pokebip.com,,136468,Hashmob,MD5
-HO[2417]__Gaadi.com,,4484412,Hashmob,MD5
-HO[2415]__Freelance.bg,,23830,Hashmob,MD5
-HO[23]__Dhool,,12810,Hashmob,MD5
+HO[2441]__Pokebip.com,,136465,Hashmob,MD5
+HO[2417]__Gaadi.com,,4484408,Hashmob,MD5
+HO[2415]__Freelance.bg,,23829,Hashmob,MD5
+HO[23]__Dhool,,12809,Hashmob,MD5
 HO[2305]__Rising-gods.de,,367839,Hashmob,sha1($salt.$pass)
 HO[22]__DamnSmallLinux,,14110,Hashmob,MD5
 HO[2299]__Hauppauge.co.uk,,13827,Hashmob,vBulletin < v3.8.5
@@ -2872,10 +2873,10 @@ HO[21]__ABC,,41580,Hashmob,SHA1
 HO[2199]__Masedworld.ru,,1608825,Hashmob,sha256(sha256($pass).$salt)
 HO[2178]__Matrixftw.com,,89033,Hashmob,SHA1
 HO[2174]__Forum.bodyjewelleryshop.com,,509406,Hashmob,vBulletin >= v3.8.5
-HO[2173]__Cre8asiteforums.com,,28178,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[2173]__Cre8asiteforums.com,,28177,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[2171]__Laps4.com,,286657,Hashmob,vBulletin < v3.8.5
 HO[2169]__Coinmama.com,,447128,Hashmob,phpass
-HO[2168]__Jobandtalent.com,,5009134,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
+HO[2168]__Jobandtalent.com,,5009135,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
 HO[2166]__Teacher.ncut.edu.tw,,157460,Hashmob,MD5
 HO[2165]__Netcoders.cc,,14912,Hashmob,vBulletin < v3.8.5
 HO[2164]__Anilibria.tc,,108073,Hashmob,md5($salt.$pass)
@@ -2886,10 +2887,10 @@ HO[2160]__Forum.callofgods.com,,639423,Hashmob,vBulletin >= v3.8.5
 HO[2159]__Minecraft-italia.it,,189619,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[2158]__Overpro.ru,,207233,Hashmob,md5($pass.$salt)
 HO[2157]__Seochat.com 2019,,333156,Hashmob,vBulletin < v3.8.5
-HO[2135]__Baihe.com,,6859204,Hashmob,MD5
-HO[2134]__Readnovel.com,,9880700,Hashmob,MD5
+HO[2135]__Baihe.com,,6859197,Hashmob,MD5
+HO[2134]__Readnovel.com,,9880697,Hashmob,MD5
 HO[2128]__Remotestaff.com.au,,89817,Hashmob,SHA1
-HO[2127]__17173.com,,5212017,Hashmob,MD5
+HO[2127]__17173.com,,5212014,Hashmob,MD5
 HO[2125]__Newsoflegends.com,,71792,Hashmob,phpass
 HO[2124]__Drako.it,,86222,Hashmob,"osCommerce, xt:Commerce"
 HO[2114]__Printi.com.br,,550455,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
@@ -2918,10 +2919,10 @@ HO[1992]__Forum.nicemc.ru,,95235,Hashmob,md5(md5($pass))
 HO[1991]__Forum.excalibur-craft.ru,,680291,Hashmob,md5(md5($pass))
 HO[1990]__Sidemc.net,,196771,Hashmob,md5(md5($pass))
 HO[1989]__Daycrafts.ru,,32566,Hashmob,MD5
-HO[1988]__Kaboom2.ru,,29523,Hashmob,MD5
+HO[1988]__Kaboom2.ru,,29522,Hashmob,MD5
 HO[1987]__Mineserwer.pl,,19406,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1986]__Craftapple.com,,9253,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[1985]__Craftboard.pl,,26465,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
+HO[1985]__Craftboard.pl,,26464,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1984]__Otakutalk.ru,,3117,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1983]__Mcsurvi.pl,,14531,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1982]__Gold-eggs.com,,104897,Hashmob,MD5
@@ -2930,7 +2931,7 @@ HO[1976]__Yanolja.com,,773796,Hashmob,MD5
 HO[1973]__Youthmanual.com,,886587,Hashmob,SHA1
 HO[195]__Arma3-Life.com,,124787,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1957]__Demonforums.net,,52616,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
-HO[1952]__4cheat.ru,,162569,Hashmob,vBulletin >= v3.8.5
+HO[1952]__4cheat.ru,,162568,Hashmob,vBulletin >= v3.8.5
 HO[1948]__Animeforum.ru,,134811,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1947]__Animaunt.tv,,12112,Hashmob,md5(md5($pass))
 HO[1946]__Ani-tracker.ru,,13982,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
@@ -2947,13 +2948,13 @@ HO[184]__Faucethub.io,,452480,Hashmob,SHA2-512
 HO[1803]__Ashleymadison.com,,35532377,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[17]__eHarmony,,1516749,Hashmob,MD5
 HO[1775]__Fotolog.com,,18774892,Hashmob,SHA2-256
-HO[1773]__Eyeem.com,,12327759,Hashmob,sha1($salt.$pass)
+HO[1773]__Eyeem.com,,12327760,Hashmob,sha1($salt.$pass)
 HO[1732]__Forum.evony.com,,934170,Hashmob,vBulletin < v3.8.5
 HO[1731]__Xpgamesaves.com,,879853,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1728]__Thewarinc.com,,990774,Hashmob,vBulletin >= v3.8.5
 HO[1724]__D3scene.com,,566778,Hashmob,vBulletin < v3.8.5
 HO[1718]__Sampgames.ru,,255496,Hashmob,md5(md5($pass))
-HO[1712]__Lovingferrets.com,,222954,Hashmob,vBulletin < v3.8.5
+HO[1712]__Lovingferrets.com,,222953,Hashmob,vBulletin < v3.8.5
 HO[16]__Rootkit.com,,58661,Hashmob,MD5
 HO[1692]__Programmingforums.com,,706065,Hashmob,vBulletin < v3.8.5
 HO[1691]__Pugpups.com,,58174,Hashmob,MD5
@@ -2970,16 +2971,16 @@ HO[1652]__Acne.org,,462040,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
 HO[1651]__Foe-rs.com,,16435,Hashmob,SHA1
 HO[1648]__Myfitnesspal.com (Under Armour),,24418819,Hashmob,sha1($salt.$pass)
 HO[1647]__Warandwork.net,,57098,Hashmob,md5(md5($pass))
-HO[1639]__Facenama.com,,88298,Hashmob,MD5
+HO[1639]__Facenama.com,,88297,Hashmob,MD5
 HO[1636]__Vape.gg,,4881,Hashmob,phpass
 HO[1634]__Gamingdeluxe.net,,8746,Hashmob,vBulletin >= v3.8.5
 HO[1628]__Mysticartpictures.com,,102979,Hashmob,SHA2-256
-HO[1627]__Servershop.ru,,130156,Hashmob,md5(md5($pass))
+HO[1627]__Servershop.ru,,130118,Hashmob,md5(md5($pass))
 HO[1626]__Diablogolf.com,,141188,Hashmob,SHA1
-HO[1625]__Wintip.dk,,122577,Hashmob,MD5
+HO[1625]__Wintip.dk,,122575,Hashmob,MD5
 HO[1624]__Shop89.ru,,76881,Hashmob,MySQL4.1/MySQL5
 HO[1621]__Caixiaodong.com,,153670,Hashmob,MD5
-HO[1620]__Gostika.ru,,105016,Hashmob,MD5
+HO[1620]__Gostika.ru,,105014,Hashmob,MD5
 HO[1618]__Fantasyseriea.com,,133652,Hashmob,"md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
 HO[1616]__Bigpuzzle.ru,,49214,Hashmob,SHA1
 HO[1613]__Energizerpowerpacks.com,,84940,Hashmob,MD5
@@ -2988,39 +2989,39 @@ HO[1611]__Flying-file.com,,72948,Hashmob,SHA2-256
 HO[1610]__Online.ithome.com.tw,,77369,Hashmob,MD5
 HO[1609]__Gpma.ru,,66543,Hashmob,Joomla < 2.5.18
 HO[1608]__Edspcsmf.com.au,,16101,Hashmob,MD5
-HO[1606]__Maxipermis.com,,43258,Hashmob,MD5
+HO[1606]__Maxipermis.com,,43257,Hashmob,MD5
 HO[1605]__Scripts20.com,,17220,Hashmob,MD5
 HO[1604]__Jeanclaudevandamme.fr,,99536,Hashmob,MD5
-HO[1603]__Relatosamateurs.com,,100528,Hashmob,MD5
-HO[1601]__Msmeresearch.com,,98726,Hashmob,MD5
-HO[1600]__Cura.at,,15904,Hashmob,MD5
+HO[1603]__Relatosamateurs.com,,100527,Hashmob,MD5
+HO[1601]__Msmeresearch.com,,98725,Hashmob,MD5
+HO[1600]__Cura.at,,15903,Hashmob,MD5
 HO[15]__Stratfor,,822629,Hashmob,MD5
 HO[1599]__Electorg.ru,,22578,Hashmob,MD5
-HO[1598]__Agitprop.media-objektiv.com,,42470,Hashmob,MD5
+HO[1598]__Agitprop.media-objektiv.com,,42469,Hashmob,MD5
 HO[1597]__Auto-voshod.ru,,87243,Hashmob,vBulletin < v3.8.5
 HO[1596]__Mypita.ourconference.ca,,36180,Hashmob,MD5
 HO[1592]__Kiaebs.org,,33076,Hashmob,SHA2-256
 HO[1591]__Promgoods.ru,,23193,Hashmob,MD5
 HO[1590]__Djcj.org,,51054,Hashmob,Drupal7
 HO[1589]__Tablatures.tk,,70896,Hashmob,MD5
-HO[1588]__Iskkra9.ksdk.ru,,31604,Hashmob,MD5
+HO[1588]__Iskkra9.ksdk.ru,,31603,Hashmob,MD5
 HO[1587]__Fiola1002.pedmix.ru,,31577,Hashmob,MD5
 HO[1586]__Light.muztorg.ru,,46648,Hashmob,MD5
-HO[1585]__Smc-bg.com,,78686,Hashmob,MD5
-HO[1580]__Storelp.ru,,910957,Hashmob,MD5
-HO[1579]__Forine.net,,112859,Hashmob,MD5
-HO[1578]__Naturalendo.com,,40578,Hashmob,MD5
+HO[1585]__Smc-bg.com,,78685,Hashmob,MD5
+HO[1580]__Storelp.ru,,910955,Hashmob,MD5
+HO[1579]__Forine.net,,112857,Hashmob,MD5
+HO[1578]__Naturalendo.com,,40577,Hashmob,MD5
 HO[1577]__Kompamagazine.com,,389800,Hashmob,MD5
-HO[1576]__Budvarealestate.com,,541151,Hashmob,MD5
-HO[1575]__Lavoraconnoi.euronics.it,,103784,Hashmob,MD5
+HO[1576]__Budvarealestate.com,,541150,Hashmob,MD5
+HO[1575]__Lavoraconnoi.euronics.it,,103783,Hashmob,MD5
 HO[1574]__Msmemart.com,,113212,Hashmob,MD5
-HO[1573]__Releasemyad.com,,151401,Hashmob,MD5
+HO[1573]__Releasemyad.com,,151400,Hashmob,MD5
 HO[1572]__Feelwell.co.kr,,210661,Hashmob,MySQL4.1/MySQL5
 HO[1571]__Zildjian.ru,,195479,Hashmob,MD5
 HO[1570]__Boatersresources.com,,19821,Hashmob,MD5
 HO[1569]__Aslme.org,,140212,Hashmob,MD5
-HO[1568]__Trueplookpanya.com,,173497,Hashmob,MD5
-HO[1567]__Fupa.net,,163659,Hashmob,MD5
+HO[1568]__Trueplookpanya.com,,173494,Hashmob,MD5
+HO[1567]__Fupa.net,,163658,Hashmob,MD5
 HO[1566]__Hypercomplex.xpsweb.com,,107010,Hashmob,MD5
 HO[1565]__Smartsoft.kiev.ua,,180855,Hashmob,md5(md5($pass))
 HO[1563]__Originalintimo.com,,111158,Hashmob,"osCommerce, xt:Commerce"
@@ -3040,7 +3041,7 @@ HO[1503]__Ccgrealms.com,,162173,Hashmob,vBulletin < v3.8.5
 HO[1502]__4m.net,,76781,Hashmob,vBulletin >= v3.8.5
 HO[1501]__Horseandhound.co.uk,,95134,Hashmob,vBulletin < v3.8.5
 HO[1500]__Gsmforum.tv,,43077,Hashmob,vBulletin < v3.8.5
-HO[14]__Project Mayhem,,91062,Hashmob,MD5
+HO[14]__Project Mayhem,,91061,Hashmob,MD5
 HO[1499]__Dealdatabase.com,,80699,Hashmob,vBulletin < v3.8.5
 HO[1498]__Best-hack.net,,44097,Hashmob,vBulletin >= v3.8.5
 HO[1496]__Ministerioshebron.com,,18933,Hashmob,Joomla < 2.5.18
@@ -3054,29 +3055,29 @@ HO[1488]__Game4you.us,,22610,Hashmob,vBulletin >= v3.8.5
 HO[1487]__Psychonaut.com,,9095,Hashmob,vBulletin >= v3.8.5
 HO[1486]__Brahminsnet.com,,19800,Hashmob,vBulletin >= v3.8.5
 HO[1485]__Nucia.nl,,32995,Hashmob,vBulletin < v3.8.5
-HO[1484]__Play4trophies.com,,16915,Hashmob,vBulletin >= v3.8.5
+HO[1484]__Play4trophies.com,,16914,Hashmob,vBulletin >= v3.8.5
 HO[1483]__Deways.com,,24014,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[1482]__Consolecrunch.org,,77981,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[1479]__Sjovt.com,,677735,Hashmob,MD5
+HO[1479]__Sjovt.com,,677733,Hashmob,MD5
 HO[1423]__Fanboygaming.com,,36266,Hashmob,phpass
 HO[1421]__Lighthouseuniform.com,,28611,Hashmob,"osCommerce, xt:Commerce"
 HO[1420]__Applebeebook.co.kr,,62198,Hashmob,MySQL4.1/MySQL5
-HO[1418]__Tichuiq.com,,56981,Hashmob,MD5
+HO[1418]__Tichuiq.com,,56977,Hashmob,MD5
 HO[1415]__Guide-hs.hkesports.com,,54481,Hashmob,MD5
 HO[1414]__Megapreturi.ro,,35887,Hashmob,MD5
 HO[1413]__Realtimepublishers.com,,60641,Hashmob,MD5
 HO[1412]__Iiap.res.in,,46295,Hashmob,Drupal7
 HO[1411]__U2achtung.com,,16294,Hashmob,MD5
 HO[1410]__Eurocampingcar.com,,61272,Hashmob,MD5
-HO[1408]__Bmapo.com,,55449,Hashmob,MD5
+HO[1408]__Bmapo.com,,55447,Hashmob,MD5
 HO[1407]__Leuropevueduciel.com,,63910,Hashmob,MD5
-HO[1406]__Mindfiesta.com,,45247,Hashmob,MD5
+HO[1406]__Mindfiesta.com,,45246,Hashmob,MD5
 HO[1405]__Orlandosentinel2.com,,50240,Hashmob,phpass
 HO[1404]__1001moteurs.com,,56814,Hashmob,phpass
-HO[1402]__Mxzdy.com,,55576,Hashmob,MD5
+HO[1402]__Mxzdy.com,,55575,Hashmob,MD5
 HO[1401]__Monolink.kr,,63997,Hashmob,MD5
 HO[1400]__Aeroklas.com,,53479,Hashmob,SMF (Simple Machines Forum) > v1.1
-HO[1398]__Pk.ipobar.com,,49791,Hashmob,MD5
+HO[1398]__Pk.ipobar.com,,49789,Hashmob,MD5
 HO[1397]__Industrialreviews.ru,,42071,Hashmob,phpass
 HO[1396]__Dosportseasy.com,,47309,Hashmob,SHA1
 HO[1395]__Spanking-shop.com,,35751,Hashmob,vBulletin >= v3.8.5
@@ -3086,19 +3087,19 @@ HO[1390]__Marriagebuilders.com,,19772,Hashmob,MD5
 HO[1387]__Tabledescalories.com,,22068,Hashmob,vBulletin < v3.8.5
 HO[1386]__Assoc.pension.bg,,49717,Hashmob,MD5
 HO[1385]__History.cyberbody.ru,,39524,Hashmob,phpass
-HO[1384]__Designbuilder-v4.co.uk,,48304,Hashmob,MD5
-HO[1383]__Panapace.com,,49095,Hashmob,MD5
+HO[1384]__Designbuilder-v4.co.uk,,48303,Hashmob,MD5
+HO[1383]__Panapace.com,,49093,Hashmob,MD5
 HO[1381]__Subfor.associationhouse.org.uk,,49222,Hashmob,MD5
 HO[1380]__Partycam.de,,36516,Hashmob,MD5
 HO[137]__Nihonomaru,,276184,Hashmob,vBulletin < v3.8.5
 HO[1378]__Huplux.com,,71346,Hashmob,MySQL4.1/MySQL5
-HO[1377]__Eliteskills.com,,49841,Hashmob,MD5
+HO[1377]__Eliteskills.com,,49840,Hashmob,MD5
 HO[1376]__Pcbuyersguide.com.ph,,45174,Hashmob,phpass
-HO[1375]__Kutle.bunedir.org,,46203,Hashmob,MD5
+HO[1375]__Kutle.bunedir.org,,46202,Hashmob,MD5
 HO[1374]__Dordingull.com,,41472,Hashmob,MD5
 HO[1373]__Umaxit.com,,19873,Hashmob,MD5
 HO[1372]__Seat-portal.de,,48949,Hashmob,MD5
-HO[1371]__Armorama.com,,44752,Hashmob,MD5
+HO[1371]__Armorama.com,,44751,Hashmob,MD5
 HO[1370]__Chokthaweeplastic.com,,45423,Hashmob,MD5
 HO[1369]__Aadalsiden.info,,47313,Hashmob,MD5
 HO[1367]__Freeclassifieds.ws,,31280,Hashmob,MD5
@@ -3111,60 +3112,60 @@ HO[1360]__Scd.univ-fcomte.fr,,32561,Hashmob,MD5
 HO[1359]__Dzialkowiec.pixelart.com.pl,,46231,Hashmob,MD5
 HO[1358]__Manastir-lepavina.org,,18871,Hashmob,SHA1
 HO[1353]__Orderzwz.com,,32875,Hashmob,Joomla < 2.5.18
-HO[1352]__Xn--l3cabki0dq2hg8p.com,,82213,Hashmob,MD5
-HO[1351]__3forfun.com,,67832,Hashmob,MD5
-HO[1350]__Halalfire.com,,61782,Hashmob,MD5
+HO[1352]__Xn--l3cabki0dq2hg8p.com,,82212,Hashmob,MD5
+HO[1351]__3forfun.com,,67831,Hashmob,MD5
+HO[1350]__Halalfire.com,,61781,Hashmob,MD5
 HO[1349]__Uukt.com.tw,,85120,Hashmob,phpass
 HO[1347]__Auphanonline.com,,32960,Hashmob,MD5
 HO[1346]__Osnews.com,,22975,Hashmob,SHA1
 HO[1345]__Qarchive.org,,86368,Hashmob,MySQL323
 HO[1344]__Zx.vaults.jp,,85486,Hashmob,MD5
 HO[1343]__Community.saa.co.uk,,20153,Hashmob,"osCommerce, xt:Commerce"
-HO[1342]__Onlygirlsgames.com,,64657,Hashmob,MD5
-HO[1340]__Fastsaloons.com,,38323,Hashmob,MD5
+HO[1342]__Onlygirlsgames.com,,64656,Hashmob,MD5
+HO[1340]__Fastsaloons.com,,38322,Hashmob,MD5
 HO[1339]__Medwaymadness.co.uk,,67714,Hashmob,SHA1
 HO[1338]__Bdsmstorys.com,,68296,Hashmob,vBulletin < v3.8.5
-HO[1337]__Supras-unisono.info,,76527,Hashmob,MD5
-HO[1336]__Academyfence.com,,25257,Hashmob,MD5
+HO[1337]__Supras-unisono.info,,76526,Hashmob,MD5
+HO[1336]__Academyfence.com,,25256,Hashmob,MD5
 HO[1335]__Icpdas-usa.com,,56579,Hashmob,MD5
 HO[1334]__Contentwizard.guru,,8129,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[1330]__Coasterfuel.com,,67982,Hashmob,phpass
 HO[1328]__Destockcenter.com,,52045,Hashmob,MD5
-HO[1326]__Ralphstersspores.com,,28978,Hashmob,MD5
+HO[1326]__Ralphstersspores.com,,28975,Hashmob,MD5
 HO[1325]__Multicines.com,,20969,Hashmob,MD5
-HO[1324]__Thebluething.com,,45750,Hashmob,MD5
-HO[1323]__Civiced.org,,42505,Hashmob,vBulletin < v3.8.5
+HO[1324]__Thebluething.com,,45747,Hashmob,MD5
+HO[1323]__Civiced.org,,42504,Hashmob,vBulletin < v3.8.5
 HO[1322]__Fantasyfoot.fr,,30167,Hashmob,MD5
 HO[1321]__Meingartenshop.de,,67468,Hashmob,MD5
 HO[1320]__Upiar.com,,948,Hashmob,phpass
 HO[1319]__Platinum-celebs.com,,57077,Hashmob,MD5
-HO[1318]__Dfbarracks.com,,33446,Hashmob,MD5
+HO[1318]__Dfbarracks.com,,33444,Hashmob,MD5
 HO[1317]__Jeux-gratuit.com,,40755,Hashmob,SHA1
 HO[1315]__Tradelead.com,,64942,Hashmob,MD5
 HO[1314]__Thezyx.com,,103923,Hashmob,vBulletin < v3.8.5
-HO[1313]__Factway.net,,83724,Hashmob,MD5
-HO[1312]__Gartoony.diaryclub.com,,57495,Hashmob,MD5
+HO[1313]__Factway.net,,83721,Hashmob,MD5
+HO[1312]__Gartoony.diaryclub.com,,57494,Hashmob,MD5
 HO[1311]__Ilsantodipadova.com,,118959,Hashmob,MD5
-HO[1310]__Arenafan.com,,76712,Hashmob,MD5
+HO[1310]__Arenafan.com,,76711,Hashmob,MD5
 HO[1309]__Blog.bg,,84326,Hashmob,MD5
-HO[1308]__Bebe-mama.com,,112892,Hashmob,MD5
-HO[1307]__Minnesotasrc.com,,20879,Hashmob,MD5
+HO[1308]__Bebe-mama.com,,112890,Hashmob,MD5
+HO[1307]__Minnesotasrc.com,,20878,Hashmob,MD5
 HO[1306]__Choyongpil.net,,18024,Hashmob,MySQL323
-HO[1305]__Vch.jp,,73431,Hashmob,SHA2-256
+HO[1305]__Vch.jp,,70745,Hashmob,SHA2-256
 HO[1304]__Jishih.com,,125125,Hashmob,vBulletin < v3.8.5
-HO[1303]__Gochonggo.com,,102019,Hashmob,MD5
+HO[1303]__Gochonggo.com,,102018,Hashmob,MD5
 HO[1301]__Fijilive.com,,77900,Hashmob,MD5
 HO[1300]__Swdsd.com,,117925,Hashmob,vBulletin < v3.8.5
 HO[1299]__P2ptvsports.com,,91319,Hashmob,SHA1
 HO[1298]__Allp2ptv.org,,91211,Hashmob,SHA1
 HO[1297]__Developers-heaven.net,,93361,Hashmob,SMF (Simple Machines Forum) > v1.1
-HO[1296]__Knowyourcollege-gov.in,,45687,Hashmob,MD5
+HO[1296]__Knowyourcollege-gov.in,,45685,Hashmob,MD5
 HO[1295]__Dhasleejobs.com,,102210,Hashmob,MD5
-HO[1294]__Akpr.ru,,86166,Hashmob,MD5
+HO[1294]__Akpr.ru,,86164,Hashmob,MD5
 HO[1293]__Gamershqitalia.it,,22761,Hashmob,MD5
 HO[1292]__Leedsrumours.co.uk,,39726,Hashmob,MD5
 HO[1291]__Kindercart.com,,45193,Hashmob,"osCommerce, xt:Commerce"
-HO[1290]__Polymery.ru,,83647,Hashmob,MD5
+HO[1290]__Polymery.ru,,83645,Hashmob,MD5
 HO[1289]__Teachers.on.net,,87151,Hashmob,MD5
 HO[1288]__Raddaily.com,,47087,Hashmob,MD5
 HO[1287]__Flashgamesnexus.com,,51808,Hashmob,MD5
@@ -3173,18 +3174,18 @@ HO[1285]__Boiteachansons.net,,45930,Hashmob,SHA1
 HO[1283]__Menaceattic.com,,33295,Hashmob,SHA1
 HO[1282]__Milwaukee-vtwin.de,,50198,Hashmob,MD5
 HO[1279]__Bs.ruilhandel.net,,39655,Hashmob,MD5
-HO[1278]__Xoops.org,,60949,Hashmob,MD5
+HO[1278]__Xoops.org,,60947,Hashmob,MD5
 HO[1277]__Cf-vanguard.jp,,91273,Hashmob,MD5
 HO[1276]__Gunnarwinkler.de,,29209,Hashmob,MD5
 HO[1275]__jack-russell-terrier.forshaw-1.titaninternet.co.uk,,163088,Hashmob,MD5
 HO[1273]__Redcolony.com,,146189,Hashmob,MD5
-HO[1272]__Bizbilla.com,,74653,Hashmob,MD5
+HO[1272]__Bizbilla.com,,74652,Hashmob,MD5
 HO[1271]__Pooyingnaka.com,,30337,Hashmob,MD5
-HO[1269]__Oospeeddrift.com,,127519,Hashmob,MD5
-HO[1268]__Koreacheezsite.com,,122611,Hashmob,MD5
+HO[1269]__Oospeeddrift.com,,127517,Hashmob,MD5
+HO[1268]__Koreacheezsite.com,,122609,Hashmob,MD5
 HO[1266]__Tabcrawler.com,,17617,Hashmob,MD5
-HO[1265]__Antonovclima.com,,8044,Hashmob,MD5
-HO[1263]__Jitzy.diaryclub.com,,57495,Hashmob,MD5
+HO[1265]__Antonovclima.com,,8042,Hashmob,MD5
+HO[1263]__Jitzy.diaryclub.com,,57494,Hashmob,MD5
 HO[1259]__Flores.com.bo,,132153,Hashmob,"osCommerce, xt:Commerce"
 HO[1258]__Etvonline.hk,,35867,Hashmob,phpass
 HO[1257]__Digitalfilms.com,,84767,Hashmob,"descrypt, DES (Unix), Traditional DES"
@@ -3194,9 +3195,9 @@ HO[1254]__Stm-fencing.com,,107101,Hashmob,phpass
 HO[1253]__Percovision.info,,106191,Hashmob,phpass
 HO[1252]__Babynames.com,,821766,Hashmob,vBulletin < v3.8.5
 HO[1251]__Lakerstats.com,,446560,Hashmob,vBulletin < v3.8.5
-HO[1250]__Gl3a.com,,437958,Hashmob,vBulletin < v3.8.5
+HO[1250]__Gl3a.com,,437957,Hashmob,vBulletin < v3.8.5
 HO[1249]__Onlinecenter.pl,,309685,Hashmob,vBulletin < v3.8.5
-HO[1248]__Gamershell.com,,367242,Hashmob,MD5
+HO[1248]__Gamershell.com,,367240,Hashmob,MD5
 HO[1247]__Theaerodrome.com,,408062,Hashmob,vBulletin < v3.8.5
 HO[1246]__Music.vuilen.com,,313462,Hashmob,vBulletin >= v3.8.5
 HO[1244]__Cordageforum.net,,7756,Hashmob,vBulletin < v3.8.5
@@ -3204,13 +3205,13 @@ HO[1242]__Olgame.tw,,36216,Hashmob,vBulletin < v3.8.5
 HO[1241]__Trackmill.com,,391981,Hashmob,vBulletin < v3.8.5
 HO[1240]__Bdsmlibrary.org,,67866,Hashmob,vBulletin < v3.8.5
 HO[1239]__Vegastripping.com,,36513,Hashmob,MD5
-HO[1237]__Hype1.com,,122789,Hashmob,MD5
+HO[1237]__Hype1.com,,122786,Hashmob,MD5
 HO[1236]__Youwinconnect.org.ng,,124688,Hashmob,Joomla < 2.5.18
 HO[1234]__Fastecash.com,,63217,Hashmob,MySQL4.1/MySQL5
 HO[1233]__Quizrevolution.com,,174210,Hashmob,SHA1
 HO[1231]__Thuglak.com,,39904,Hashmob,"osCommerce, xt:Commerce"
 HO[1230]__Marketdownload.com,,160330,Hashmob,phpass
-HO[1229]__Caratulas.com,,60234,Hashmob,MD5
+HO[1229]__Caratulas.com,,60232,Hashmob,MD5
 HO[1227]__Everydayrecipes.ca,,25503,Hashmob,MD5
 HO[1226]__Newreleasetoday.com,,117168,Hashmob,MD5
 HO[1225]__Wholesale.swimdoctor.co.kr,,164649,Hashmob,MySQL4.1/MySQL5
@@ -3220,42 +3221,42 @@ HO[1220]__Lstcymck.edu.hk,,99917,Hashmob,Joomla < 2.5.18
 HO[1219]__Lstkgttl.edu.hk,,99956,Hashmob,Joomla < 2.5.18
 HO[1218]__Techimo.com,,306290,Hashmob,vBulletin < v3.8.5
 HO[1217]__Au2exchange.com,,405477,Hashmob,MD5
-HO[1215]__Axparisdev.co.uk,,419924,Hashmob,MD5
+HO[1215]__Axparisdev.co.uk,,419923,Hashmob,MD5
 HO[1214]__Pif-paf.ru,,308397,Hashmob,vBulletin < v3.8.5
 HO[1199]__Onthionline.net,,268247,Hashmob,md5($pass.$salt)
 HO[1197]__Denniswheatley.info,,151154,Hashmob,MD5
 HO[1196]__Autosportwilly.fr,,109748,Hashmob,"osCommerce, xt:Commerce"
-HO[1195]__Myteamstats.com,,125922,Hashmob,MD5
+HO[1195]__Myteamstats.com,,125921,Hashmob,MD5
 HO[1194]__Supertalent.com,,211269,Hashmob,phpass
-HO[1193]__Insiderelite.com,,134258,Hashmob,MD5
+HO[1193]__Insiderelite.com,,134254,Hashmob,MD5
 HO[1192]__Go-parts.com,,139874,Hashmob,"osCommerce, xt:Commerce"
 HO[1189]__Obeikaneducation.com,,469789,Hashmob,md5(md5($pass).md5($salt))
 HO[1188]__Shertonenglish.com,,468699,Hashmob,phpass
-HO[1187]__Community.hitlab.com,,80019,Hashmob,MD5
+HO[1187]__Community.hitlab.com,,80017,Hashmob,MD5
 HO[1186]__Mystudiyo.com,,394770,Hashmob,SHA1
 HO[1185]__4oem.ru,,280647,Hashmob,MD5
 HO[1184]__Jobs-bank.com,,145847,Hashmob,"osCommerce, xt:Commerce"
 HO[1183]__Ednursery.edu.hk,,165035,Hashmob,Joomla < 2.5.18
 HO[1182]__Prowrestlingfans.com,,389083,Hashmob,MD5
 HO[1181]__Clpsct.org,,357822,Hashmob,MD5
-HO[1180]__Switchmydept.com,,204446,Hashmob,MD5
+HO[1180]__Switchmydept.com,,204444,Hashmob,MD5
 HO[1179]__Akiba-heroine.com,,149580,Hashmob,SHA1
-HO[1177]__Rabota.bg,,243144,Hashmob,MD5
+HO[1177]__Rabota.bg,,243138,Hashmob,MD5
 HO[1176]__Familyrelatives.com,,205280,Hashmob,MD5
-HO[1175]__Wonderpolls.com,,376311,Hashmob,MD5
+HO[1175]__Wonderpolls.com,,376307,Hashmob,MD5
 HO[1174]__Gincv.com,,573417,Hashmob,MD5
-HO[1173]__Ir.chartnexus.com,,318903,Hashmob,MD5
-HO[1172]__Hichem.com,,341015,Hashmob,MD5
+HO[1173]__Ir.chartnexus.com,,318902,Hashmob,MD5
+HO[1172]__Hichem.com,,341014,Hashmob,MD5
 HO[1171]__Pixelmonmod.com,,245498,Hashmob,phpass
 HO[1170]__Minecraftaddicts.com,,195928,Hashmob,vBulletin >= v3.8.5
 HO[1169]__Scitechnol.com,,37488,Hashmob,MD5
-HO[1168]__Nefuniversity.org,,220311,Hashmob,MD5
+HO[1168]__Nefuniversity.org,,220310,Hashmob,MD5
 HO[1167]__Armyforcewarland.com,,1544581,Hashmob,MD5
-HO[1166]__Rongshuxia.com,,1523717,Hashmob,md5($pass.$salt)
-HO[1165]__Lifetip.icross.co.kr,,854076,Hashmob,MD5
+HO[1166]__Rongshuxia.com,,1523714,Hashmob,md5($pass.$salt)
+HO[1165]__Lifetip.icross.co.kr,,854075,Hashmob,MD5
 HO[1164]__Roseindia.net,,683204,Hashmob,MD5
-HO[1162]__Patreon.com,,872902,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
-HO[1161]__Xhamster.com,,297896,Hashmob,MD5
+HO[1162]__Patreon.com,,872901,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
+HO[1161]__Xhamster.com,,297888,Hashmob,MD5
 HO[1156]__VGMods.net,,289519,Hashmob,phpass
 HO[1142]__Blankmediagames.com (Town of Salem),,7594906,Hashmob,phpass
 HO[113]__Nulled.io,,308318,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board)"
@@ -3264,7 +3265,7 @@ HO[1124]__Gamerzplanet.net,,1012471,Hashmob,vBulletin >= v3.8.5
 HO[1123]__Warezfusion.org,,13912,Hashmob,MD5
 HO[1122]__Uefa.com,,442,Hashmob,MD5
 HO[1121]__Turk-internet.com,,62649,Hashmob,MD5
-HO[1120]__Topcon.com,,24240,Hashmob,MD5
+HO[1120]__Topcon.com,,24239,Hashmob,MD5
 HO[1119]__Rigenter.com,,6896,Hashmob,MD5
 HO[1117]__Pardeevillecarshow.com,,19691,Hashmob,MD5
 HO[1116]__Megakoszulki.pl,,27294,Hashmob,MD5
@@ -3278,10 +3279,10 @@ HO[1109]__Sevendollarclick.com,,3804,Hashmob,MD5
 HO[1108]__Parapa.mail.ru,,3269758,Hashmob,MD5
 HO[1107]__Nute.ufsc.br,,28557,Hashmob,MD5
 HO[1106]__Mythicalworld.net,,81328,Hashmob,md5(md5($pass))
-HO[1104]__Just-roleplay.ru,,47339,Hashmob,MD5
+HO[1104]__Just-roleplay.ru,,47338,Hashmob,MD5
 HO[1103]__Icrafts.su,,208295,Hashmob,md5(md5($pass))
 HO[1102]__Hacker.org,,5069,Hashmob,MD5
-HO[1101]__Gamesbites.com,,43173,Hashmob,MD5
+HO[1101]__Gamesbites.com,,43172,Hashmob,MD5
 HO[1100]__Freehack.com,,5506,Hashmob,vBulletin < v3.8.5
 HO[1099]__Fourdollarclick.com,,42042,Hashmob,MD5
 HO[1097]__Smallworlds.com,,79944,Hashmob,vBulletin >= v3.8.5
@@ -3291,7 +3292,7 @@ HO[1080]__Consolespot.net,,110279,Hashmob,vBulletin < v3.8.5
 HO[107]__Habbo,,344413,Hashmob,md5($pass.$salt)
 HO[1078]__Torrent-invites.com,,185435,Hashmob,vBulletin < v3.8.5
 HO[1077]__Facepunch.com,,19523,Hashmob,vBulletin < v3.8.5
-HO[1076]__cjs-cdkeys.com,,312149,Hashmob,MD5
+HO[1076]__cjs-cdkeys.com,,312146,Hashmob,MD5
 HO[1075]__Fanatec.com,,51994,Hashmob,MD5
 HO[1074]__Applefight.fr,,460,Hashmob,SHA2-256
 HO[1071]__Weheartit.com,,5966864,Hashmob,SHA2-256
@@ -3299,8 +3300,8 @@ HO[1070]__Hackforums.net,,171900,Hashmob,"MyBB 1.2+, IPB2+ (Invision Power Board
 HO[106]__17.media,,9895062,Hashmob,MD5
 HO[1069]__Xbox360iso,,711352,Hashmob,vBulletin >= v3.8.5
 HO[1068]__Ipmart-bg.com,,171884,Hashmob,vBulletin >= v3.8.5
-HO[105]__LBSG.net,,4039924,Hashmob,MD5
-HO[1050]__Mortalonline.com,,326691,Hashmob,MD5
+HO[105]__LBSG.net,,4039923,Hashmob,MD5
+HO[1050]__Mortalonline.com,,326690,Hashmob,MD5
 HO[104]__Forbes,,1058237,Hashmob,phpass
 HO[1049]__Starvault.se,,32434,Hashmob,vBulletin < v3.8.5
 HO[1043]__Amplitude-studios.com,,95810,Hashmob,vBulletin >= v3.8.5
@@ -3309,7 +3310,7 @@ HO[1037]__Myspace (salted),,67595059,Hashmob,sha1($salt.$pass)
 HO[1036]__Mac-forums.com,,321476,Hashmob,vBulletin >= v3.8.5
 HO[1032]__Flyinghearts.info,,175032,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 HO[1031]__Animoto.com,,22439713,Hashmob,sha256($pass.$salt)
-HO[102]__Naughty America,,316860,Hashmob,MD5
+HO[102]__Naughty America,,316859,Hashmob,MD5
 HO[101]__Heroes of Newerth,,2344049,Hashmob,vBulletin < v3.8.5
 HO[1017]__Disqus.com,,6151626,Hashmob,sha1($salt.$pass)
 HO[1007]__Thefaveapp.com,,229554,Hashmob,"Ruby on Rails Restful Auth (one round, no sitekey)"
