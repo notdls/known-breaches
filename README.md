@@ -11,9 +11,9 @@ A compilation of breach information gathered from data aggregators, breach looku
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
 | Hashmob | 3,316 | 5,996,906,062 | ✅ |
 | HaveIBeenPwned | 1,062 | 18,140,930,513 | ✅ |
-| HaveIBeenRansomed | 26,222 | 103,634,838,301 | ✅ |
+| HaveIBeenRansomed | 26,308 | 103,659,280,396 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
-| LeakCheck.io | 1,476 | 7,157,984,002 | ✅ |
+| LeakCheck.io | 1,476 | 7,158,001,810 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
 | ScatteredSecrets | 5,126 | Unavailable | ✅ |
 | XposedOrNot | 809 | 11,739,100,736 | ✅ |
