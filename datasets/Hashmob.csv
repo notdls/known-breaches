@@ -1,4 +1,5 @@
 dump_name,breach_date,record_count,source,info
+misticpets.com,,5273,Hashmob,MD5
 jokergameth.com [vBulletin],,133347,Hashmob,vBulletin >= v3.8.5
 Wajas.com,,216060,Hashmob,MD5
 1a-singleboerse.de [sha256(md5($pass))],,2352708,Hashmob,sha256(md5($pass))
@@ -1147,7 +1148,7 @@ forumpitofwar,,1308,Hashmob,vBulletin < v3.8.5
 tmoxh4kr5xfnvxun,,82564,Hashmob,"bcrypt $2*$, Blowfish (Unix)"
 psx-scene,,363872,Hashmob,vBulletin >= v3.8.5
 Zacks.com,,1982423,Hashmob,SHA2-256
-Shein.com,,25318749,Hashmob,MD5
+Shein.com,,28505028,Hashmob,MD5
 planeetman,,98,Hashmob,vBulletin >= v3.8.5
 vrtalk,,2365,Hashmob,vBulletin >= v3.8.5
 gamerxserver,,4413,Hashmob,vBulletin >= v3.8.5
