@@ -11,12 +11,12 @@ A compilation of breach information gathered from data aggregators, breach looku
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
 | Hashmob | 3,317 | 6,000,097,614 | ✅ |
 | HaveIBeenPwned | 1,062 | 18,140,930,513 | ✅ |
-| HaveIBeenRansomed | 26,454 | 103,762,836,380 | ✅ |
+| HaveIBeenRansomed | 26,466 | 103,944,156,279 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
-| LeakCheck.io | 1,522 | 7,329,144,291 | ✅ |
+| LeakCheck.io | 1,541 | 7,335,978,401 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
 | ScatteredSecrets | 5,126 | Unavailable | ✅ |
-| XposedOrNot | 810 | 11,740,784,901 | ✅ |
+| XposedOrNot | 811 | 11,741,036,626 | ✅ |
 | BreachAware | 3,685 | 6,117,426,271 | ❌ |
 | BreachForums_Official_Index | 1,006 | 16,041,441,468 | ❌ |
 | BreachForums_Unofficial_Index | 184 | 1,335,823,055 | ❌ |
