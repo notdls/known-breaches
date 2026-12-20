@@ -1,0 +1,1064 @@
+dump_name,breach_date,index_date,record_count,info,source
+000webhost,2015-03-01,2015-10-26T23:35:45Z,14936670,"Domain: 000webhost.com; Exposed data: Email addresses, IP addresses, Names, Passwords",DarkScout
+123RF,2020-03-22,2020-11-15T00:59:50Z,8661578,"Domain: 123rf.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+126,2012-01-01,2016-10-08T07:46:05Z,6414191,"Domain: 126.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+17,2016-04-19,2016-07-08T01:55:03Z,4009640,"Domain: 17app.co; Exposed data: Device information, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+17173,2011-12-28,2018-04-28T04:53:15Z,7485802,"Domain: 17173.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+1win,2024-11-02,2025-02-03T17:37:55Z,96166543,"Domain: 1win.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Passwords, Phone numbers",DarkScout
+"2,844 Separate Data Breaches",2018-02-19,2018-02-26T10:06:02Z,80115532,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+2fast4u,2017-12-20,2018-01-07T08:19:39Z,17706,"Domain: 2fast4u.be; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+500px,2018-07-05,2019-03-25T08:01:09Z,14867999,"Domain: 500px.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords, Usernames",DarkScout
+7-Eleven,2026-04-08,2026-05-24T05:15:22Z,185256,"Domain: 7-eleven.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+7k7k,2011-01-01,2017-09-26T21:54:01Z,9121434,"Domain: 7k7k.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+8fit,2018-07-01,2019-03-21T18:50:00Z,15025407,"Domain: 8fit.com; Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords",DarkScout
+8tracks,2017-06-27,2018-02-16T07:09:30Z,17979961,"Domain: 8tracks.com; Exposed data: Email addresses, Passwords",DarkScout
+9Lives,2014-10-01,2025-02-02T02:04:44Z,109515,"Domain: 9lives.be; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Abandonia (2015),2015-11-01,2017-06-05T05:56:47Z,776125,"Domain: abandonia.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Abandonia (2022),2022-11-15,2022-12-07T06:04:17Z,919790,"Domain: abandonia.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Abrigo,2026-04-14,2026-05-14T03:37:50Z,711099,"Domain: abrigo.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+AbuseWith.Us,2016-07-01,2017-10-09T11:08:45Z,1372550,"Domain: abusewith.us; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Acne.org,2014-11-25,2016-03-06T11:07:41Z,432943,"Domain: acne.org; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Activision,2022-12-04,2023-10-03T07:09:49Z,16006,"Domain: activision.com; Exposed data: Email addresses, Geographic locations, Job titles, Names, Phone numbers",DarkScout
+ActMobile,2021-10-08,2021-11-09T07:55:03Z,1583193,"Domain: actmobile.com; Exposed data: Email addresses, IP addresses; Marked unverified by DarkScout",DarkScout
+Acuity,2020-06-18,2023-11-15T07:16:23Z,14055729,"Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Phone numbers, Physical addresses, Salutations",DarkScout
+Adapt,2018-11-05,2018-11-22T19:43:06Z,9363740,"Domain: adapt.io; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Social media profiles",DarkScout
+ADDA,2025-03-24,2025-11-23T01:16:58Z,1829314,"Domain: adda.io; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+Addi,2026-03-25,2026-05-18T20:55:51Z,34532941,"Domain: addi.com; Exposed data: Age groups, Credit scores, Device information, Email addresses, Government issued IDs, Income levels, IP addresses, Latitude and longitude pairs, Names, Phone numbers, Physical addresses, Purchases, Socioeconomic levels",DarkScout
+Adecco,2021-01-03,2022-05-31T06:33:24Z,4284538,"Domain: adecco.com; Exposed data: Email addresses, Genders, Geographic locations, Marital statuses, Names, Passwords, Phone numbers",DarkScout
+Aditya Birla Fashion and Retail,2021-12-01,2022-01-15T02:58:39Z,5470063,"Domain: abfrl.com; Exposed data: Email addresses, Genders, Income levels, Job titles, Marital statuses, Names, Passwords, Phone numbers, Physical addresses, Purchases, Religions, Salutations",DarkScout
+Adobe,2013-10-04,2013-12-04T00:00:00Z,152445165,"Domain: adobe.com; Exposed data: Email addresses, Password hints, Passwords, Usernames",DarkScout
+Adopt Me Trading Values,2022-07-01,2025-02-10T02:58:18Z,86136,"Domain: adoptmetradingvalues.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Adpost,2025-02-14,2025-10-07T00:15:09Z,3339512,"Domain: adpost.com; Exposed data: Email addresses, Names, Usernames",DarkScout
+ADT,2026-04-20,2026-04-27T07:36:42Z,5488888,"Domain: adt.com; Exposed data: Dates of birth, Email addresses, Names, Partial government issued IDs, Phone numbers, Physical addresses",DarkScout
+Adult FriendFinder (2015),2015-05-21,2015-05-22T06:03:44Z,3867997,"Domain: adultfriendfinder.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Races, Relationship statuses, Sexual orientations, Spoken languages, Usernames",DarkScout
+Adult FriendFinder (2016),2016-10-16,2020-02-06T23:53:53Z,169746810,"Domain: adultfriendfinder.com; Exposed data: Email addresses, Passwords, Spoken languages, Usernames",DarkScout
+Adult-FanFiction.Org,2018-05-30,2018-08-06T08:56:03Z,186082,"Domain: adult-fanfiction.org; Exposed data: Dates of birth, Email addresses, Names, Passwords",DarkScout
+Advance Auto Parts,2024-06-05,2024-06-24T09:51:11Z,79243727,"Domain: advanceautoparts.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+AerServ,2018-04-01,2018-12-06T02:58:12Z,66308,"Domain: aerserv.com; Exposed data: Email addresses, Employers, Job titles, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+AfD,2026-09-09,2026-10-27T07:01:06Z,345439,"Domain: afd.de; Exposed data: Email addresses, Email messages",DarkScout
+AgusiQ-Torrents.pl,2019-09-24,2019-12-04T21:54:50Z,90478,"Domain: agusiq-torrents.pl; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+AhaShare.com,2013-05-30,2014-11-06T21:47:52Z,180468,"Domain: ahashare.com; Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Partial dates of birth, Passwords, Usernames, Website activity",DarkScout
+ai.type,2017-12-05,2017-12-08T21:31:25Z,20580060,"Domain: aitype.com; Exposed data: Address book contacts, Apps installed on devices, Cellular network names, Dates of birth, Device information, Email addresses, Genders, Geographic locations, IMEI numbers, IMSI numbers, IP addresses, Names, Phone numbers, Profile photos, Social media profiles",DarkScout
+Aimware,2019-04-28,2022-05-02T02:13:41Z,305470,"Domain: aimware.net; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+Aipai.com,2016-09-27,2016-11-07T21:55:29Z,6496778,"Domain: aipai.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Ajarn,2018-12-13,2021-09-26T03:45:38Z,266399,"Domain: ajarn.com; Exposed data: Dates of birth, Education levels, Email addresses, Genders, Geographic locations, Job applications, Marital statuses, Names, Nationalities, Passwords, Phone numbers, Profile photos",DarkScout
+AKP Emails,2016-07-19,2017-10-01T03:52:37Z,917461,"Domain: akparti.org.tr; Exposed data: Email addresses, Email messages",DarkScout
+Alcon,2026-08-01,2026-08-09T10:04:34Z,218395,"Domain: alcon.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+ALIEN TXTBASE Stealer Logs,2025-02-15,2025-02-25T19:25:18Z,284132969,"Exposed data: Email addresses, Passwords",DarkScout
+Allianz Life,2025-07-16,2025-08-18T20:20:19Z,1115061,"Domain: allianzlife.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+AlpineReplay,2019-08-27,2024-10-17T04:01:13Z,898681,"Domain: traceup.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Physical attributes, Usernames",DarkScout
+Altenen,2022-06-24,2024-11-05T06:20:27Z,1267701,"Domain: altenens.is; Exposed data: Cryptocurrency wallet addresses, Email addresses, Passwords, Usernames",DarkScout
+Aman,2026-04-20,2026-05-01T03:34:30Z,215563,"Domain: aman.com; Exposed data: Dates of birth, Email addresses, Genders, Language preferences, Names, Nationalities, Phone numbers, Physical addresses, Spouses names, VIP statuses",DarkScout
+Amart Furniture,2022-05-16,2022-05-25T23:43:23Z,108940,"Domain: amartfurniture.com.au; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+American Tower,2026-06-12,2026-06-26T07:17:23Z,216601,"Domain: americantower.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Ameriprise,2026-03-02,2026-05-26T22:03:42Z,502597,"Domain: ameriprise.com; Exposed data: Email addresses, Employers, Financial transactions, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Amtrak,2026-04-03,2026-04-17T04:54:48Z,2147679,"Domain: amtrak.com; Exposed data: Email addresses, Names, Physical addresses, Support tickets",DarkScout
+Ancestry,2015-11-07,2017-12-24T04:28:45Z,297806,"Domain: ancestry.com; Exposed data: Email addresses, Passwords",DarkScout
+Android Forums,2011-10-30,2015-12-20T06:47:19Z,745355,"Domain: androidforums.com; Exposed data: Dates of birth, Email addresses, Homepage URLs, Instant messenger identities, IP addresses, Passwords",DarkScout
+AndroidLista,2021-07-28,2023-10-17T21:15:55Z,6640643,"Domain: androidlista.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Angel One,2023-04-01,2026-10-07T03:45:31Z,6765054,"Domain: angelone.in; Exposed data: Bank account numbers, Dates of birth, Email addresses, Financial investments, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Animal Jam,2020-10-12,2020-11-12T01:18:50Z,7104998,"Domain: animaljam.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Physical addresses, Usernames",DarkScout
+AnimeGame,2020-02-27,2020-03-09T05:52:08Z,1431378,"Domain: animegame.me; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Animeify,2021-10-14,2025-09-21T07:48:38Z,808034,"Domain: animeify.net; Exposed data: Email addresses, Genders, Names, Passwords, Usernames",DarkScout
+AnimeLeague,2024-07-04,2024-07-31T07:57:48Z,192134,"Domain: animeleague.net; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Phone numbers, Private messages, Purchases, Usernames",DarkScout
+Anime-Planet,2016-01-01,2019-07-28T00:35:07Z,368507,"Domain: anime-planet.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Animoto,2018-07-10,2019-07-18T05:04:08Z,22437749,"Domain: animoto.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names, Passwords",DarkScout
+Anti Public Combo List,2016-12-16,2017-05-04T22:07:38Z,457962538,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+ApexSMS,2019-04-15,2023-09-21T14:57:43Z,23246481,"Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Names, Phone numbers, Telecommunications carrier",DarkScout
+APK.TW,2022-09-03,2024-03-09T00:17:54Z,2451197,"Domain: apk.tw; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+APOIA.se,2025-12-16,2026-02-16T07:31:43Z,450764,"Domain: apoia.se; Exposed data: Email addresses, Names, Physical addresses",DarkScout
+Apollo,2018-07-23,2018-10-05T19:14:11Z,125929660,"Domain: apollo.io; Exposed data: Email addresses, Employers, Geographic locations, Job titles, Names, Phone numbers, Salutations, Social media profiles",DarkScout
+Appartoo,2017-03-25,2019-05-02T07:07:24Z,49681,"Domain: appartoo.com; Exposed data: Ages, Auth tokens, Email addresses, Employment statuses, Genders, IP addresses, Marital statuses, Names, Passwords, Physical addresses, Private messages, Social media profiles",DarkScout
+Appen,2020-06-22,2020-07-30T07:00:21Z,5888405,"Domain: appen.com; Exposed data: Email addresses, Employers, IP addresses, Names, Passwords, Phone numbers",DarkScout
+Aptoide,2020-04-13,2020-04-19T03:07:42Z,20012235,"Domain: aptoide.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Passwords",DarkScout
+Armor Games,2019-01-01,2019-07-20T06:03:31Z,10604307,"Domain: armorgames.com; Exposed data: Bios, Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Usernames",DarkScout
+Army Force Online,2016-05-18,2016-11-10T03:24:38Z,1531235,"Domain: armyforceonline.com; Exposed data: Avatars, Email addresses, Geographic locations, IP addresses, Names, Passwords, Usernames, Website activity",DarkScout
+ARTE,2026-11-11,2026-12-02T05:03:09Z,576724,"Domain: arte.tv; Exposed data: Email addresses, Names",DarkScout
+Artists&Clients,2025-08-31,2025-10-04T01:05:43Z,95351,"Domain: artistsnclients.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Artsy,2018-04-01,2020-05-25T20:59:10Z,1079970,"Domain: artsy.net; Exposed data: Email addresses, IP addresses, Names, Passwords",DarkScout
+Artvalue.com,2019-06-19,2019-07-19T13:16:52Z,157692,"Domain: artvalue.com; Exposed data: Email addresses, Names, Passwords, Salutations, Usernames",DarkScout
+Ashley Madison,2015-07-19,2015-08-18T20:55:05Z,30811934,"Domain: ashleymadison.com; Exposed data: Dates of birth, Email addresses, Ethnicities, Genders, Names, Passwords, Payment histories, Phone numbers, Physical addresses, Security questions and answers, Sexual orientations, Usernames, Website activity",DarkScout
+Association Nationale des Premiers Secours,2026-01-30,2026-02-10T01:27:25Z,5600,"Domain: anps.fr; Exposed data: Dates of birth, Email addresses, Names, Places of birth, Salutations",DarkScout
+Assurance Retraite,2024-09-01,2026-10-20T02:29:36Z,70372,"Domain: lassuranceretraite.fr; Exposed data: Dates of birth, Email addresses, Family members' names, Government issued IDs, Income levels, Marital statuses, Names, Phone numbers, Physical addresses",DarkScout
+Astropid,2013-12-19,2014-07-06T03:49:45Z,5788,"Domain: astropid.com; Exposed data: Email addresses, Instant messenger identities, IP addresses, Names, Passwords, Private messages, Usernames, Website activity",DarkScout
+AT&T,2021-08-20,2024-03-19T06:30:49Z,49102176,"Exposed data: Dates of birth, Email addresses, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Aternos,2015-12-06,2016-10-01T23:42:56Z,1436486,"Domain: aternos.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Atlas Menu,2026-05-30,2026-05-30T23:35:29Z,63926,"Domain: atlasmenu.net; Exposed data: Email addresses, IP addresses, Passwords, Support tickets, Usernames",DarkScout
+Atlas Quantum,2018-08-25,2018-08-27T01:42:34Z,261463,"Domain: atlasquantum.com; Exposed data: Account balances, Email addresses, Names, Phone numbers",DarkScout
+Atmeltomo,2021-04-16,2023-08-22T01:29:29Z,580177,"Domain: atmeltomo.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Audi,2019-08-14,2021-07-23T06:31:33Z,2743539,"Domain: audiusa.com; Exposed data: Dates of birth, Driver's licenses, Email addresses, Names, Phone numbers, Physical addresses, Social security numbers, Vehicle details",DarkScout
+Aura,2026-03-06,2026-03-18T05:29:58Z,903080,"Domain: aura.com; Exposed data: Customer service records, Email addresses, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+Autocentrum.pl,2018-02-04,2018-02-09T00:55:26Z,143717,"Domain: autocentrum.pl; Exposed data: Email addresses, Passwords",DarkScout
+AUTOSUR,2025-03-16,2025-12-18T05:09:04Z,487226,"Domain: autosur.fr; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Vehicle details, Vehicle identification numbers (VINs), Vehicle registration plates",DarkScout
+Autotrader,2023-01-06,2023-01-23T06:24:21Z,20032,"Domain: autotrader.com; Exposed data: Email addresses, Phone numbers, Physical addresses, Vehicle details, Vehicle identification numbers (VINs)",DarkScout
+Avast,2014-05-26,2016-03-12T22:08:58Z,422959,"Domain: avast.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Avito,2022-11-18,2023-11-14T06:51:25Z,2721835,"Domain: avito.ma; Exposed data: Email addresses, Geographic locations, IP addresses, Names, Phone numbers",DarkScout
+Avvo,2019-12-17,2022-04-15T03:39:42Z,4101101,"Domain: avvo.com; Exposed data: Email addresses, Passwords",DarkScout
+B2B USA Businesses,2017-07-18,2017-07-18T07:38:04Z,105059554,"Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Baby Names,2008-10-24,2018-10-24T06:27:03Z,846742,"Domain: babynames.com; Exposed data: Email addresses, Passwords",DarkScout
+Badoo,2013-06-01,2016-07-06T08:16:03Z,112005531,"Domain: badoo.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+Baker Distributing,2026-05-23,2026-06-07T06:16:36Z,102935,"Domain: bakerdist.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Support tickets",DarkScout
+BannerBit,2018-12-29,2019-01-08T10:56:34Z,213415,"Domain: bannerbit.com; Exposed data: Email addresses, Passwords",DarkScout
+Banorte,2014-08-18,2022-08-18T23:36:24Z,2107000,"Domain: banorte.com; Exposed data: Account balances, Email addresses, Genders, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Battlefield Heroes,2011-06-26,2014-01-23T13:10:29Z,530270,"Domain: battlefieldheroes.com; Exposed data: Passwords, Usernames",DarkScout
+Battlefy,2016-01-11,2022-07-29T00:24:33Z,83610,"Domain: battlefy.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Baydöner,2026-03-08,2026-03-15T03:36:43Z,1266822,"Domain: baydoner.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Government issued IDs, Names, Passwords, Phone numbers, Purchases",DarkScout
+BCD Travel,2026-05-29,2026-06-05T06:53:15Z,396313,"Domain: bcdtravel.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Support tickets",DarkScout
+Beautiful People,2015-11-11,2016-04-25T10:05:34Z,1100089,"Domain: beautifulpeople.com; Exposed data: Beauty ratings, Car ownership statuses, Dates of birth, Drinking habits, Education levels, Email addresses, Genders, Geographic locations, Home ownership statuses, Income levels, IP addresses, Job titles, Names, Passwords, Personal descriptions, Personal interests, Physical attributes, Sexual orientations, Smoking habits, Website activity",DarkScout
+Beckett Collectibles,2025-11-09,2025-11-20T05:41:12Z,1041238,"Domain: beckett.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+Bell (2014 breach),2014-02-01,2014-02-01T23:57:10Z,20902,"Domain: bell.ca; Exposed data: Credit cards, Genders, Passwords, Usernames",DarkScout
+Bell (2017 breach),2017-05-15,2017-05-16T01:49:31Z,2231256,"Domain: bell.ca; Exposed data: Email addresses, Geographic locations, IP addresses, Job titles, Names, Passwords, Phone numbers, Spoken languages, Survey results, Usernames",DarkScout
+Benchmark,2019-11-01,2023-01-01T01:50:43Z,93343,"Domain: benchmark.rs; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Berkadia,2026-03-19,2026-06-15T04:09:04Z,305216,"Domain: berkadia.com; Exposed data: Email addresses, Employers, Names, Phone numbers, Physical addresses",DarkScout
+Bestialitysextaboo,2018-03-19,2018-03-29T06:10:06Z,3204,"Domain: bestialitysextaboo.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Betterment,2026-01-09,2026-02-05T00:29:45Z,1435174,"Domain: betterment.com; Exposed data: Dates of birth, Device information, Email addresses, Employers, Geographic locations, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Bhinneka,2020-01-27,2022-10-06T05:11:47Z,1274340,"Domain: bhinneka.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+bigbasket,2020-10-14,2021-04-26T04:00:10Z,24500011,"Domain: bigbasket.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+BigMoneyJobs,2014-04-03,2014-04-08T05:44:10Z,36789,"Domain: bigmoneyjobs.com; Exposed data: Career levels, Education levels, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Salutations, User website URLs, Website activity",DarkScout
+Bin Weevils,2014-09-01,2017-08-18T07:10:57Z,1287073,"Domain: binweevils.com; Exposed data: Ages, Email addresses, Genders, IP addresses, Passwords, Usernames",DarkScout
+Biohack.me,2016-12-02,2017-08-23T20:47:39Z,3402,"Domain: biohack.me; Exposed data: Email addresses, Passwords, Private messages, Usernames",DarkScout
+Bitcoin Security Forum Gmail Dump,2014-01-09,2014-09-10T20:30:11Z,4789599,"Domain: forum.btcsec.com; Exposed data: Email addresses, Passwords",DarkScout
+Bitcoin Talk,2015-05-22,2017-03-27T23:45:41Z,501407,"Domain: bitcointalk.org; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Passwords, Security questions and answers, Usernames, Website activity",DarkScout
+Bitly,2014-05-08,2017-10-06T06:31:50Z,9313136,"Domain: bitly.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+BitTorrent,2016-01-01,2016-06-08T10:49:24Z,34235,"Domain: bittorrent.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+BitView,2024-12-14,2024-12-19T07:46:30Z,63127,"Domain: bitview.net; Exposed data: Bios, Comments, Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Black Hat World,2014-06-23,2015-11-03T22:20:17Z,777387,"Domain: blackhatworld.com; Exposed data: Dates of birth, Email addresses, Instant messenger identities, IP addresses, Passwords, Usernames, Website activity",DarkScout
+BlackBerry Fans,2022-05-06,2022-05-16T02:15:13Z,174168,"Domain: blackberryfans.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+BlackSpigotMC,2019-07-14,2019-07-17T18:44:17Z,140029,"Domain: blackspigot.com; Exposed data: Device information, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Usernames",DarkScout
+BlankMediaGames,2018-12-28,2019-01-02T05:52:56Z,7633234,"Domain: blankmediagames.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Passwords, Purchases, Usernames, Website activity",DarkScout
+Bleach Anime Forum,2015-01-01,2023-11-29T06:22:50Z,143711,"Domain: bleachanime.org; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Blooms Today,2023-11-11,2024-09-03T07:06:36Z,3184010,"Domain: bloomstoday.com; Exposed data: Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses",DarkScout
+boAt,2024-03-25,2024-04-08T08:33:44Z,7528985,"Domain: boat-lifestyle.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Bolt,2017-03-01,2017-11-24T08:15:24Z,995274,"Domain: bolt.cd; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Bombuj.eu,2018-12-07,2018-12-10T14:04:47Z,575437,"Domain: bombuj.eu; Exposed data: Email addresses, Passwords",DarkScout
+Bonobos,2020-08-14,2021-01-31T00:09:25Z,2811929,"Domain: bonobos.com; Exposed data: Email addresses, Historical passwords, IP addresses, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Bookchor,2021-01-28,2022-07-03T23:41:38Z,498297,"Domain: bookchor.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+BookCrossing,2012-11-05,2023-07-25T02:24:52Z,1582323,"Domain: bookcrossing.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Names, Passwords, Usernames",DarkScout
+Bookmate,2018-07-08,2019-03-22T16:25:58Z,3830916,"Domain: bookmate.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords, Usernames",DarkScout
+Bot of Legends,2014-11-13,2016-12-27T08:24:52Z,238373,"Domain: botoflegends.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Boulanger,2024-09-06,2025-04-08T16:55:02Z,2077078,"Domain: boulanger.com; Exposed data: Email addresses, Geographic locations, Latitude and longitude pairs, Names, Phone numbers, Physical addresses",DarkScout
+Bourse des Vols,2021-01-12,2022-07-03T05:17:56Z,1460130,"Domain: bourse-des-vols.com; Exposed data: Dates of birth, Email addresses, Flights taken, IP addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Bouygues Telecom,2025-08-04,2025-09-24T06:37:56Z,5685771,"Domain: bouyguestelecom.fr; Exposed data: Bank account numbers, Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Boxee,2014-03-29,2014-03-30T13:07:16Z,158093,"Domain: forums.boxee.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Historical passwords, Instant messenger identities, IP addresses, Passwords, Private messages, User website URLs, Usernames",DarkScout
+Brand New Tube,2022-08-14,2022-09-08T08:00:37Z,349627,"Domain: brandnewtube.com; Exposed data: Email addresses, Genders, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Brazzers,2013-04-01,2016-09-05T10:02:23Z,790724,"Domain: brazzers.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+BreachForums,2022-11-29,2023-07-26T21:08:55Z,212156,"Domain: breached.vc; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+BreachForums (2025),2025-08-11,2026-01-10T11:06:03Z,672247,"Domain: breachforums.hn; Exposed data: Email addresses, Forum posts, Passwords, Private messages, Usernames",DarkScout
+BreachForums (2026),2026-12-01,2026-12-02T06:50:23Z,711462,"Domain: bf.st; Exposed data: Email addresses, Forum posts, Passwords, Private messages, Usernames",DarkScout
+BreachForums (breached.st),2026-12-03,2026-12-10T22:12:44Z,330428,"Domain: breached.st; Exposed data: Display names, Email addresses, Usernames",DarkScout
+BreachForums Clone,2023-06-17,2023-06-25T05:47:36Z,4204,"Domain: breachforums.vc; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+BreachForums Version 5,2026-03-26,2026-03-27T02:19:23Z,339778,"Domain: breachforums.bf; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Brinks Home,2026-07-13,2026-08-08T10:44:52Z,732162,"Domain: brinkshome.com; Exposed data: Dates of birth, Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+Bromcom,2026-09-06,2026-11-23T06:36:04Z,355051,Domain: bromcom.com; Exposed data: Email addresses,DarkScout
+BTC-Alpha,2021-11-02,2022-01-27T23:39:18Z,362426,"Domain: btc-alpha.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+BTC-E,2014-10-01,2017-03-12T03:21:52Z,568340,"Domain: btc-e.com; Exposed data: Account balances, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+BtoBet,2019-12-26,2020-01-11T20:16:42Z,444241,"Domain: btobet.com; Exposed data: Dates of birth, Email addresses, Financial transactions, Geographic locations, IP addresses, Names, Usernames",DarkScout
+BudTrader,2024-06-27,2024-10-01T13:51:19Z,2721185,"Domain: budtrader.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Bukalapak,2017-10-23,2019-04-18T01:57:35Z,13369666,"Domain: bukalapak.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+Bulgarian National Revenue Agency,2019-07-15,2019-07-18T18:38:49Z,471167,"Domain: nap.bg; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Taxation records",DarkScout
+Burger King Russia,2024-08-25,2026-09-21T13:54:00Z,3155792,"Domain: burgerkingrus.ru; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Phone numbers",DarkScout
+Business Acumen Magazine,2014-04-25,2014-05-11T04:25:48Z,26596,"Domain: businessacumen.biz; Exposed data: Email addresses, Names, Passwords, Usernames, Website activity",DarkScout
+CafeMom,2014-04-10,2017-11-09T19:54:20Z,2628148,"Domain: cafemom.com; Exposed data: Email addresses, Passwords",DarkScout
+CafePress,2019-02-20,2019-08-05T01:18:43Z,23205290,"Domain: cafepress.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Canada Goose,2025-07-04,2026-02-17T00:19:51Z,581877,"Domain: canadagoose.com; Exposed data: Device information, Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+Canada Life,2026-04-20,2026-05-13T06:51:17Z,237810,"Domain: canadalife.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses, Salutations, Support tickets",DarkScout
+Canadian Tire,2025-10-02,2026-02-25T06:53:25Z,38306562,"Domain: canadiantire.ca; Exposed data: Dates of birth, Email addresses, Genders, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses",DarkScout
+Cannabis.com,2014-02-05,2014-06-01T07:55:24Z,227746,"Domain: cannabis.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Historical passwords, Instant messenger identities, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+Canva,2019-05-24,2019-08-09T14:24:01Z,137272116,"Domain: canva.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Usernames",DarkScout
+Capital Economics,2020-12-12,2022-07-04T08:16:36Z,263829,"Domain: capitaleconomics.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Carding Mafia (December 2021),2021-12-28,2022-01-16T00:04:04Z,303877,"Domain: cardmafia.cc; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Carding Mafia (March 2021),2021-03-18,2021-03-23T05:00:29Z,297744,"Domain: cardmafia.cc; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Careers360,2026-11-14,2026-11-20T03:44:54Z,3609421,"Domain: careers360.com; Exposed data: Academic records, Castes, Email addresses, Genders, Names, Phone numbers",DarkScout
+CarGurus,2026-02-14,2026-02-22T04:43:54Z,12461887,"Domain: cargurus.com; Exposed data: Email addresses, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+Carhartt,2026-08-13,2026-08-25T21:34:25Z,12933413,"Domain: carhartt.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+CarMax,2026-01-24,2026-02-20T03:48:30Z,431371,"Domain: carmax.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Carnival,2026-04-18,2026-04-24T01:58:19Z,7531359,"Domain: carnivalcorp.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Loyalty program details, Names, Salutations",DarkScout
+CashCrate,2016-11-17,2018-04-20T21:40:38Z,6844490,"Domain: cashcrate.com; Exposed data: Email addresses, Names, Passwords, Physical addresses",DarkScout
+CastleRAT,2026-11-12,2026-11-13T05:41:32Z,430557,"Exposed data: Email addresses, Passwords",DarkScout
+Catho,2020-03-01,2020-08-18T22:52:39Z,1173012,"Domain: catho.com.br; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Catwatchful,2025-06-09,2025-07-03T23:04:01Z,61641,"Domain: catwatchful.com; Exposed data: Email addresses, Passwords",DarkScout
+CD Projekt RED,2016-03-01,2017-01-31T06:40:09Z,1871373,"Domain: cdprojektred.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+CDEK,2022-03-09,2022-03-17T06:19:02Z,19218203,"Domain: cdek.ru; Exposed data: Email addresses, Names, Phone numbers; Marked unverified by DarkScout",DarkScout
+Central Tickets,2024-07-01,2024-09-30T15:57:13Z,722860,"Domain: centraltickets.co.uk; Exposed data: Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Purchases",DarkScout
+CFGI,2026-03-06,2026-06-18T03:22:51Z,248235,"Domain: cfgi.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Charter,2026-05-23,2026-05-28T20:00:34Z,4851517,"Domain: charter.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Chatbooks,2020-03-26,2020-07-29T21:21:46Z,2520441,"Domain: chatbooks.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+CheapAssGamer.com,2015-07-01,2016-11-08T01:58:39Z,444767,"Domain: cheapassgamer.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Chegg,2018-04-28,2019-08-16T07:24:58Z,39721127,"Domain: chegg.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Chess.com (2023),2023-11-08,2023-11-10T02:02:26Z,1274077,"Domain: chess.com; Exposed data: Email addresses, Geographic locations, Names, Usernames",DarkScout
+Chess.com (2026),2026-08-03,2026-09-13T13:09:11Z,4653212,"Domain: chess.com; Exposed data: Email addresses, Geographic locations, Names, Usernames",DarkScout
+China Software Developer Network,2011-12-21,2025-11-27T05:49:56Z,6414990,"Domain: csdn.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Chowbus,2020-10-05,2020-10-06T06:07:45Z,444224,"Domain: chowbus.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Chris Leong,2024-08-10,2024-08-13T22:16:41Z,27096,"Domain: chrisleong.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Nationalities, Phone numbers, Physical addresses, Purchases, Social media profiles",DarkScout
+Cit0day,2020-11-04,2020-11-19T08:07:33Z,226883414,"Domain: cit0day.in; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+CityBee,2021-02-05,2021-02-17T00:52:52Z,110156,"Domain: citybee.lt; Exposed data: Email addresses, Government issued IDs, Names, Passwords",DarkScout
+CityJerks,2023-02-27,2023-04-27T21:50:05Z,177554,"Domain: cityjerks.com; Exposed data: Bios, Dates of birth, Email addresses, Geographic locations, IP addresses, Passwords, Private messages, Profile photos, Sexual orientations, Usernames",DarkScout
+Civil Online,2011-07-10,2016-11-07T20:41:52Z,7830195,"Domain: co188.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity; Marked unverified by DarkScout",DarkScout
+Clash of Kings,2016-07-14,2019-07-27T22:03:03Z,1604957,"Domain: f.elex.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+ClearVoice Surveys,2015-08-23,2021-04-23T05:00:19Z,15074786,"Domain: clearvoicesurveys.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+ClickASnap,2022-09-24,2024-03-13T03:47:22Z,3262980,"Domain: clickasnap.com; Exposed data: Email addresses, Names, Passwords, Physical addresses, Purchases, Social media profiles, Usernames",DarkScout
+ClixSense,2016-09-04,2016-09-11T06:37:25Z,2424784,"Domain: clixsense.com; Exposed data: Account balances, Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Payment histories, Payment methods, Physical addresses, Usernames, Website activity",DarkScout
+CloudPets,2017-01-01,2017-02-27T20:57:29Z,583503,"Domain: cloudpets.com; Exposed data: Email addresses, Family members' names, Passwords",DarkScout
+Club Penguin Rewritten (January 2018),2018-01-21,2019-04-23T05:05:16Z,1688176,"Domain: cprewritten.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Club Penguin Rewritten (July 2019),2019-07-27,2019-07-30T14:05:10Z,4007909,"Domain: cprewritten.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Coachella,2017-02-22,2017-06-27T10:57:03Z,599802,"Domain: coachella.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Cocospy,2025-02-14,2025-02-20T22:36:16Z,1798059,Domain: cocospy.com; Exposed data: Email addresses,DarkScout
+CodeStepByStep,2025-11-15,2025-11-23T05:54:02Z,103077,"Domain: codestepbystep.com; Exposed data: Email addresses, Names, Usernames",DarkScout
+Coinmama,2017-08-03,2019-08-30T20:53:29Z,478824,"Domain: coinmama.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+CoinMarketCap,2021-10-12,2021-10-22T20:32:53Z,3117548,Domain: coinmarketcap.com; Exposed data: Email addresses,DarkScout
+CoinTracker,2022-12-01,2022-12-12T08:55:48Z,1557153,"Domain: cointracker.io; Exposed data: Email addresses, Partial phone numbers",DarkScout
+Collection #1,2019-01-07,2019-01-16T21:46:07Z,772904991,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+ColoCrossing,2025-05-24,2025-06-03T05:09:53Z,7183,"Domain: colocrossing.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+Color Dating,2018-09-05,2025-03-03T05:03:18Z,220503,"Domain: colordatingapp.com; Exposed data: Bios, Dates of birth, Email addresses, Geographic locations, Names, Passwords, Profile photos",DarkScout
+Combolists Posted to Telegram,2024-05-28,2024-06-03T19:10:03Z,361468099,"Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Comcast,2015-11-08,2016-02-08T21:41:43Z,616882,"Domain: comcast.net; Exposed data: Email addresses, Passwords, Physical addresses",DarkScout
+COMELEC (Philippines Voters),2016-03-27,2016-04-14T02:24:32Z,228605,"Domain: comelec.gov.ph; Exposed data: Biometric data, Dates of birth, Email addresses, Family members' names, Genders, Job titles, Marital statuses, Names, Passport numbers, Phone numbers, Physical addresses, Physical attributes",DarkScout
+Condo.com,2019-06-01,2024-07-25T04:12:07Z,1481555,"Domain: condo.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Convex,2023-02-01,2023-02-26T06:51:44Z,150129,"Domain: convex.ru; Exposed data: Email addresses, IP addresses, Names, Phone numbers",DarkScout
+Coupon Mom / Armor Games,2014-02-08,2017-11-09T23:46:52Z,11010525,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Covve,2020-02-20,2020-05-15T08:06:11Z,22802117,"Domain: covve.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses, Social media profiles",DarkScout
+Crack Community,2013-09-09,2015-02-03T06:30:05Z,19210,"Domain: crackcommunity.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Cracked.to,2019-07-21,2019-08-12T11:18:56Z,749161,"Domain: cracked.to; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+CrackingForum,2016-07-01,2017-12-10T20:08:30Z,660305,"Domain: crackingforum.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+CraftRise,2022-03-05,2023-08-08T07:57:30Z,2532527,"Domain: craftrise.com.tr; Exposed data: Email addresses, Geographic locations, Passwords, Usernames",DarkScout
+Creams Cafe,2025-05-01,2025-07-23T04:31:05Z,159652,"Domain: creamscafe.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Creative,2018-05-01,2018-06-07T21:00:31Z,483015,"Domain: creative.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+CrimeAgency vBulletin Hacks,2017-01-19,2017-03-21T03:12:40Z,942044,"Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Cross Fire,2016-08-08,2016-12-28T00:29:28Z,12865609,"Domain: cfire.mail.ru; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Crunchbase,2026-01-22,2026-10-14T06:01:26Z,559908,"Domain: crunchbase.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Social media profiles",DarkScout
+Crunchyroll,2026-03-12,2026-04-04T04:47:29Z,1195684,Domain: crunchyroll.com; Exposed data: Email addresses,DarkScout
+CTARS,2021-05-21,2022-05-31T22:58:15Z,12314,"Domain: ctars.com.au; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Personal health data, Phone numbers, Physical addresses, Salutations, Usernames",DarkScout
+CTT,2026-04-26,2026-05-19T00:28:54Z,468124,"Domain: ctt.pt; Exposed data: Email addresses, Names, Phone numbers",DarkScout
+Cultura,2024-09-06,2025-09-25T01:50:55Z,1462025,"Domain: cultura.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Cushman & Wakefield,2026-05-05,2026-05-12T06:58:16Z,310431,"Domain: cushmanwakefield.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses, Salutations",DarkScout
+Cuties AI,2025-03-21,2026-03-31T06:52:52Z,144250,"Domain: cuties.ai; Exposed data: Avatars, Display names, Email addresses",DarkScout
+Cutout.Pro,2024-02-26,2024-02-28T22:16:27Z,19972829,"Domain: cutout.pro; Exposed data: Email addresses, IP addresses, Names, Passwords",DarkScout
+CyberServe,2021-10-29,2021-11-04T09:58:03Z,1107034,"Domain: cyberserve.co.il; Exposed data: Dates of birth, Drinking habits, Email addresses, Family structure, Genders, Geographic locations, HIV statuses, IP addresses, Names, Passwords, Personal health data, Phone numbers, Physical attributes, Private messages, Profile photos, Religions, Sexual orientations, Smoking habits, Usernames",DarkScout
+CyrusOne,2026-08-05,2026-10-07T23:19:16Z,373460,"Domain: cyrusone.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Support tickets",DarkScout
+D3Scene,2016-01-01,2019-06-15T15:19:11Z,568827,"Domain: d3scene.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+DaFont,2017-05-16,2017-05-18T20:05:28Z,637340,"Domain: dafont.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Daily Quiz,2021-01-13,2021-05-21T05:15:39Z,8032404,"Domain: dailyquiz.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Dailymotion,2016-10-20,2017-08-07T02:51:12Z,85176234,"Domain: dailymotion.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+DailyObjects,2018-01-01,2020-01-28T10:50:00Z,464260,"Domain: dailyobjects.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Dangdang,2011-06-01,2019-01-10T11:15:51Z,4848734,Domain: dangdang.com; Exposed data: Email addresses,DarkScout
+DaniWeb,2015-12-01,2016-12-28T23:12:16Z,1131636,"Domain: daniweb.com; Exposed data: Email addresses, IP addresses, Passwords",DarkScout
+Data & Leads,2018-11-14,2018-11-28T19:32:19Z,44320330,"Domain: datanleads.com; Exposed data: Email addresses, Employers, IP addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Data Enrichment Exposure From PDL Customer,2019-10-16,2019-11-22T20:13:04Z,622161052,"Exposed data: Email addresses, Employers, Geographic locations, Job titles, Names, Phone numbers, Social media profiles",DarkScout
+Data Enrichment Records,2016-12-23,2017-06-08T16:23:07Z,8176132,"Exposed data: Buying preferences, Charitable donations, Credit status information, Dates of birth, Email addresses, Family structure, Financial investments, Home ownership statuses, Income levels, Job titles, Marital statuses, Names, Net worths, Phone numbers, Physical addresses, Political donations; Marked unverified by DarkScout",DarkScout
+Data Troll Stealer Logs,2025-06-20,2025-08-13T19:45:22Z,109532219,"Exposed data: Email addresses, Passwords",DarkScout
+DataCamp,2017-01-30,2019-04-09T04:29:55Z,760561,"Domain: datacamp.com; Exposed data: Email addresses, Geographic locations, IP addresses, Names, Passwords",DarkScout
+Date Hot Brunettes,2021-01-12,2024-07-04T05:08:43Z,1494078,"Domain: datehotbrunettes.com; Exposed data: Bios, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+DatPiff,2021-08-25,2022-01-04T07:42:27Z,7476940,"Domain: datpiff.com; Exposed data: Email addresses, Passwords, Security questions and answers, Usernames",DarkScout
+Dave,2020-06-28,2020-07-27T02:38:41Z,2964182,"Domain: dave.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Social security numbers",DarkScout
+dBforums,2016-07-04,2023-09-20T07:26:28Z,363468,"Domain: dbforums.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+DC Health Link,2023-03-06,2023-12-14T19:11:43Z,48145,"Domain: dchealthlink.com; Exposed data: Citizenship statuses, Dates of birth, Email addresses, Employers, Ethnicities, Genders, Names, Phone numbers, Physical addresses, Purchases, Social security numbers",DarkScout
+Decathlon,2026-11-22,2026-11-29T23:50:14Z,137535,"Domain: decathlon.fr; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Deezer,2019-04-22,2023-01-02T03:10:50Z,229037936,"Domain: deezer.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Names, Spoken languages, Usernames",DarkScout
+DemandScience by Pure Incubation,2024-02-28,2024-11-13T09:53:35Z,121796165,"Domain: demandscience.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Social media profiles",DarkScout
+Demon Forums,2019-02-20,2019-04-04T07:14:34Z,52623,"Domain: demonforums.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Dennis Kirk,2021-09-04,2024-11-05T22:11:58Z,1356026,"Domain: denniskirk.com; Exposed data: Email addresses, Geographic locations, Names, Phone numbers, Purchases",DarkScout
+DentaQuest,2026-05-23,2026-06-03T22:56:30Z,2553599,"Domain: dentaquest.com; Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Health insurance information, Names, Phone numbers, Physical addresses",DarkScout
+Descomplica,2021-03-14,2021-04-28T08:37:04Z,4845378,"Domain: descomplica.com.br; Exposed data: Email addresses, Names, Partial credit card data, Passwords, Purchases",DarkScout
+Devil-Torrents.pl,2021-01-04,2022-05-01T23:56:34Z,63451,"Domain: devil-torrents.pl; Exposed data: Email addresses, Passwords",DarkScout
+devkitPro,2019-02-03,2019-02-11T07:21:44Z,1508,"Domain: devkitpro.org; Exposed data: Email addresses, Passwords, Private messages",DarkScout
+diet.com,2014-08-10,2017-10-13T21:37:10Z,1383759,"Domain: diet.com; Exposed data: Dates of birth, Eating habits, Email addresses, IP addresses, Names, Passwords, Physical attributes, Usernames",DarkScout
+digiDirect,2024-09-29,2024-10-25T02:01:08Z,304337,"Domain: digidirect.com.au; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Digimon,2016-09-05,2018-09-28T01:34:56Z,7687679,"Domain: digimon.co.in; Exposed data: Email addresses, Email messages, IP addresses, Names",DarkScout
+Disk Union,2022-06-24,2025-06-07T07:08:28Z,690667,"Domain: diskunion.net; Exposed data: Email addresses, Geographic locations, Names, Passwords, Phone numbers, Usernames",DarkScout
+Disqus,2012-07-01,2017-10-06T23:03:51Z,17551044,"Domain: disqus.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Divine Skins,2026-03-13,2026-03-15T05:18:40Z,105814,"Domain: divineskins.gg; Exposed data: Email addresses, Purchases, Usernames",DarkScout
+DivX SubTitles,2010-01-01,2022-06-14T02:57:46Z,783058,"Domain: divxsubtitles.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+DLH.net,2016-07-31,2016-09-07T13:29:25Z,3264710,"Domain: dlh.net; Exposed data: Dates of birth, Email addresses, Names, Passwords, Usernames, Website activity",DarkScout
+Dodonew.com,2011-12-01,2016-11-10T00:26:01Z,8718404,"Domain: dodonew.com; Exposed data: Email addresses, Usernames; Marked unverified by DarkScout",DarkScout
+Domino's,2014-06-13,2015-01-04T03:03:34Z,648231,"Domain: pizza.dominos.be; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Domino's India,2021-03-24,2021-06-03T02:18:39Z,22527655,"Domain: dominos.co.in; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Doomworld,2022-10-12,2022-10-24T06:10:24Z,34478,"Domain: doomworld.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+DoorDash,2022-08-02,2023-01-07T03:59:32Z,367476,"Domain: doordash.com; Exposed data: Email addresses, Geographic locations, Names, Partial credit card data",DarkScout
+DoorDash (2026),2026-10-22,2026-12-07T06:46:10Z,273905108,"Domain: doordash.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Dota2,2016-07-10,2024-05-23T06:44:21Z,1907205,"Domain: dev.dota2.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Double Counter,2026-10-04,2026-10-07T05:42:24Z,274922,"Domain: doublecounter.gg; Exposed data: Email addresses, Geographic locations, Names, Usernames",DarkScout
+Doxbin,2022-01-05,2022-01-08T05:51:48Z,370794,"Domain: doxbin.com; Exposed data: Browser user agent details, Email addresses, Passwords, Usernames",DarkScout
+Doxbin (TOoDA),2024-02-12,2025-02-13T07:18:47Z,136461,"Domain: doxbin.com; Exposed data: Email addresses, Usernames",DarkScout
+Doxbin Scrape,2025-01-24,2025-01-28T02:09:58Z,435784,Domain: doxbin.com; Exposed data: Email addresses,DarkScout
+Dragonica Lunaris,2025-12-06,2026-05-21T04:41:32Z,126293,"Domain: playdragonica.eu; Exposed data: Dates of birth, Email addresses, Names, Passwords, Spoken languages, Usernames",DarkScout
+DragonNest,2013-08-23,2025-02-03T04:29:37Z,511290,"Domain: dragonnest.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+DriveSure,2020-12-19,2021-05-10T08:02:29Z,3675099,"Domain: drivesure.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Vehicle details",DarkScout
+Drizly,2020-07-02,2020-07-28T21:45:05Z,2479044,"Domain: drizly.com; Exposed data: Dates of birth, Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Dropbox,2012-07-01,2016-08-31T00:19:19Z,68648009,"Domain: dropbox.com; Exposed data: Email addresses, Passwords",DarkScout
+Dubsmash,2018-12-01,2019-02-25T08:35:58Z,161749950,"Domain: dubsmash.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Phone numbers, Spoken languages, Usernames",DarkScout
+Ducks Unlimited,2021-01-29,2021-11-16T01:24:35Z,1324364,"Domain: ducks.org; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Dueling Network,2017-03-29,2020-03-30T00:44:49Z,6486626,"Domain: duelingnetwork.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Dungeons & Dragons Online,2013-04-02,2016-03-12T10:59:56Z,1580933,"Domain: ddo.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Dunzo,2020-06-19,2020-07-29T04:38:23Z,3465259,"Domain: dunzo.com; Exposed data: Device information, Email addresses, Geographic locations, IP addresses, Names, Phone numbers",DarkScout
+Duolingo,2023-01-24,2023-08-23T04:31:08Z,2676696,"Domain: duolingo.com; Exposed data: Email addresses, Names, Spoken languages, Usernames",DarkScout
+Duowan.com,2011-01-01,2016-11-07T12:53:19Z,2639894,"Domain: duowan.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+dvd-shop.ch,2017-12-05,2017-12-10T04:58:09Z,67973,"Domain: dvd-shop.ch; Exposed data: Email addresses, Passwords",DarkScout
+Dymocks,2023-06-20,2023-09-08T07:35:22Z,836120,"Domain: dymocks.com.au; Exposed data: Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Earth 2,2024-10-16,2024-11-07T04:49:02Z,420961,"Domain: earth2.io; Exposed data: Email addresses, Usernames",DarkScout
+Eatigo,2018-10-16,2021-08-25T03:42:31Z,2789609,"Domain: eatigo.com; Exposed data: Email addresses, Genders, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+EatStreet,2019-05-03,2019-07-19T11:29:35Z,6353564,"Domain: eatstreet.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses, Social media profiles",DarkScout
+ECCIE,2021-07-01,2023-08-21T23:19:18Z,536923,"Domain: eccie.net; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Edmodo,2017-05-11,2017-06-01T05:59:24Z,43423561,"Domain: edmodo.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Edmunds,2026-01-24,2026-06-01T07:39:02Z,177860,"Domain: edmunds.com; Exposed data: Device information, Email addresses, IP addresses, Passwords, Phone numbers, Usernames",DarkScout
+Elance,2009-01-01,2017-02-18T02:54:48Z,1291178,"Domain: elance.com; Exposed data: Email addresses, Employers, Geographic locations, Passwords, Phone numbers, Usernames",DarkScout
+Elanic,2018-01-01,2020-05-04T23:25:28Z,2325283,"Domain: elanic.in; Exposed data: Email addresses, Geographic locations, Usernames",DarkScout
+Elasticsearch Instance of Sales Leads on AWS,2018-10-29,2018-11-17T09:04:54Z,5788169,"Exposed data: Email addresses, Employers, Names, Physical addresses",DarkScout
+Emotet,2021-01-27,2021-04-26T22:25:15Z,4324770,"Exposed data: Email addresses, Passwords",DarkScout
+Emuparadise,2018-04-01,2019-06-09T06:23:35Z,1131229,"Domain: emuparadise.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+England Cricket,2024-03-23,2024-03-29T01:10:19Z,43299,"Domain: ecb.co.uk; Exposed data: Email addresses, Passwords",DarkScout
+E-Pal,2022-04-15,2022-10-24T04:54:30Z,108887,"Domain: epal.gg; Exposed data: Email addresses, Purchases, Usernames",DarkScout
+Epic Games,2016-08-11,2016-11-07T10:19:34Z,251661,"Domain: epicgames.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+EpicBot,2019-09-01,2019-11-19T23:29:42Z,816662,"Domain: epicbot.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+EpicNPC,2016-01-02,2019-07-27T23:11:30Z,408795,"Domain: epicnpc.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Epik,2021-09-13,2021-09-19T21:27:17Z,15003961,"Domain: epik.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Eroticy,2015-06-01,2017-01-10T02:19:56Z,1370175,"Domain: eroticy.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Payment histories, Phone numbers, Physical addresses, Usernames, Website activity; Marked unverified by DarkScout",DarkScout
+Eskimi,2020-09-25,2022-07-16T07:51:26Z,1197620,"Domain: eskimi.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Passwords, Usernames",DarkScout
+Estante Virtual,2019-02-28,2023-11-29T22:13:34Z,5412603,"Domain: estantevirtual.com.br; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Estonian Citizens (via Estonian Cybercrime Bureau),2018-06-07,2018-06-11T09:41:17Z,655161,"Exposed data: Email addresses, Passwords",DarkScout
+eThekwini Municipality,2016-09-07,2016-09-15T00:01:47Z,81830,"Domain: eservices.durban.gov.za; Exposed data: Dates of birth, Deceased date, Email addresses, Genders, Government issued IDs, Names, Passport numbers, Passwords, Phone numbers, Physical addresses, Utility bills",DarkScout
+Ethereum,2016-12-16,2016-12-20T23:56:26Z,16431,"Domain: ethereum.org; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+Eurofiber,2025-11-13,2025-11-20T02:44:14Z,10003,"Domain: eurofiber.com; Exposed data: Email addresses, Names, Phone numbers",DarkScout
+europa.jobs,2019-08-11,2020-01-15T08:51:05Z,226095,"Domain: europa.jobs; Exposed data: Dates of birth, Email addresses, Geographic locations, Job applications, Names, Passwords, Phone numbers, Spoken languages",DarkScout
+Evermotion,2015-05-07,2017-07-02T13:49:09Z,435510,"Domain: evermotion.org; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+Everybody Edits,2019-03-23,2019-04-03T10:50:16Z,871190,"Domain: everybodyedits.com; Exposed data: Email addresses, IP addresses, Usernames",DarkScout
+Evite,2013-08-11,2019-07-14T14:51:51Z,100985047,"Domain: evite.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Evony,2016-06-01,2017-03-25T23:43:45Z,29396116,"Domain: evony.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Exact Sciences,2026-07-15,2026-08-07T06:27:29Z,10869543,"Domain: exactsciences.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Personal health data, Phone numbers, Physical addresses",DarkScout
+Exactis,2018-06-01,2018-07-25T20:00:44Z,131577763,"Domain: exactis.com; Exposed data: Credit status information, Dates of birth, Education levels, Email addresses, Ethnicities, Family structure, Financial investments, Genders, Home ownership statuses, Income levels, IP addresses, Marital statuses, Names, Net worths, Occupations, Personal interests, Phone numbers, Physical addresses, Religions, Spoken languages",DarkScout
+Experian (2015),2015-09-16,2016-09-06T23:49:00Z,7196890,"Domain: experian.com; Exposed data: Credit status information, Dates of birth, Email addresses, Ethnicities, Family structure, Genders, Home ownership statuses, Income levels, IP addresses, Names, Phone numbers, Physical addresses, Purchasing habits; Marked unverified by DarkScout",DarkScout
+Experian (South Africa),2020-08-19,2020-09-01T23:39:52Z,1284637,"Exposed data: Email addresses, Employers, Government issued IDs, Names, Occupations, Phone numbers",DarkScout
+Exploit.In,2016-10-13,2017-05-06T07:03:18Z,593427119,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Explore Talent (August 2024),2024-08-15,2024-08-19T05:52:35Z,8929384,Domain: exploretalent.com; Exposed data: Email addresses,DarkScout
+Explore Talent (July 2024),2022-02-28,2024-07-25T03:21:40Z,5371574,"Domain: exploretalent.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Exposed VINs,2017-06-05,2017-06-09T05:35:19Z,396650,"Exposed data: Dates of birth, Email addresses, Family structure, Genders, Names, Phone numbers, Physical addresses, Vehicle details; Marked unverified by DarkScout",DarkScout
+Exvagos,2022-07-21,2024-03-28T06:28:55Z,2121789,"Domain: exvagos.org; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Eye4Fraud,2023-01-25,2023-03-06T04:46:58Z,16000591,"Domain: eye4fraud.com; Exposed data: Email addresses, IP addresses, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses",DarkScout
+EyeEm,2018-02-28,2019-02-16T07:17:45Z,19611022,"Domain: eyeem.com; Exposed data: Bios, Email addresses, Names, Passwords, Usernames",DarkScout
+Facebook,2019-08-01,2021-04-04T03:20:45Z,509458528,"Domain: facebook.com; Exposed data: Dates of birth, Email addresses, Employers, Genders, Geographic locations, Names, Phone numbers, Relationship statuses",DarkScout
+Facebook Marketplace,2023-10-01,2024-02-22T00:53:37Z,77267,"Domain: facebook.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+Facepunch,2016-06-03,2018-10-17T13:15:39Z,342913,"Domain: facepunch.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+FaceUP,2013-01-01,2019-01-13T09:50:41Z,87633,"Domain: faceup.dk; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Usernames",DarkScout
+Factual,2017-03-22,2019-12-24T10:56:18Z,2461696,"Domain: factual.com; Exposed data: Email addresses, Employers, Phone numbers, Physical addresses",DarkScout
+Fair Vote Canada,2024-03-02,2024-10-21T05:04:21Z,134336,"Domain: fairvote.ca; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Political donations",DarkScout
+Famm,2020-10-08,2022-07-16T09:57:48Z,535240,"Domain: famm.us; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords",DarkScout
+Fanlore,2026-08-06,2026-08-19T02:09:16Z,144520,"Domain: fanlore.org; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Fanpass,2022-04-30,2022-05-24T03:55:30Z,112251,"Domain: fanpass.co.uk; Exposed data: Email addresses, Genders, Names, Partial dates of birth, Passwords, Phone numbers, Physical addresses, Purchases, Social media profiles",DarkScout
+Fantasy Football Hub,2021-10-02,2021-10-07T06:32:57Z,66479,"Domain: fantasyfootballhub.co.uk; Exposed data: Email addresses, IP addresses, Names, Passwords, Purchases, Usernames",DarkScout
+Fashion Nexus,2018-07-09,2018-07-31T08:20:54Z,1279263,"Domain: fashionnexus.co.uk; Exposed data: Browser user agent details, Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+FashionFantasyGame,2016-12-01,2017-04-20T10:33:38Z,2357872,"Domain: fashionfantasygame.com; Exposed data: Email addresses, Passwords",DarkScout
+Fédération Francaise de Rugby,2023-07-06,2025-05-22T22:28:19Z,281977,"Domain: ffr.fr; Exposed data: Dates of birth, Email addresses, Names, Phone numbers",DarkScout
+Figure,2026-01-28,2026-02-18T01:11:11Z,967178,"Domain: figure.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Filmai.in,2020-01-01,2021-02-23T08:52:26Z,645786,"Domain: filmai.in; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Final Fantasy Shrine,2015-09-18,2015-10-31T12:43:58Z,620677,"Domain: ffshrine.org; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Finsure,2024-10-15,2024-11-19T04:25:18Z,296124,"Domain: finsure.com.au; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Fitmart,2021-10-01,2023-11-03T05:57:10Z,214492,"Domain: fitmart.de; Exposed data: Email addresses, Passwords",DarkScout
+Flash Flash Revolution (2016 breach),2016-02-01,2016-09-06T08:08:29Z,1771845,"Domain: flashflashrevolution.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Flash Flash Revolution (2019 breach),2019-07-16,2019-07-21T20:31:54Z,1858124,"Domain: flashflashrevolution.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Flashback,2015-02-11,2015-02-12T05:42:12Z,40256,"Domain: flashback.se; Exposed data: Email addresses, Government issued IDs, Physical addresses",DarkScout
+"Flat Earth Sun, Moon and Zodiac App",2024-10-15,2025-03-02T05:12:30Z,33294,"Domain: flatearthdave.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Latitude and longitude pairs, Names, Passwords, Usernames",DarkScout
+FlexBooker,2021-12-23,2022-01-06T06:11:10Z,3756794,"Domain: flexbooker.com; Exposed data: Email addresses, Names, Partial credit card data, Passwords, Phone numbers",DarkScout
+Fling,2011-03-10,2016-05-28T23:08:07Z,40767652,"Domain: fling.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Phone numbers, Sexual fetishes, Sexual orientations, Usernames, Website activity",DarkScout
+FlipaClip,2024-11-18,2024-11-20T22:37:58Z,892854,"Domain: flipaclip.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names",DarkScout
+Florida Virtual School,2018-02-12,2018-03-18T01:40:31Z,542902,"Domain: flvs.net; Exposed data: Dates of birth, Email addresses, Names, Passwords, School grades (class levels), Usernames",DarkScout
+Fluke,2026-07-01,2026-07-15T08:01:04Z,821100,"Domain: fluke.com; Exposed data: Email addresses, Employers, Job titles, Names, Physical addresses, Support tickets",DarkScout
+Fnatic,2026-12-11,2026-12-12T15:59:56Z,269727,"Domain: fnatic.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Passwords, Purchases, Social media profiles, Usernames",DarkScout
+FNTECH,2024-07-04,2024-07-06T01:21:29Z,10386,"Domain: fntech.com; Exposed data: Email addresses, IP addresses, Names",DarkScout
+Foodora,2016-04-22,2020-06-16T02:09:33Z,582578,"Domain: foodora.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Forbes,2014-02-15,2014-02-15T11:24:42Z,1057819,"Domain: forbes.com; Exposed data: Email addresses, Passwords, User website URLs, Usernames",DarkScout
+ForumCommunity,2016-06-01,2018-12-05T05:04:45Z,776648,"Domain: forumcommunity.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Fotolog,2018-12-01,2021-06-15T03:20:43Z,16717854,"Domain: fotolog.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Foxy Bingo,2008-04-04,2015-11-22T01:05:05Z,252216,"Domain: foxybingo.com; Exposed data: Account balances, Browser user agent details, Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Usernames, Website activity",DarkScout
+Frame & Optic,2025-01-16,2025-01-22T08:46:16Z,15678,"Domain: frameandoptic.com; Exposed data: Email addresses, Geographic locations, Names, Phone numbers",DarkScout
+Free,2024-10-17,2025-05-27T07:03:21Z,13926173,"Domain: free.fr; Exposed data: Bank account numbers, Dates of birth, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Freedom Hosting II,2017-01-31,2017-02-05T10:06:58Z,380830,"Domain: fhostingesps6bly.onion; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+FreeOnes,2017-02-16,2025-09-18T03:09:54Z,960213,"Domain: freeones.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+French Citizens,2024-09-25,2024-12-20T09:54:50Z,28445106,"Exposed data: Device information, Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses",DarkScout
+FreshMenu,2016-07-01,2018-09-10T12:27:19Z,110355,"Domain: freshmenu.com; Exposed data: Device information, Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Fridae,2014-05-02,2014-05-06T02:48:35Z,35368,"Domain: fridae.asia; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Funimation,2016-07-01,2017-02-20T00:43:26Z,2491103,"Domain: funimation.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+Funny Games,2018-04-28,2018-07-24T03:01:35Z,764357,"Domain: funny-games.biz; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Fur Affinity,2016-05-17,2016-05-27T09:36:18Z,1270564,"Domain: furaffinity.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Gaadi,2015-05-14,2018-07-01T07:17:02Z,4261179,"Domain: gaadi.com; Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Usernames",DarkScout
+Gab,2021-02-26,2021-03-03T23:03:30Z,66521,"Domain: gab.com; Exposed data: Avatars, Email addresses, Names, Passwords, Private messages, Usernames",DarkScout
+Gamerzplanet,2015-10-23,2016-02-05T20:12:26Z,1217166,"Domain: gamerzplanet.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Games Box,2020-09-21,2024-09-15T02:41:52Z,1439354,"Domain: gamesbox.com; Exposed data: Ages, Email addresses, Genders, Passwords, Usernames",DarkScout
+GameSalad,2019-02-24,2019-07-21T14:18:46Z,1506242,"Domain: gamesalad.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+GameSprite,2019-12-17,2023-10-30T02:32:54Z,6164643,"Domain: gamesprite.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+GameTuts,2015-03-01,2016-09-23T23:59:38Z,2064274,"Domain: game-tuts.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+GameVN,2016-05-01,2024-09-23T01:39:12Z,1369485,"Domain: gamevn.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Gamigo,2012-03-01,2016-01-18T16:26:24Z,8243604,"Domain: gamigo.com; Exposed data: Email addresses, Passwords",DarkScout
+GamingMonk,2020-12-02,2023-11-05T23:05:37Z,654510,"Domain: gamingmonk.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Usernames",DarkScout
+GateHub,2019-06-04,2019-11-20T00:29:29Z,1408078,"Domain: gatehub.net; Exposed data: Email addresses, Encrypted keys, Mnemonic phrases, Passwords",DarkScout
+Gawker,2010-12-11,2013-12-04T00:00:00Z,1247574,"Domain: gawker.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Ge.tt,2017-05-04,2021-02-16T06:22:20Z,2481121,"Domain: ge.tt; Exposed data: Email addresses, Names, Passwords, Social media profiles",DarkScout
+GeekedIn,2016-08-15,2016-11-17T19:44:24Z,1073164,"Domain: geekedin.net; Exposed data: Email addresses, Geographic locations, Names, Professional skills, Usernames, Years of professional experience",DarkScout
+Gemini,2022-12-13,2022-12-16T16:47:43Z,5274214,"Domain: gemini.com; Exposed data: Email addresses, Partial phone numbers",DarkScout
+Gemplex,2021-02-18,2023-12-09T02:19:40Z,4563166,"Domain: gemplex.tv; Exposed data: Device information, Email addresses, Names, Passwords, Phone numbers",DarkScout
+Genesis Market,2023-04-05,2023-04-05T12:00:00Z,8000000,"Domain: genesis.market; Exposed data: Browser user agent details, Credit card CVV, Credit cards, Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+GeniusU,2020-10-02,2021-01-08T21:49:21Z,1301460,"Domain: geniusu.com; Exposed data: Email addresses, Genders, IP addresses, Names, Passwords, Social media profiles",DarkScout
+German Doner Kebab,2025-03-27,2025-03-30T17:33:35Z,162373,"Domain: germandonerkebab.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Get Revenge On Your Ex,2022-09-09,2022-11-15T01:57:17Z,79195,"Domain: getrevengeonyourex.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+GFAN,2016-10-10,2016-10-10T16:32:34Z,22526334,"Domain: gfan.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+GGCorp,2022-08-11,2022-11-08T07:35:13Z,2376330,"Domain: ggcorp.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Giant Tiger,2024-03-04,2024-04-12T22:31:29Z,2842669,"Domain: gianttiger.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Giglio,2025-08-09,2025-09-01T09:51:11Z,1026468,"Domain: giglio.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Gîtes de France,2026-05-16,2026-10-18T04:50:13Z,117574,"Domain: gites-de-france.com; Exposed data: Booking details, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+GiveSendGo,2022-02-07,2022-02-15T00:01:14Z,89966,"Domain: givesendgo.com; Exposed data: Email addresses, Geographic locations, Names, Purchases",DarkScout
+GLAMIRA,2023-12-16,2025-01-03T07:55:22Z,874594,"Domain: glamira.com; Exposed data: Email addresses, Names, Phone numbers, Purchases",DarkScout
+Glendale Community College,2026-06-15,2026-07-11T10:40:09Z,793925,"Domain: glendale.edu; Exposed data: Academic records, Dates of birth, Email addresses, Genders, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Glofox,2020-03-27,2021-01-10T01:30:48Z,2330735,"Domain: glofox.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers",DarkScout
+Go Games,2015-10-24,2020-01-11T00:06:33Z,3430083,"Domain: gogames.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Go Ninja,2019-12-17,2023-11-30T07:18:59Z,4999001,"Domain: goninja.de; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+GoldSilver,2018-10-21,2018-12-27T08:49:18Z,242715,"Domain: goldsilver.com; Exposed data: Bank account numbers, Email addresses, IP addresses, Names, Partial credit card data, Passport numbers, Phone numbers, Physical addresses, Purchases, Security questions and answers, Social security numbers",DarkScout
+Golf Canada,2026-05-14,2026-08-22T07:17:23Z,568972,"Domain: golfcanada.ca; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Usernames",DarkScout
+Goose Creek,2026-06-09,2026-07-15T05:03:14Z,6574121,"Domain: goosecreek.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+gPotato,2007-07-12,2016-09-24T21:37:43Z,2136520,"Domain: gpotato.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Physical addresses, Security questions and answers, Usernames, Website activity",DarkScout
+GPS Underground,2016-07-01,2019-11-19T06:13:42Z,669584,"Domain: gpsunderground.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Gravatar,2020-10-03,2021-12-05T22:45:58Z,113990759,"Domain: gravatar.com; Exposed data: Email addresses, Names, Usernames",DarkScout
+GSM Hosting,2016-08-01,2024-03-27T06:23:58Z,2607440,"Domain: gsmhosting.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+GTAGaming,2016-08-01,2016-08-23T20:41:17Z,197184,"Domain: gtagaming.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+GunAuction.com,2022-12-03,2023-03-02T19:43:51Z,565470,"Domain: gunauction.com; Exposed data: Browser user agent details, Email addresses, Genders, IP addresses, Partial credit card data, Partial dates of birth, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Guns and Robots,2016-04-01,2018-02-14T22:32:25Z,143569,"Domain: play-gar.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Guns.com,2021-01-12,2022-01-13T05:14:53Z,375928,"Domain: guns.com; Exposed data: Dates of birth, Email addresses, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Guntrader,2021-07-17,2021-07-21T20:24:24Z,112031,"Domain: guntrader.uk; Exposed data: Browser user agent details, Email addresses, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Salutations",DarkScout
+hackforums.net,2011-06-25,2014-05-11T10:30:43Z,191540,"Domain: hackforums.net; Exposed data: Dates of birth, Email addresses, Instant messenger identities, IP addresses, Passwords, Social connections, Spoken languages, Time zones, User website URLs, Usernames, Website activity",DarkScout
+Hacking Team,2015-07-06,2015-07-12T23:52:27Z,32310,"Domain: hackingteam.com; Exposed data: Email addresses, Email messages",DarkScout
+Hakko Corporation,2019-03-28,2025-02-06T01:58:47Z,9665,"Domain: hakko.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Hallmark,2026-03-31,2026-04-12T02:01:11Z,1736520,"Domain: hallmark.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Support tickets",DarkScout
+Harvard,2025-11-18,2026-11-03T07:24:50Z,850537,"Domain: harvard.edu; Exposed data: Charitable donations, Citizenship statuses, Dates of birth, Education levels, Email addresses, Employers, Ethnicities, Family members' names, Genders, Job titles, Marital statuses, Names, Occupations, Phone numbers, Physical addresses, Places of birth, Salutations, Social media profiles",DarkScout
+Hathway,2023-12-17,2024-01-12T09:34:25Z,4670080,"Domain: hathway.com; Exposed data: Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Salutations, Support tickets",DarkScout
+HauteLook,2018-08-07,2019-03-21T21:57:32Z,28510459,"Domain: hautelook.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords",DarkScout
+Have Fun Teaching,2021-08-15,2025-06-25T06:54:45Z,27126,"Domain: havefunteaching.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Payment methods, Physical addresses, Purchases",DarkScout
+Havenly,2020-06-25,2020-08-01T01:53:40Z,1369180,"Domain: havenly.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Phone numbers",DarkScout
+HDB Financial Services,2023-02-22,2023-03-11T03:00:06Z,1658750,"Domain: hdbfs.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Loan information, Names, Phone numbers",DarkScout
+Health Now Networks,2017-03-25,2017-04-07T18:37:15Z,321920,"Domain: healthnow.co; Exposed data: Dates of birth, Email addresses, Genders, Health insurance information, IP addresses, Names, Personal health data, Phone numbers, Physical addresses, Security questions and answers, Social connections",DarkScout
+HeatGames,2021-06-12,2025-01-28T07:40:43Z,647896,"Domain: heatgames.me; Exposed data: Email addresses, Geographic locations, IP addresses, Passwords",DarkScout
+Hello Cake,2025-07-25,2025-10-15T03:16:37Z,22907,"Domain: hellocake.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Hemmakväll,2015-07-08,2015-07-09T09:23:52Z,47297,"Domain: hemmakvall.se; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+hemmelig.com,2011-12-21,2014-03-25T07:23:52Z,28641,"Domain: hemmelig.com; Exposed data: Email addresses, Genders, Nicknames, Partial dates of birth, Passwords, Usernames",DarkScout
+Heroes of Gaia,2013-01-04,2016-11-07T08:11:03Z,179967,"Domain: heroesofgaia.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Usernames, Website activity",DarkScout
+Heroes of Newerth,2012-12-17,2016-01-24T16:27:23Z,8089103,"Domain: heroesofnewerth.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+HiAPK,2014-01-01,2018-04-01T07:13:44Z,13873674,"Domain: hiapk.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+Hjedd,2022-07-18,2023-10-05T03:41:42Z,13204029,"Domain: hjedd.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+HLTV,2016-06-19,2017-03-22T08:58:10Z,611070,"Domain: hltv.org; Exposed data: Email addresses, Names, Passwords, Usernames, Website activity",DarkScout
+Home Chef,2020-02-10,2020-11-13T03:41:24Z,8815692,"Domain: homechef.com; Exposed data: Email addresses, Geographic locations, IP addresses, Names, Partial credit card data, Passwords, Phone numbers",DarkScout
+HomeRefill,2020-04-02,2025-10-03T05:25:36Z,187457,"Domain: homerefill.com.br; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers",DarkScout
+HongFire,2015-03-01,2017-02-05T20:36:21Z,999991,"Domain: hongfire.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Hookers.nl,2019-10-10,2019-10-23T09:51:59Z,290955,"Domain: hookers.nl; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Hopamedia,2020-08-30,2024-12-16T13:23:36Z,23835870,"Exposed data: Email addresses, Geographic locations, Names, Phone numbers, Telecommunications carrier",DarkScout
+Horse Isle,2020-09-19,2023-10-02T06:47:11Z,27786,"Domain: horseisle.com; Exposed data: Email addresses, Genders, IP addresses, Names, Passwords, Purchases, Usernames",DarkScout
+Hot Topic,2024-10-19,2024-11-11T07:50:58Z,56904909,"Domain: hottopic.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases, Salutations",DarkScout
+HoundDawgs,2017-12-30,2018-01-03T12:48:10Z,45701,"Domain: hounddawgs.org; Exposed data: Email addresses, IP addresses, Passwords, Website activity",DarkScout
+Houston City College,2026-06-16,2026-07-28T06:05:24Z,831642,"Domain: hccs.edu; Exposed data: Academic records, Citizenship statuses, Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Houzz,2018-05-23,2019-03-12T20:57:35Z,48881308,"Domain: houzz.com; Exposed data: Email addresses, Geographic locations, IP addresses, Names, Passwords, Social media profiles, Usernames",DarkScout
+HTC Mania,2020-01-04,2020-04-06T04:16:53Z,1488089,"Domain: htcmania.com; Exposed data: Dates of birth, Email addresses, Historical passwords, IP addresses, Passwords, Usernames",DarkScout
+HTH Studios,2018-08-24,2018-11-20T21:22:09Z,411755,"Domain: hthstudios.com; Exposed data: Browser user agent details, Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Physical addresses, Purchases, Usernames",DarkScout
+Hub4Tech,2017-01-01,2018-12-09T22:40:51Z,36916,"Domain: hub4tech.com; Exposed data: Email addresses, Passwords",DarkScout
+HuntStand,2024-03-08,2024-09-19T07:31:13Z,2795947,"Domain: huntstand.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names",DarkScout
+Hurb,2019-03-14,2020-07-27T21:46:20Z,20727771,"Domain: hurb.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+Husky Owners,2024-07-04,2024-07-07T20:40:12Z,16502,"Domain: husky-owners.com; Exposed data: Dates of birth, Email addresses, Time zones, Usernames",DarkScout
+iD Tech,2023-01-03,2023-03-06T02:31:18Z,415121,"Domain: idtech.com; Exposed data: Dates of birth, Email addresses, Names, Passwords",DarkScout
+IDC Games,2021-03-15,2021-11-17T06:41:24Z,3966871,"Domain: idcgames.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+i-Dressup,2016-07-15,2016-09-26T20:14:51Z,2191565,"Domain: i-dressup.com; Exposed data: Email addresses, Passwords",DarkScout
+IIMJobs,2018-12-31,2021-05-21T04:44:18Z,4216063,"Domain: iimjobs.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Job applications, Job titles, Names, Passwords, Phone numbers",DarkScout
+ILikeCheats,2014-10-18,2018-04-22T08:18:28Z,188847,"Domain: ilikecheats.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Imavex,2021-08-20,2021-08-26T05:48:29Z,878209,"Domain: imavex.com; Exposed data: Email addresses, Genders, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses, Purchases, Usernames",DarkScout
+iMenu360,2022-08-11,2023-08-17T20:55:07Z,3425860,"Domain: imenu360.com; Exposed data: Email addresses, Latitude and longitude pairs, Names, Phone numbers, Physical addresses",DarkScout
+iMesh,2013-09-22,2016-07-02T05:42:13Z,49467477,"Domain: imesh.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+imgur,2013-09-01,2017-11-25T00:00:33Z,1749806,"Domain: imgur.com; Exposed data: Email addresses, Passwords",DarkScout
+IndiaMART,2021-05-23,2021-08-27T05:33:29Z,20154583,"Domain: indiamart.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Indian Railways,2019-10-28,2020-01-10T19:13:39Z,583377,"Domain: indianrails.in; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+IndiHome,2019-11-01,2023-11-27T07:02:10Z,12629245,"Domain: indihome.co.id; Exposed data: Device information, Email addresses, Genders, Geographic locations, IP addresses, Names",DarkScout
+Infinite Campus,2026-03-18,2026-06-15T01:03:42Z,137123,"Domain: infinitecampus.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Support tickets, Usernames",DarkScout
+InflateVids,2023-12-12,2023-12-12T00:13:41Z,13405,"Domain: tube.inflatevids.xyz; Exposed data: Email addresses, Genders, IP addresses, Passwords, Usernames",DarkScout
+Insanelyi,2014-07-22,2014-07-22T22:56:15Z,104097,"Domain: insanelyi.com; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Instagram,2026-01-07,2026-01-11T16:59:02Z,6215150,"Domain: instagram.com; Exposed data: Display names, Email addresses, Geographic locations, Phone numbers, Usernames",DarkScout
+Instant Checkmate,2019-04-12,2023-02-04T00:26:28Z,11943887,"Domain: instantcheckmate.com; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+Instituto Nacional de Deportes de Chile,2024-09-12,2024-09-16T22:04:06Z,319613,"Domain: ind.cl; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Usernames",DarkScout
+Intelimost,2019-03-10,2019-04-02T20:52:19Z,3073409,"Domain: intelimost.com; Exposed data: Email addresses, Passwords",DarkScout
+Inter-Con Security,2026-06-18,2026-08-05T23:39:01Z,276114,"Domain: icsecurity.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+International Kiteboarding Organization,2025-11-11,2025-11-20T22:24:10Z,340349,"Domain: ikointl.com; Exposed data: Email addresses, Geographic locations, Names, Usernames",DarkScout
+Internet Archive,2024-09-28,2024-10-09T22:31:53Z,31081179,"Domain: archive.org; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+InterPals,2015-11-04,2016-08-30T11:22:42Z,3439414,"Domain: interpals.net; Exposed data: Dates of birth, Email addresses, Geographic locations, Names, Passwords, Usernames",DarkScout
+iPmart,2015-07-01,2016-02-23T10:13:22Z,2460787,"Domain: ipmart-forum.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+ixigo,2019-01-03,2019-03-17T13:27:11Z,17204697,"Domain: ixigo.com; Exposed data: Auth tokens, Device information, Email addresses, Genders, Names, Passwords, Phone numbers, Salutations, Social media profiles, Usernames",DarkScout
+Jam Tangan,2021-07-06,2023-11-27T03:49:33Z,434784,"Domain: jamtangan.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+James,2020-03-25,2020-11-05T04:34:51Z,1541284,"Domain: jamesdelivery.com.br; Exposed data: Email addresses, Geographic locations, Latitude and longitude pairs, Passwords",DarkScout
+JCPenney,2026-06-12,2026-06-20T03:02:45Z,368418,"Domain: jcpenny.com; Exposed data: Dates of birth, Email addresses, Government issued IDs, Job titles, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+JD,2013-01-01,2021-06-02T07:06:02Z,77449341,"Domain: jd.com; Exposed data: Email addresses, Passwords, Phone numbers, Usernames",DarkScout
+JD Group,2023-05-31,2023-06-05T19:47:51Z,521878,"Domain: jdgroup.co.za; Exposed data: Email addresses, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Jefit,2020-08-11,2021-04-27T23:29:31Z,9052457,"Domain: jefit.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Jobandtalent,2018-02-01,2021-01-17T22:31:00Z,10981207,"Domain: jobandtalent.com; Exposed data: Email addresses, IP addresses, Names, Passwords",DarkScout
+JobStreet,2012-03-07,2017-10-30T01:12:14Z,3883455,"Domain: jobstreet.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Government issued IDs, Marital statuses, Names, Nationalities, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Jobzone,2023-04-15,2023-08-15T02:43:10Z,29708,"Domain: jobzone.co.il; Exposed data: Dates of birth, Email addresses, Family members' names, Genders, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+JoomlArt,2018-01-30,2018-11-01T03:27:26Z,22477,"Domain: joomlart.com; Exposed data: Email addresses, Names, Passwords, Payment histories, Usernames",DarkScout
+JoyGames,2019-12-14,2023-12-07T05:52:24Z,4461787,"Domain: joygames.me; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+JukinMedia,2021-10-28,2022-07-17T04:50:13Z,314290,"Domain: jukinmedia.com; Exposed data: Email addresses, Employers, IP addresses, Names, Occupations, Passwords, Phone numbers",DarkScout
+June 2026 Stealer Logs,2026-06-15,2026-06-15T19:30:15Z,56278397,"Exposed data: Email addresses, Passwords",DarkScout
+Justdate.com,2016-09-29,2017-02-07T01:28:41Z,24451312,"Domain: justdate.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names; Marked unverified by DarkScout; Marked fabricated by DarkScout",DarkScout
+Kaneva,2016-07-01,2023-12-09T07:00:29Z,3901179,"Domain: kaneva.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+Kaspersky Club,2024-03-24,2024-04-09T06:22:14Z,55971,"Domain: kasperskyclub.ru; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Kayo.moe Credential Stuffing List,2018-09-11,2018-09-13T09:37:49Z,41826763,"Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Kemper,2026-04-15,2026-05-28T07:22:18Z,269299,"Domain: kemper.com; Exposed data: Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+Kickstarter,2014-02-16,2017-10-06T07:29:07Z,5176463,"Domain: kickstarter.com; Exposed data: Email addresses, Passwords",DarkScout
+Kimsufi,2015-05-01,2016-12-27T07:05:43Z,504565,"Domain: kimsufi.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+KinoKong,2021-03-25,2025-12-06T08:13:57Z,817808,"Domain: kinokong.org; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+KitchenPal,2023-11-14,2023-11-24T20:42:36Z,98726,"Domain: kitchenpalapp.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords, Physical attributes, Social media profiles",DarkScout
+KiwiFarms,2019-09-10,2019-09-17T09:48:25Z,4606,"Domain: kiwifarms.net; Exposed data: Avatars, Dates of birth, Email addresses, IP addresses, Website activity",DarkScout
+KM.RU,2016-02-29,2016-03-03T06:12:04Z,1476783,"Domain: km.ru; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Recovery email addresses, Security questions and answers, Usernames",DarkScout
+KnownCircle,2016-04-12,2018-11-17T02:33:54Z,1957600,"Domain: knowncircle.com; Exposed data: Email addresses, Email messages, Genders, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Knuddels,2018-09-05,2019-04-08T21:11:56Z,808330,"Domain: knuddels.de; Exposed data: Email addresses, Geographic locations, Names, Passwords, Usernames",DarkScout
+KomikoAI,2026-02-25,2026-03-02T01:31:29Z,1060191,"Domain: komiko.app; Exposed data: AI prompts, Email addresses, Forum posts, Names",DarkScout
+KomplettFritid,2021-02-01,2023-01-23T22:24:47Z,139401,"Domain: komplettfritid.no; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Kreditplus,2020-06-23,2020-08-03T03:52:51Z,768890,"Domain: kreditplus.com; Exposed data: Dates of birth, Email addresses, Employers, Family structure, Genders, Income levels, Living costs, Marital statuses, Mothers maiden names, Names, Phone numbers, Physical addresses, Places of birth, Religions, Spouses names",DarkScout
+La Poste Mobile,2022-07-04,2022-07-14T00:29:21Z,533886,"Domain: lapostemobile.fr; Exposed data: Bank account numbers, Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Ladies.com,2024-07-03,2024-12-09T11:45:16Z,118809,"Domain: ladies.com; Exposed data: Bios, Dates of birth, Drinking habits, Education levels, Email addresses, Family structure, Genders, Geographic locations, Latitude and longitude pairs, Photos, Profile photos, Relationship statuses, Sexual orientations, Smoking habits, Tattoo status, Usernames",DarkScout
+LandAirSea,2025-01-12,2025-02-11T02:35:40Z,337373,"Domain: landairsea.com; Exposed data: Email addresses, Names, Partial credit card data, Passwords, Physical addresses, Usernames",DarkScout
+Lanwar,2018-07-28,2018-08-08T02:57:06Z,45120,"Domain: lanwar.com; Exposed data: Email addresses, Names, Passwords, Physical addresses, Usernames",DarkScout
+Last.fm,2012-03-22,2016-09-20T20:00:49Z,37217682,"Domain: last.fm; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Latest Pilot Jobs,2022-08-14,2025-10-03T01:07:11Z,118864,"Domain: latestpilotjobs.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Lazada RedMart,2020-07-30,2020-11-10T00:58:49Z,1107789,"Domain: redmart.lazada.sg; Exposed data: Email addresses, Names, Partial credit card data, Passwords, Phone numbers, Physical addresses",DarkScout
+LBB,2019-02-14,2023-03-05T07:35:48Z,39288,"Domain: lbb.in; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Physical addresses",DarkScout
+LDLC,2024-02-28,2024-08-13T21:05:38Z,1266026,"Domain: ldlc.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Salutations",DarkScout
+Le Coq Sportif Columbia,2023-05-01,2025-01-16T01:40:33Z,79712,"Domain: lecoqsportif.com.co; Exposed data: Dates of birth, Device information, Email addresses, Genders, IP addresses, Names, Passwords, Physical addresses, Purchases",DarkScout
+Le Slip Français,2024-04-13,2024-04-18T07:44:32Z,1495127,"Domain: leslipfrancais.fr; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Lead Hunter,2020-03-04,2020-06-03T10:55:31Z,68693853,"Exposed data: Email addresses, Genders, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+League of Legends,2012-06-11,2018-07-28T21:52:12Z,339487,"Domain: leagueoflegends.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Leaked Reality,2022-01-31,2023-03-31T01:38:59Z,114907,"Domain: leakedreality.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Ledger,2020-06-25,2020-12-20T21:14:56Z,1075241,"Domain: ledger.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Leet,2016-09-10,2016-09-30T22:00:48Z,5081689,"Domain: leet.cc; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Legendas.TV,2017-10-01,2024-01-04T17:10:04Z,3869181,"Domain: legendas.tv; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+LegionProxy,2026-04-06,2026-05-06T10:11:25Z,10144,"Domain: legionproxy.io; Exposed data: Email addresses, Names, Passwords, Purchases",DarkScout
+Lexipol,2025-02-11,2025-03-19T01:07:39Z,672546,"Domain: lexipol.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Usernames",DarkScout
+Life360,2024-03-01,2024-07-20T21:40:31Z,442519,"Domain: life360.com; Exposed data: Email addresses, Names, Phone numbers",DarkScout
+Lifebear,2019-02-28,2020-05-25T04:02:18Z,3670561,"Domain: lifebear.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Lifeboat,2016-01-01,2016-04-25T21:51:50Z,7089395,"Domain: lbsg.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+LifeStance,2026-12-01,2026-12-02T20:04:17Z,1683676,"Domain: lifestance.com; Exposed data: Appointments, Customer feedback, Email addresses, Health insurance information, Names, Personal health data, Phone numbers, Support tickets, Survey results",DarkScout
+Light's Hope,2018-06-25,2018-07-04T13:32:01Z,30484,"Domain: lightshope.org; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Liker,2021-03-08,2021-03-13T04:15:16Z,465141,"Domain: liker.com; Exposed data: Auth tokens, Dates of birth, Education levels, Email addresses, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Private messages, Security questions and answers, Social media profiles, Usernames",DarkScout
+LimeLeads,2019-08-01,2026-09-22T08:02:37Z,17838396,"Domain: limeleads.com; Exposed data: Email addresses, Employers, Geographic locations, Job titles, Phone numbers",DarkScout
+LimeVPN,2020-10-08,2023-02-06T21:42:01Z,23348,"Domain: limevpn.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+LinkedIn,2012-05-05,2016-05-21T21:35:40Z,164611595,"Domain: linkedin.com; Exposed data: Email addresses, Passwords",DarkScout
+LinkedIn Scraped and Faked Data (2023),2023-11-04,2023-11-07T07:12:02Z,19788753,"Domain: linkedin.com; Exposed data: Email addresses, Genders, Geographic locations, Job titles, Names, Professional skills, Social media profiles",DarkScout
+LinkedIn Scraped Data (2021),2021-04-08,2021-10-02T21:39:21Z,125698496,"Domain: linkedin.com; Exposed data: Education levels, Email addresses, Genders, Geographic locations, Job titles, Names, Social media profiles",DarkScout
+Linux Forums,2018-05-01,2018-06-07T12:55:25Z,275785,"Domain: linuxforums.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Linux Mint,2016-02-21,2016-02-22T01:28:08Z,144989,"Domain: linuxmint.com; Exposed data: Avatars, Dates of birth, Email addresses, Geographic locations, IP addresses, Passwords, Time zones, Website activity",DarkScout
+Little Monsters,2017-01-01,2017-03-07T20:39:08Z,995698,"Domain: littlemonsters.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+LiveAuctioneers,2020-06-19,2020-08-22T04:38:40Z,3385862,"Domain: liveauctioneers.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+LiveJournal,2017-01-01,2020-05-26T22:05:10Z,26372781,"Domain: livejournal.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Livpure,2020-08-29,2021-05-22T01:46:59Z,269552,"Domain: livpure.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases, Salutations",DarkScout
+Lizard Squad,2015-01-16,2015-01-18T01:24:24Z,13451,"Domain: lizardstresser.su; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Locally,2022-10-01,2023-07-10T11:09:43Z,362619,"Domain: locally.com; Exposed data: Email addresses, Partial credit card data, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Lolzteam,2018-05-13,2022-11-06T02:58:23Z,398011,"Domain: lolzteam.net; Exposed data: Email addresses, Usernames",DarkScout
+Lookbook,2012-08-24,2016-11-08T09:03:44Z,1074948,"Domain: lookbook.nu; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Usernames, Website activity",DarkScout
+Lookiero,2024-03-27,2024-08-30T05:23:12Z,4981760,"Domain: lookiero.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Lord of the Rings Online,2013-08-01,2016-03-12T12:46:03Z,1141278,"Domain: lotro.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Lounge Board,2013-08-01,2014-07-06T10:22:01Z,45018,"Domain: loungeboard.net; Exposed data: Email addresses, IP addresses, Names, Passwords, Private messages, Usernames, Website activity",DarkScout
+Lovora,2026-02-25,2026-03-02T07:23:06Z,495556,"Exposed data: Display names, Email addresses, Profile photos",DarkScout
+LuLu,2024-07-06,2024-08-02T02:59:07Z,2796835,"Domain: luluhypermarket.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Lumin PDF,2019-04-01,2019-09-18T05:00:15Z,15453048,"Domain: luminpdf.com; Exposed data: Auth tokens, Email addresses, Genders, Names, Passwords, Spoken languages, Usernames",DarkScout
+Luxottica,2021-03-16,2023-05-19T20:24:45Z,77093812,"Domain: luxottica.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Lyrics Mania,2017-12-21,2018-01-15T06:32:46Z,109202,"Domain: lyricsmania.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Mac Forums,2016-07-03,2018-10-29T23:47:44Z,326714,"Domain: mac-forums.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MacGeneration,2022-01-29,2022-03-03T03:07:19Z,101004,"Domain: macg.co; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Mac-Torrents,2015-10-31,2015-10-31T23:54:26Z,93992,"Domain: mac-torrents.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Madison Square Garden Sports,2026-06-05,2026-06-24T13:02:33Z,9796738,"Domain: msgsports.com; Exposed data: Customer service records, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+MagicDuel,2023-08-02,2023-08-02T23:22:58Z,138443,"Domain: magicduel.com; Exposed data: Email addresses, IP addresses, Nicknames, Passwords",DarkScout
+mail.ru Dump,2014-09-10,2014-09-12T04:50:22Z,16630988,"Domain: mail.ru; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+MajorGeeks,2015-11-15,2016-03-03T02:45:09Z,269548,"Domain: majorgeeks.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MalindoAir,2019-03-01,2023-09-14T08:52:38Z,4328232,"Domain: malindoair.com; Exposed data: Dates of birth, Email addresses, Genders, Loyalty program details, Names, Nationalities, Passport numbers, Phone numbers, Physical addresses, Salutations",DarkScout
+MALL.cz,2017-07-27,2017-09-04T12:46:39Z,735405,"Domain: mall.cz; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+Malwarebytes,2014-11-15,2016-03-09T11:15:43Z,111623,"Domain: malwarebytes.org; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Manchester Airports Group,2026-08-27,2026-09-02T07:36:59Z,8849657,"Domain: magairports.com; Exposed data: Browser user agent details, Email addresses, Geographic locations, IP addresses, Names, Phone numbers, Purchases, Vehicle registration plates",DarkScout
+Manga Traders,2014-06-09,2014-06-10T03:49:45Z,855249,"Domain: mangatraders.com; Exposed data: Email addresses, Passwords",DarkScout
+MangaDex,2021-03-22,2021-04-25T21:38:51Z,2987329,"Domain: mangadex.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MangaFox.me,2016-06-01,2018-03-17T01:43:24Z,1311610,"Domain: mangafox.me; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Mangatoon,2022-05-13,2022-07-06T21:04:25Z,23040238,"Domain: mangatoon.mobi; Exposed data: Auth tokens, Avatars, Email addresses, Genders, Names, Passwords, Social media profiles, Usernames",DarkScout
+Manipulated Caiman,2023-07-16,2023-08-15T07:06:49Z,39901389,Exposed data: Email addresses,DarkScout
+Mappery,2018-12-11,2018-12-18T16:19:50Z,205242,"Domain: mappery.com; Exposed data: Email addresses, Geographic locations, Passwords, Usernames",DarkScout
+Marcus & Millichap,2026-04-12,2026-05-03T22:53:12Z,1837078,"Domain: marcusmillichap.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+MaReads,2025-06-22,2025-07-15T07:13:20Z,74453,"Domain: mareads.com; Exposed data: Dates of birth, Email addresses, Phone numbers, Usernames",DarkScout
+Market Moveis,2023-08-30,2024-09-01T07:22:42Z,28220,"Domain: marketmoveis.pt; Exposed data: Email addresses, Names",DarkScout
+Mashable,2020-06-01,2020-11-10T04:33:56Z,1414677,"Domain: mashable.com; Exposed data: Auth tokens, Email addresses, Genders, Geographic locations, IP addresses, Names, Partial dates of birth, Social media profiles",DarkScout
+Master Deeds,2017-03-14,2017-10-18T11:01:46Z,2257930,"Exposed data: Dates of birth, Deceased statuses, Email addresses, Employers, Ethnicities, Genders, Government issued IDs, Home ownership statuses, Job titles, Names, Nationalities, Phone numbers, Physical addresses",DarkScout
+Mastercard Priceless Specials,2019-08-20,2019-09-01T20:37:49Z,89388,"Domain: specials.mastercard.de; Exposed data: Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Salutations",DarkScout
+Mate1.com,2016-02-29,2016-04-14T23:37:15Z,27393015,"Domain: mate1.com; Exposed data: Astrological signs, Dates of birth, Drinking habits, Drug habits, Education levels, Email addresses, Ethnicities, Fitness levels, Genders, Geographic locations, Income levels, Job titles, Names, Parenting plans, Passwords, Personal descriptions, Physical attributes, Political views, Relationship statuses, Religions, Sexual fetishes, Travel habits, Usernames, Website activity, Work habits",DarkScout
+Mathway,2020-01-13,2020-06-05T23:59:45Z,25692862,"Domain: mathway.com; Exposed data: Device information, Email addresses, Names, Passwords, Social media profiles",DarkScout
+MC2 Data,2024-08-18,2024-12-15T17:47:05Z,2122280,"Exposed data: Email addresses, Names, Passwords",DarkScout
+MCBans,2016-10-27,2017-07-23T05:34:55Z,119948,"Domain: mcbans.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+McGraw Hill,2026-04-10,2026-04-16T01:31:14Z,13500136,"Domain: mheducation.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+McKesson,2026-08-21,2026-09-10T05:45:39Z,6404340,"Domain: mckesson.com; Exposed data: Dates of birth, Email addresses, Employers, Genders, Names, Personal health data, Phone numbers, Physical addresses",DarkScout
+MDPI,2016-08-30,2018-03-25T22:50:36Z,845012,"Domain: mdpi.com; Exposed data: Email addresses, Email messages, IP addresses, Names",DarkScout
+Mecho Download,2013-10-31,2022-08-02T04:04:59Z,437928,"Domain: mechodownload.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Medela,2026-09-07,2026-09-30T11:48:28Z,423947,"Domain: medela.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Salutations, Support tickets",DarkScout
+MediaWorks,2023-03-15,2024-03-22T06:43:09Z,162710,"Domain: mediaworks.co.nz; Exposed data: Dates of birth, Email addresses, Genders, Phone numbers, Physical addresses",DarkScout
+MeetMindful,2020-01-26,2021-01-31T02:59:06Z,1422717,"Domain: meetmindful.com; Exposed data: Dates of birth, Drinking habits, Drug habits, Email addresses, Genders, Geographic locations, IP addresses, Marital statuses, Names, Passwords, Physical attributes, Religions, Sexual orientations, Smoking habits, Social media profiles, Usernames",DarkScout
+MemeChat,2022-06-01,2023-10-29T05:02:56Z,4348570,"Domain: memechat.app; Exposed data: Email addresses, Usernames",DarkScout
+MEO,2020-12-24,2023-04-24T02:39:49Z,8227,"Domain: meoair.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases, Usernames",DarkScout
+MGM Resorts,2019-07-25,2020-02-20T00:52:55Z,3081321,"Domain: mgmresorts.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+MGM Resorts (2022 Update),2019-07-25,2022-05-29T01:43:46Z,24842001,"Domain: mgmresorts.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Miljödata,2025-08-25,2025-09-16T00:10:29Z,870108,"Domain: miljodata.se; Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Names, Phone numbers, Physical addresses",DarkScout
+Mindjolt,2019-03-18,2019-07-13T19:21:12Z,28364826,"Domain: mindjolt.com; Exposed data: Dates of birth, Email addresses, Names",DarkScout
+Minecraft Pocket Edition Forum,2015-05-24,2015-06-30T09:19:43Z,16034,"Domain: minecraftpeforum.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Minecraft World Map,2016-01-15,2016-08-29T01:07:38Z,71081,"Domain: minecraftworldmap.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Minefield,2015-06-28,2016-03-09T08:18:43Z,188343,"Domain: minefield.fr; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Minehut,2019-05-17,2019-09-17T08:27:31Z,396533,"Domain: minehut.com; Exposed data: Email addresses, Passwords",DarkScout
+Minted,2020-05-06,2020-11-03T06:21:01Z,4418182,"Domain: minted.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Misattributed Flipkart Data,2022-09-02,2024-03-12T05:09:11Z,552094,"Exposed data: Email addresses, Geographic locations, Latitude and longitude pairs, Names, Phone numbers; Marked unverified by DarkScout",DarkScout
+Misattributed Habib's Data,2021-08-05,2024-03-10T03:31:15Z,3517679,"Domain: habibs.com.br; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Social media profiles; Marked unverified by DarkScout",DarkScout
+MMG Fusion,2020-12-20,2021-08-07T23:46:32Z,2660295,"Domain: mmgfusion.com; Exposed data: Appointments, Dates of birth, Email addresses, Genders, Marital statuses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+MobiFriends,2020-01-06,2021-05-23T03:16:52Z,3512952,"Domain: mobifriends.com; Exposed data: Dates of birth, Email addresses, Genders, Passwords, Usernames",DarkScout
+MoDaCo,2016-01-01,2016-09-20T07:32:50Z,879703,"Domain: modaco.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Modern Business Solutions,2016-10-08,2016-10-12T09:09:11Z,58843488,"Domain: modbsolutions.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Money Bookers,2009-01-01,2015-11-30T09:21:55Z,4483605,"Domain: moneybookers.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+Moneycontrol,2017-09-07,2021-05-22T22:37:30Z,762874,"Domain: moneycontrol.com; Exposed data: Email addresses, Genders, Geographic locations, Passwords, Phone numbers",DarkScout
+Moody Bible Institute,2026-06-15,2026-07-03T16:03:25Z,2303416,"Domain: moody.edu; Exposed data: Dates of birth, Email addresses, Genders, Marital statuses, Names, Phone numbers, Physical addresses",DarkScout
+Morele.net,2018-10-10,2019-04-20T22:57:28Z,2467304,"Domain: morele.net; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+Mortal Online,2018-06-17,2018-08-31T05:38:46Z,606637,"Domain: mortalonline.com; Exposed data: Email addresses, Names, Passwords, Physical addresses, Usernames",DarkScout
+Movie Forums,2022-11-24,2023-12-08T02:45:49Z,39914,"Domain: movieforums.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MovieBoxPro,2024-04-15,2024-04-30T01:54:06Z,6009014,"Domain: movieboxpro.app; Exposed data: Email addresses, Usernames",DarkScout
+MPGH,2015-10-22,2015-10-26T03:20:20Z,3122898,"Domain: mpgh.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Mr. Green Gaming,2024-03-01,2024-03-03T06:28:42Z,27123,"Domain: mrgreengaming.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Usernames",DarkScout
+MrExcel,2016-12-05,2017-01-22T07:39:17Z,366140,"Domain: mrexcel.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Social connections, Usernames, Website activity",DarkScout
+MSI,2024-07-07,2025-01-17T01:14:17Z,249990,"Domain: msi.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Warranty claims",DarkScout
+mSpy,2015-05-14,2015-05-28T18:09:16Z,699793,Domain: mspy.com; Exposed data: Device usage tracking data,DarkScout
+mSpy (2024),2024-06-09,2024-07-11T19:29:21Z,2394179,"Domain: mspy.com; Exposed data: Email addresses, IP addresses, Names, Photos",DarkScout
+Muah.AI,2024-09-17,2024-10-08T22:05:01Z,1910261,"Domain: muah.ai; Exposed data: AI prompts, Email addresses, Sexual fetishes",DarkScout
+Multiplayer.it,2018-09-01,2024-08-01T08:55:16Z,503957,"Domain: multiplayer.it; Exposed data: Email addresses, Passwords",DarkScout
+Muslim Directory,2014-02-17,2014-02-23T03:09:38Z,37784,"Domain: muslimdirectory.co.uk; Exposed data: Age groups, Email addresses, Employers, Names, Passwords, Phone numbers, Physical addresses, Website activity",DarkScout
+Muslim Match,2016-06-24,2016-06-29T19:08:15Z,149830,"Domain: muslimmatch.com; Exposed data: Chat logs, Email addresses, Geographic locations, IP addresses, Passwords, Private messages, User statuses, Usernames",DarkScout
+My Lovely AI,2026-04-07,2026-04-08T03:40:14Z,106271,"Domain: mylovely.ai; Exposed data: Email addresses, Social media profiles",DarkScout
+MyFHA,2015-02-18,2018-08-09T20:26:35Z,972629,"Domain: myfha.net; Exposed data: Credit status information, Email addresses, Income levels, IP addresses, Loan information, Names, Passwords, Personal descriptions, Physical addresses",DarkScout
+MyFitnessPal,2018-02-01,2019-02-21T19:28:46Z,143606147,"Domain: myfitnesspal.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MyHeritage,2017-10-26,2019-02-20T21:04:04Z,91991358,"Domain: myheritage.com; Exposed data: Email addresses, Passwords",DarkScout
+MyPertamina,2022-11-01,2024-01-27T05:19:27Z,5970416,"Domain: mypertamina.id; Exposed data: Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+myRepoSpace,2015-07-06,2015-07-08T08:44:51Z,252751,"Domain: myrepospace.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+MySpace,2008-07-01,2016-05-31T00:12:29Z,359420698,"Domain: myspace.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Mytheresa,2026-04-12,2026-05-27T05:17:45Z,84108,"Domain: mytheresa.com; Exposed data: Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases, Salutations",DarkScout
+MyVidster (2015),2015-08-15,2015-10-10T07:06:17Z,19863,"Domain: myvidster.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+MyVidster (2025),2025-10-24,2025-10-27T02:40:29Z,3864364,"Domain: myvidster.com; Exposed data: Email addresses, Profile photos, Usernames",DarkScout
+Nameless Malware,2020-01-01,2021-06-09T10:28:14Z,1121484,Exposed data: Email addresses,DarkScout
+NapsGear,2015-10-21,2018-09-10T11:07:00Z,287071,"Domain: napsgear.org; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+National Public Data,2024-04-09,2024-08-13T18:09:46Z,133957569,"Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Names, Phone numbers, Physical addresses; Marked unverified by DarkScout",DarkScout
+Naughty America,2016-03-14,2016-04-24T06:14:42Z,1398630,"Domain: naughtyamerica.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Naz.API,2023-09-20,2024-01-17T13:24:27Z,70840771,"Exposed data: Email addresses, Passwords",DarkScout
+Neiman Marcus,2024-04-14,2024-07-09T19:27:32Z,31152842,"Domain: neimanmarcus.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+NemoWeb,2016-09-04,2018-09-19T03:53:20Z,3472916,"Domain: nemoweb.net; Exposed data: Email addresses, Names",DarkScout
+Neogen,2026-08-29,2026-10-09T07:06:25Z,435963,"Domain: neogen.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Salutations",DarkScout
+Neopets,2013-05-05,2016-07-07T23:00:10Z,26892897,"Domain: neopets.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords, Usernames",DarkScout
+Nestlé,2026-12-07,2026-12-20T07:18:08Z,1048287,"Domain: nestle.com; Exposed data: Email addresses, Employers, Geographic locations, Job titles, Names, Phone numbers",DarkScout
+NetEase,2015-10-19,2016-10-09T06:13:31Z,234842089,"Domain: 163.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Neteller,2010-05-17,2015-11-30T10:26:47Z,3619948,"Domain: neteller.com; Exposed data: Account balances, Dates of birth, Email addresses, Genders, IP addresses, Names, Phone numbers, Physical addresses, Security questions and answers, Website activity",DarkScout
+NetGalley,2020-12-21,2021-02-23T01:38:21Z,1436435,"Domain: netgalley.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Netlog,2012-11-01,2019-07-15T10:25:07Z,49038354,"Domain: netlog.com; Exposed data: Email addresses, Passwords",DarkScout
+NetProspex,2016-09-01,2017-03-15T01:57:04Z,33698126,"Domain: netprospex.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Netshoes,2017-12-07,2017-12-10T04:01:03Z,499836,"Domain: netshoes.com.br; Exposed data: Dates of birth, Email addresses, Names, Purchases",DarkScout
+NextGenUpdate,2014-04-22,2015-06-05T04:12:29Z,1194597,"Domain: nextgenupdate.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Nexus Mods,2013-07-22,2016-01-17T17:18:47Z,5915013,"Domain: nexusmods.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Nihonomaru,2015-12-01,2016-08-30T09:54:55Z,1697282,"Domain: nihonomaru.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Nitro,2020-09-28,2021-01-19T10:45:32Z,77159696,"Domain: gonitro.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+NIUS,2025-07-13,2026-08-23T22:25:44Z,6090,"Domain: nius.de; Exposed data: Bank account numbers, Email addresses, Names, Partial credit card data, Physical addresses, Purchases",DarkScout
+Nival,2016-02-29,2016-03-03T00:32:49Z,1535473,"Domain: nival.com; Exposed data: Avatars, Dates of birth, Email addresses, Genders, Names, Spoken languages, Usernames, Website activity",DarkScout
+Non Nude Girls,2013-05-21,2017-01-25T06:38:36Z,75383,"Domain: nonnudegirls.org; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames, Website activity",DarkScout
+Not Acxiom,2020-06-21,2022-11-22T19:17:40Z,51730831,"Exposed data: Email addresses, IP addresses, Names, Phone numbers, Physical addresses; Marked unverified by DarkScout",DarkScout
+Not SOCRadar,2024-08-03,2024-08-09T09:28:24Z,282478425,Exposed data: Email addresses,DarkScout
+Nulled.ch,2020-05-20,2020-05-24T07:05:43Z,43491,"Domain: nulled.ch; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Nulled.cr,2016-05-06,2016-05-09T11:28:01Z,599080,"Domain: nulled.cr; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+NurseryCam,2021-02-12,2021-02-23T07:58:02Z,10585,Domain: nurserycam.co.uk; Exposed data: Email addresses,DarkScout
+NVIDIA,2022-02-23,2022-03-02T23:50:10Z,71335,"Domain: nvidia.com; Exposed data: Email addresses, Passwords",DarkScout
+Odido,2026-02-12,2026-02-26T23:25:29Z,6077025,"Domain: odido.nl; Exposed data: Bank account numbers, Customer service records, Dates of birth, Driver's licenses, Email addresses, Genders, Government issued IDs, Names, Passport numbers, Phone numbers, Physical addresses",DarkScout
+OGUsers (2019 breach),2018-12-26,2019-05-19T22:45:45Z,161143,"Domain: ogusers.com; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+OGUsers (2020 breach),2020-04-02,2020-04-04T08:27:13Z,263189,"Domain: ogusers.com; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+OGUsers (2021 breach),2021-04-11,2022-05-16T00:40:46Z,348302,"Domain: ogusers.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+OGUsers (2022 breach),2022-07-13,2023-04-14T01:51:23Z,529020,"Domain: ogusers.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+OMGPOP,2013-01-01,2023-11-20T21:20:28Z,7071293,"Domain: omgpop.com; Exposed data: Email addresses, Passwords",DarkScout
+Omnicuris,2025-06-08,2025-07-13T06:00:49Z,215298,"Domain: omnicuris.com; Exposed data: Email addresses, Geographic locations, Names, Phone numbers",DarkScout
+Online Trade (Онлайн Трейд),2022-09-19,2024-03-07T06:51:12Z,3805265,"Domain: onlinetrade.ru; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers",DarkScout
+Onliner Spambot,2017-08-28,2017-08-29T19:25:56Z,711477622,"Exposed data: Email addresses, Passwords",DarkScout
+OnRPG,2016-07-01,2025-05-08T06:29:49Z,1047640,"Domain: onrpg.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Onverse,2016-01-01,2016-09-06T06:28:30Z,800157,"Domain: onverse.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Open CS:GO,2017-11-28,2018-01-15T06:14:55Z,512311,"Domain: opencsgo.com; Exposed data: Avatars, Email addresses, IP addresses, Phone numbers, Physical addresses, Purchases, Social media profiles, Usernames",DarkScout
+Open Subtitles,2021-08-01,2022-01-19T04:51:36Z,6783158,"Domain: opensubtitles.org; Exposed data: Email addresses, Geographic locations, IP addresses, Passwords, Usernames",DarkScout
+Operation Endgame,2024-05-30,2024-05-30T04:19:45Z,16466858,"Exposed data: Email addresses, Passwords",DarkScout
+Operation Endgame 2.0,2025-05-23,2025-05-23T20:47:34Z,15436844,"Exposed data: Email addresses, Passwords",DarkScout
+Operation Endgame 3.0,2025-11-13,2025-11-13T10:23:12Z,2046030,"Exposed data: Email addresses, Passwords",DarkScout
+Operation Endgame 4.0,2026-06-18,2026-06-18T20:08:06Z,4348526,"Exposed data: Email addresses, Passwords",DarkScout
+Orange Romania,2025-02-24,2025-02-27T05:39:42Z,556557,"Domain: orange.ro; Exposed data: Email addresses, Partial credit card data, Phone numbers",DarkScout
+OrderSnapp,2020-06-29,2021-08-08T01:53:33Z,1304447,"Domain: ordersnapp.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers",DarkScout
+Ordine Avvocati di Roma,2019-05-07,2019-05-26T23:24:11Z,41960,"Domain: ordineavvocatiroma.it; Exposed data: Email addresses, Email messages, Geographic locations, Passwords, Phone numbers",DarkScout
+Otelier,2024-07-01,2025-01-18T06:47:39Z,436855,"Domain: otelier.com; Exposed data: Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases, Travel plans",DarkScout
+OVH,2015-05-01,2016-12-27T07:49:12Z,452899,"Domain: ovh.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+OwnedCore,2013-08-01,2016-02-06T02:53:13Z,880331,"Domain: OwnedCore.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Oxfam,2021-01-20,2021-03-02T07:07:00Z,1834006,"Domain: oxfam.org.au; Exposed data: Bank account numbers, Dates of birth, Email addresses, Genders, Names, Partial credit card data, Payment histories, Phone numbers, Physical addresses",DarkScout
+Oz Hair and Beauty,2026-08-15,2026-08-19T03:15:00Z,1988331,"Domain: ozhairandbeauty.com; Exposed data: Email addresses, Geographic locations, Names, Phone numbers, Purchases",DarkScout
+Paddy Power,2010-10-25,2015-10-11T01:26:05Z,590954,"Domain: paddypower.com; Exposed data: Account balances, Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Physical addresses, Security questions and answers, Usernames, Website activity",DarkScout
+Paidwork,2026-03-29,2026-07-19T22:57:18Z,23272765,"Domain: paidwork.com; Exposed data: Bank account numbers, Dates of birth, Device information, Education levels, Email addresses, Financial transactions, Genders, IP addresses, Names, Passwords, Personal interests, Phone numbers, Physical addresses, Profile photos",DarkScout
+Pampling,2020-01-04,2023-08-31T05:09:24Z,383468,"Domain: pampling.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Pandabuy,2024-03-31,2024-04-01T08:34:24Z,1348407,"Domain: pandabuy.com; Exposed data: Email addresses, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+Panera Bread,2026-01-07,2026-01-31T03:19:30Z,5112502,"Domain: panerabread.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Paragon Cheats,2021-05-22,2022-05-14T02:26:40Z,188089,"Domain: paragoncheats.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Usernames",DarkScout
+ParkMobile,2021-03-21,2021-04-30T03:07:24Z,20949825,"Domain: parkmobile.io; Exposed data: Email addresses, Licence plates, Names, Passwords, Phone numbers",DarkScout
+Pass'Sport,2025-12-17,2026-01-18T16:26:12Z,6366133,"Domain: pass.sports.gouv.fr; Exposed data: Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Patreon,2015-10-01,2015-10-02T02:29:20Z,2330382,"Domain: patreon.com; Exposed data: Email addresses, Passwords, Payment histories, Physical addresses, Private messages, Website activity",DarkScout
+PayAsUGym,2016-12-15,2016-12-17T06:45:44Z,400260,"Domain: payasugym.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Partial credit card data, Passwords, Phone numbers, Website activity",DarkScout
+PayHere,2022-03-27,2022-05-02T05:26:25Z,1580249,"Domain: payhere.lk; Exposed data: Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+PaySystem.tech,2022-04-29,2023-10-08T23:07:02Z,1410764,"Domain: paysystem.tech; Exposed data: Credit cards, Email addresses, Purchases; Marked unverified by DarkScout",DarkScout
+Paytm,2020-08-30,2022-07-26T23:17:02Z,3395101,"Domain: paytm.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Income levels, Names, Phone numbers, Purchases; Marked fabricated by DarkScout",DarkScout
+pcTattletale,2024-05-25,2024-05-25T21:38:18Z,138751,"Domain: pctattletale.com; Exposed data: Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, SMS messages, Usernames",DarkScout
+Peatix,2019-01-20,2020-12-06T22:53:53Z,4227907,"Domain: peatix.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+Pemiblanc,2018-04-02,2018-07-09T22:16:26Z,110964206,"Domain: pemiblanc.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+People's Energy,2020-12-16,2021-02-23T03:25:44Z,358822,"Domain: peoplesenergy.co.uk; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+PetFlow,2017-12-09,2020-05-26T02:48:24Z,990919,"Domain: petflow.com; Exposed data: Email addresses, Passwords",DarkScout
+Phished Data via CERT Poland,2023-02-25,2023-08-31T05:53:44Z,67943,"Exposed data: Email addresses, Passwords",DarkScout
+Phoenix,2021-06-05,2023-10-17T02:27:58Z,74776,"Domain: phoenixim.ddns.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Phone House España,2021-04-08,2021-04-22T05:59:07Z,5223350,"Domain: phonehouse.es; Exposed data: Dates of birth, Email addresses, Genders, Names, Nationalities, Phone numbers, Physical addresses",DarkScout
+PHP Freaks,2015-10-27,2015-10-30T14:19:52Z,173891,"Domain: phpfreaks.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Pi-hole,2025-07-30,2025-07-31T22:46:38Z,29926,"Domain: pi-hole.net; Exposed data: Email addresses, Names",DarkScout
+Piping Rock,2024-04-24,2024-04-26T01:13:39Z,2103100,"Domain: pipingrock.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Pitney Bowes,2026-04-20,2026-04-27T22:52:07Z,8243989,"Domain: pitneybowes.com; Exposed data: Email addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Pixel Federation,2013-12-04,2013-12-06T00:00:00Z,38108,"Domain: pixelfederation.com; Exposed data: Email addresses, Passwords",DarkScout
+Pixlr,2020-10-07,2021-02-01T03:40:29Z,1906808,"Domain: pixlr.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Social media profiles",DarkScout
+piZap,2017-12-07,2019-07-16T05:43:27Z,41817893,"Domain: pizap.com; Exposed data: Email addresses, Genders, Geographic locations, Names, Passwords, Social media profiles, Usernames, Website activity",DarkScout
+Planet Calypso,2019-07-01,2020-01-12T09:48:57Z,62261,"Domain: planetcalypsoforum.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Planet Ice,2023-01-14,2023-01-31T02:00:53Z,240488,"Domain: planet-ice.co.uk; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Playbook,2020-10-19,2021-10-11T23:39:05Z,50538,"Domain: playbook.vc; Exposed data: Email addresses, Job titles, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+PlayCyberGames,2023-08-09,2023-08-31T02:22:55Z,3681753,"Domain: playcybergames.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Plex,2015-07-02,2016-02-08T01:35:48Z,327314,"Domain: plex.tv; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Pluto TV,2018-10-12,2020-12-05T22:27:36Z,3225080,"Domain: pluto.tv; Exposed data: Dates of birth, Device information, Email addresses, Genders, IP addresses, Names, Passwords, Social media profiles, Usernames",DarkScout
+PoinCampus,2024-11-14,2025-02-04T00:29:41Z,89116,"Domain: poincampus.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers",DarkScout
+Pokébip,2015-07-28,2016-09-09T04:43:00Z,657001,"Domain: pokebip.com; Exposed data: Email addresses, IP addresses, Passwords, Time zones, Usernames, Website activity",DarkScout
+Pokémon Creed,2014-08-08,2014-08-10T00:03:59Z,116465,"Domain: pokemoncreed.net; Exposed data: Email addresses, Genders, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Pokémon Negro,2016-10-01,2017-01-03T20:45:24Z,830155,"Domain: pokemonnegro.com; Exposed data: Email addresses, IP addresses, Passwords",DarkScout
+PoliceOne,2014-07-01,2017-11-15T07:57:11Z,709926,"Domain: policeone.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Polish Credentials,2023-05-29,2023-05-30T23:13:32Z,1204870,"Exposed data: Email addresses, Passwords",DarkScout
+Poshmark,2018-05-16,2019-09-02T03:36:05Z,36395491,"Domain: poshmark.com; Exposed data: Email addresses, Genders, Geographic locations, Names, Passwords, Usernames",DarkScout
+Powerbot,2014-09-01,2017-07-01T16:12:37Z,503501,"Domain: powerbot.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+PPCGeeks,2016-08-19,2022-07-18T22:20:50Z,492518,"Domain: ppcgeeks.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Preen.Me,2020-05-25,2022-05-26T00:58:43Z,236105,"Domain: preen.me; Exposed data: Email addresses, Names, Social media profiles, Usernames",DarkScout
+ProctorU,2020-06-26,2020-08-06T09:37:17Z,444453,"Domain: proctoru.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Programming Forums,2015-12-01,2017-07-01T16:42:46Z,707432,"Domain: programmingforums.org; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Promo,2020-06-22,2020-07-26T02:44:11Z,14610585,"Domain: promo.com; Exposed data: Email addresses, Genders, IP addresses, Names, Passwords",DarkScout
+Promofarma,2019-08-03,2020-11-01T07:11:46Z,1277761,"Domain: promofarma.com; Exposed data: Email addresses, Names",DarkScout
+PropTiger,2018-01-30,2020-03-24T07:21:44Z,2156921,"Domain: proptiger.com; Exposed data: Dates of birth, Device information, Email addresses, Genders, IP addresses, Names, Passwords",DarkScout
+Prosper,2025-09-01,2025-10-16T00:03:21Z,17605276,"Domain: prosper.com; Exposed data: Browser user agent details, Credit status information, Dates of birth, Email addresses, Employment statuses, Government issued IDs, Income levels, IP addresses, Names, Physical addresses",DarkScout
+Protemps,2021-10-04,2021-12-20T02:36:08Z,49591,"Domain: protemps.com.sg; Exposed data: Email addresses, Genders, Job applications, Marital statuses, Names, Nationalities, Passport numbers, Passwords, Phone numbers, Physical addresses, Religions, Salutations",DarkScout
+Provecho,2026-01-30,2026-03-03T06:40:50Z,712904,"Domain: provecho.bio; Exposed data: Email addresses, Usernames",DarkScout
+PS3Hax,2015-07-01,2016-02-07T04:44:49Z,447410,"Domain: ps3hax.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+PSP ISO,2015-09-25,2017-01-29T07:28:23Z,1274070,"Domain: pspiso.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+PSX-Scene,2015-02-01,2016-02-07T03:46:46Z,341118,"Domain: psx-scene.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Public Business Data,2021-08-19,2023-10-09T07:05:10Z,27917714,"Domain: bvdinfo.com; Exposed data: Dates of birth, Email addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Qakbot,2023-08-29,2023-08-29T19:40:03Z,6431319,"Exposed data: Email addresses, Passwords",DarkScout
+Qatar National Bank,2015-07-01,2016-05-01T01:06:35Z,88678,"Domain: qnb.com; Exposed data: Bank account numbers, Customer feedback, Dates of birth, Financial transactions, Genders, Geographic locations, Government issued IDs, IP addresses, Marital statuses, Names, Passwords, Phone numbers, Physical addresses, PINs, Security questions and answers, Spoken languages",DarkScout
+QIP,2011-06-01,2017-01-08T22:23:19Z,26183992,"Domain: qip.ru; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Qraved,2021-07-09,2025-04-09T15:43:51Z,984519,"Domain: qraved.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers",DarkScout
+Quantum Booter,2014-03-18,2015-04-04T06:40:05Z,48592,"Domain: quantumbooter.net; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+Questel,2026-08-01,2026-09-01T04:49:35Z,1226209,"Domain: questel.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Support tickets",DarkScout
+QuestionPro,2022-05-21,2022-08-05T00:05:34Z,22229637,"Domain: questionpro.com; Exposed data: Browser user agent details, Email addresses, IP addresses, Survey results",DarkScout
+Quidd,2019-07-01,2020-06-24T11:05:34Z,3805863,"Domain: quidd.co; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+QuinStreet,2015-12-14,2016-12-17T07:44:31Z,4907802,"Domain: quinstreet.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Quitbro,2026-02-17,2026-03-02T05:27:11Z,22874,"Domain: quitbro.app; Exposed data: Email addresses, Partial dates of birth, Usernames",DarkScout
+R2 (2017 forum breach),2017-01-01,2017-04-25T11:04:29Z,1023466,"Domain: r2games.com; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+R2Games,2015-11-01,2016-02-09T12:20:35Z,22281337,"Domain: r2games.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Raaga,2025-12-15,2026-01-19T17:33:46Z,10225145,"Domain: raaga.com; Exposed data: Ages, Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords",DarkScout
+RaidForums,2020-09-24,2023-05-31T01:43:34Z,478604,"Domain: raidforums.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+RailYatri,2022-12-26,2023-12-05T07:17:53Z,23209732,"Domain: railyatri.in; Exposed data: Email addresses, Genders, Names, Phone numbers, Purchases",DarkScout
+Ralph Lauren,2026-06-11,2026-06-18T22:48:34Z,139903,"Domain: ralphlauren.com; Exposed data: Age groups, Email addresses, Genders, Names, Phone numbers",DarkScout
+Rambler,2014-03-01,2016-11-01T09:33:34Z,91436280,"Domain: rambler.ru; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+RankWatch,2016-11-19,2017-11-03T07:04:08Z,7445067,"Domain: rankwatch.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers",DarkScout
+Raychat,2021-01-31,2021-07-04T00:52:38Z,938981,"Domain: raychat.ir; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Passwords",DarkScout
+Rbx.Rocks,2018-08-06,2018-11-07T13:26:42Z,149958,"Domain: rbx.rocks; Exposed data: Email addresses, Names, Passwords",DarkScout
+Read Novel,2019-05-01,2022-05-16T08:41:14Z,22424472,"Domain: readnovel.com; Exposed data: Email addresses, Genders, Passwords, Phone numbers, Usernames; Marked unverified by DarkScout",DarkScout
+Real Estate Mogul,2016-09-06,2018-09-24T05:08:57Z,307768,"Domain: realestatemogul.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+RealDudesInc,2022-10-22,2023-02-19T04:52:21Z,101543,"Domain: realdudesinc.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Reborn Gaming,2026-04-30,2026-05-04T03:43:06Z,126,"Domain: reborngaming.net; Exposed data: Email addresses, IP addresses",DarkScout
+RedDoorz,2020-09-04,2022-01-28T03:44:12Z,5890277,"Domain: reddoorz.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Occupations, Passwords, Phone numbers",DarkScout
+RedLine Stealer,2021-12-05,2021-12-30T05:24:21Z,441657,"Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Regpack,2016-05-20,2016-09-13T04:35:05Z,104977,"Domain: bluesnap.com; Exposed data: Browser user agent details, Credit card CVV, Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+Reincubate,2017-05-11,2020-10-29T06:01:21Z,616146,"Domain: reincubate.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+RentoMojo,2023-04-15,2023-05-10T22:36:01Z,2185697,"Domain: rentomojo.com; Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Names, Passport numbers, Passwords, Phone numbers, Purchases, Social media profiles",DarkScout
+Republican Party of Texas,2021-09-11,2021-10-06T07:44:39Z,72596,"Domain: texasgop.org; Exposed data: Browser user agent details, Email addresses, Geographic locations, IP addresses, Names",DarkScout
+Retina-X,2017-02-23,2017-04-30T01:51:55Z,71153,"Domain: retinax.com; Exposed data: Email addresses, Passwords",DarkScout
+ReverbNation,2014-01-01,2017-10-05T06:56:23Z,7040725,"Domain: reverbnation.com; Exposed data: Email addresses, Passwords",DarkScout
+Rightbiz,2023-07-09,2023-08-10T22:11:35Z,65376,"Domain: rightdev.co.uk; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+RingCentral,2026-07-27,2026-08-13T10:54:40Z,1596490,"Domain: ringcentral.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+River City Media Spam List,2017-01-01,2017-03-08T23:49:53Z,393430309,"Domain: rivercitymediaonline.com; Exposed data: Email addresses, IP addresses, Names, Physical addresses",DarkScout
+Robinhood,2021-11-03,2022-03-03T22:47:32Z,5003937,Domain: robinhood.com; Exposed data: Email addresses,DarkScout
+Robinsons Malls,2024-06-01,2025-06-25T14:22:15Z,195597,"Domain: robinsonsmalls.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Phone numbers",DarkScout
+Roblox,2016-07-31,2023-07-23T03:51:55Z,52458,"Domain: roblox.com; Exposed data: Account balances, Email addresses, IP addresses, Purchases, Usernames",DarkScout
+Roblox Developer Conference (2023),2020-12-18,2023-07-18T21:06:48Z,3943,"Domain: rdcglobal.com; Exposed data: Clothing sizes, Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+Roll20,2018-12-26,2019-07-19T14:26:05Z,3994436,"Domain: roll20.net; Exposed data: Email addresses, IP addresses, Names, Partial credit card data, Passwords",DarkScout
+Romwe,2018-06-01,2021-01-18T09:15:42Z,19531820,"Domain: romwe.com; Exposed data: Geographic locations, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Rosebutt Board,2016-05-09,2016-05-10T07:37:46Z,107303,"Domain: rosebuttboard.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Royal Enfield,2019-01-01,2022-03-31T21:13:58Z,420873,"Domain: royalenfield.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Social media profiles, Vehicle details",DarkScout
+RuneScape Boards,2011-12-26,2026-03-23T21:40:06Z,222762,"Domain: rsboards.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Russian America,2017-01-01,2018-09-13T04:48:08Z,182717,"Domain: russianamerica.com; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+Salvadoran Citizens,2024-04-02,2024-04-10T22:25:03Z,946989,"Exposed data: Dates of birth, Email addresses, Government issued IDs, Names, Phone numbers, Physical addresses, Profile photos",DarkScout
+Samsung Germany Customer Tickets,2025-03-30,2025-04-13T00:24:36Z,216333,"Domain: samsung.de; Exposed data: Email addresses, Names, Physical addresses, Purchases, Salutations, Shipment tracking numbers, Support tickets",DarkScout
+SaverSpy,2018-09-18,2018-09-25T10:59:05Z,2457420,"Exposed data: Email addresses, Genders, Names, Physical addresses",DarkScout
+SC Daily Phone Spam List,2015-04-14,2016-11-24T06:04:34Z,32939105,"Domain: data4marketers.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Physical addresses",DarkScout
+Scentbird,2020-06-22,2020-07-30T00:11:15Z,5814988,"Domain: scentbird.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Password strengths, Passwords",DarkScout
+schenkYOU,2024-08-15,2024-12-19T13:26:26Z,237349,"Domain: schenkyou.de; Exposed data: Dates of birth, Email addresses, Names, Passwords",DarkScout
+Scholastic,2025-01-08,2025-01-13T01:55:39Z,4247768,"Domain: scholastic.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+School District 42,2023-01-15,2023-02-02T05:27:50Z,18850,"Domain: sd42.ca; Exposed data: Email addresses, Names",DarkScout
+Scuf Gaming,2015-06-05,2026-03-26T05:31:26Z,128683,"Domain: scufgaming.com; Exposed data: Display names, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Seedpeer,2015-07-12,2016-03-09T02:49:28Z,281924,"Domain: seedpeer.eu; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Senior Dating,2024-11-23,2024-12-09T12:38:50Z,765517,"Domain: seniordating.app; Exposed data: Bios, Dates of birth, Drinking habits, Education levels, Email addresses, Genders, Geographic locations, Latitude and longitude pairs, Occupations, Profile photos, Relationship statuses, Smoking habits, Social media profiles",DarkScout
+Sephora,2017-01-09,2019-10-06T15:14:12Z,780073,"Domain: sephora.com.au; Exposed data: Dates of birth, Email addresses, Ethnicities, Genders, Names, Physical attributes",DarkScout
+ServerPact,2016-01-01,2016-09-06T04:21:06Z,73587,"Domain: serverpact.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+SevenRooms,2022-12-11,2023-08-24T21:49:00Z,1205385,"Domain: sevenrooms.com; Exposed data: Email addresses, Names, Purchases",DarkScout
+Shadi.com,2016-07-09,2022-07-20T07:07:31Z,2021984,"Domain: shadi.com; Exposed data: Email addresses, Passwords",DarkScout
+Shadow,2023-09-28,2024-08-11T00:06:02Z,543295,"Domain: shadow.tech; Exposed data: Dates of birth, Email addresses, Names, Physical addresses",DarkScout
+Sharecare,2026-08-12,2026-10-12T23:28:32Z,318185,"Domain: sharecare.com; Exposed data: Dates of birth, Email addresses, Employers, Genders, Government issued IDs, Job titles, Marital statuses, Names, Phone numbers, Physical addresses",DarkScout
+ShareThis,2018-07-09,2019-03-03T06:31:39Z,40960499,"Domain: sharethis.com; Exposed data: Dates of birth, Email addresses, Names, Passwords",DarkScout
+SHEIN,2018-06-01,2019-07-17T13:59:41Z,39086762,"Domain: shein.com; Exposed data: Email addresses, Passwords",DarkScout
+Shitexpress,2022-08-08,2022-08-16T22:40:35Z,23817,"Domain: shitexpress.com; Exposed data: Email addresses, IP addresses, Names, Physical addresses, Private messages, Purchases",DarkScout
+ShockGore,2020-08-11,2022-01-20T00:07:47Z,73944,"Domain: shockgore.com; Exposed data: Email addresses, Genders, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Shoe Zone,2024-06-28,2024-08-05T22:13:35Z,46140,"Domain: shoezone.com; Exposed data: Email addresses, Names, Partial credit card data, Physical addresses, Purchases",DarkScout
+ShopBack,2020-09-17,2021-04-25T05:41:24Z,20529819,"Domain: shopback.com; Exposed data: Email addresses, Geographic locations, Names, Passwords, Phone numbers",DarkScout
+Shopper+,2020-09-14,2023-03-11T07:20:20Z,878290,"Domain: shopperplus.ca; Exposed data: Dates of birth, Email addresses, Genders, Names, Phone numbers, Physical addresses, Spoken languages",DarkScout
+Short Édition,2021-06-26,2021-07-19T04:49:43Z,505466,"Domain: short-edition.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Social media profiles, Usernames",DarkScout
+Shotbow,2016-05-09,2017-10-29T23:53:20Z,1052753,"Domain: shotbow.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+SirHurt,2021-04-23,2022-05-24T05:06:08Z,90655,"Domain: sirhurt.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+SitePoint,2020-06-20,2022-08-17T08:21:50Z,1021790,"Domain: sitepoint.com; Exposed data: Bios, Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+SkTorrent,2016-02-19,2016-02-23T03:30:49Z,117070,"Domain: sktorrent.eu; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Slickwraps,2020-02-16,2020-02-22T19:20:00Z,857611,"Domain: slickwraps.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+SlideTeam,2021-04-06,2023-01-07T01:05:24Z,1464271,"Domain: slideteam.net; Exposed data: Email addresses, Names, Passwords",DarkScout
+Smogon,2017-09-10,2018-04-11T00:12:09Z,386489,"Domain: smogon.com; Exposed data: Email addresses, Genders, Geographic locations, Passwords, Usernames, Website activity",DarkScout
+Snail,2015-03-14,2019-07-27T16:24:09Z,1410899,"Domain: snail.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Snapchat,2014-01-01,2014-01-02T00:00:00Z,4609615,"Domain: snapchat.com; Exposed data: Geographic locations, Phone numbers, Usernames",DarkScout
+SoarGames,2019-12-16,2023-12-03T06:56:13Z,4774445,"Domain: soargames.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Social Engineered,2019-06-13,2019-06-23T20:46:39Z,89392,"Domain: socialengineered.net; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+Società Italiana degli Autori ed Editori,2018-11-03,2018-11-07T04:31:14Z,14609,"Domain: siae.it; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers",DarkScout
+SongTrivia2,2026-04-02,2026-04-04T01:59:01Z,291739,"Domain: songtrivia2.io; Exposed data: Auth tokens, Avatars, Email addresses, Names, Passwords, Usernames",DarkScout
+Sonicbids,2019-12-30,2020-08-18T07:39:37Z,751700,"Domain: sonicbids.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Sony,2011-06-02,2013-12-04T00:00:00Z,37103,"Domain: sony.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Sound Radix,2026-03-25,2026-03-26T00:06:29Z,292993,"Domain: soundradix.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+SoundCloud,2025-12-15,2026-01-27T01:13:16Z,29815722,"Domain: soundcloud.com; Exposed data: Avatars, Email addresses, Geographic locations, Names, Profile statistics, Usernames",DarkScout
+Soundwave,2015-07-16,2017-03-17T22:36:34Z,130705,"Domain: soundwave.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords, Social connections",DarkScout
+Special K Data Feed Spam List,2015-10-07,2016-11-24T00:18:27Z,30741620,"Domain: data4marketers.com; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Names, Physical addresses",DarkScout
+Speedio,2024-12-24,2025-01-30T07:14:40Z,27501041,"Domain: speedio.com.br; Exposed data: Company names, Email addresses, Phone numbers, Physical addresses; Marked unverified by DarkScout",DarkScout
+Sphero,2023-09-09,2023-10-20T07:16:25Z,832255,"Domain: sphero.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names, Usernames",DarkScout
+Spirol,2014-02-22,2014-02-22T20:47:56Z,55622,"Domain: spirol.com; Exposed data: Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+SplitVPN,2026-07-21,2026-08-01T05:29:26Z,865336,"Domain: splitvpn.io; Exposed data: Device information, Email addresses, Geographic locations, IP addresses, Partial credit card data",DarkScout
+Sport 2000,2024-04-18,2024-08-28T06:56:12Z,3189643,"Domain: sport2000.fr; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses, Purchases, Salutations",DarkScout
+Spoutible,2024-01-31,2024-02-05T07:33:00Z,207114,"Domain: spoutible.com; Exposed data: Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Usernames",DarkScout
+SpyFone,2018-08-16,2018-08-24T04:36:24Z,44109,"Domain: spyfone.com; Exposed data: Audio recordings, Browsing histories, Device information, Email addresses, Geographic locations, IMEI numbers, IP addresses, Names, Passwords, Photos, SMS messages",DarkScout
+Spyic,2025-02-14,2025-02-20T23:12:38Z,875999,Domain: spyic.com; Exposed data: Email addresses,DarkScout
+Spytech,2024-06-04,2024-07-30T03:30:44Z,5645,"Domain: spytech-web.com; Exposed data: Browsing histories, Device information, Email addresses, Names, Passwords, Purchases, Usernames",DarkScout
+SpyX,2024-06-24,2025-03-19T22:34:18Z,1977011,"Domain: spyx.com; Exposed data: Device information, Email addresses, Geographic locations, IP addresses, Passwords",DarkScout
+Spyzie,2024-02-22,2025-02-27T22:57:21Z,518643,Domain: spyzie.io; Exposed data: Email addresses,DarkScout
+Stalker Online,2020-05-05,2024-10-31T20:11:33Z,1385472,"Domain: stalker.so; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Staminus,2016-03-11,2017-10-05T03:58:50Z,26815,"Domain: staminus.net; Exposed data: Credit cards, Email addresses, IP addresses, Passwords, Support tickets, Usernames",DarkScout
+StarNet,2015-02-26,2015-04-11T06:35:46Z,139395,"Domain: starnet.md; Exposed data: Customer interactions, Dates of birth, Email addresses, Genders, IP addresses, MAC addresses, Names, Passport numbers, Passwords, Phone numbers",DarkScout
+START,2021-06-01,2022-08-30T02:48:30Z,7455386,"Domain: start.film; Exposed data: Email addresses, Geographic locations, Names, Passwords",DarkScout
+StarTribune,2019-10-10,2020-10-30T23:30:39Z,2192857,"Domain: startribune.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Physical addresses, Usernames",DarkScout
+Stealer Logs Posted to Telegram,2024-07-18,2024-08-01T05:38:53Z,26105473,"Exposed data: Email addresses, Passwords",DarkScout
+"Stealer Logs, Jan 2025",2025-01-13,2025-01-13T19:41:58Z,71039833,"Exposed data: Email addresses, Passwords",DarkScout
+Ster-Kinekor,2017-03-09,2017-03-13T10:13:16Z,1619544,"Domain: sterkinekor.co.za; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Spoken languages",DarkScout
+StockX,2019-07-26,2019-08-10T15:34:08Z,6840339,"Domain: stockx.com; Exposed data: Email addresses, Names, Passwords, Physical addresses, Purchases, Usernames",DarkScout
+Storenvy,2019-04-04,2025-02-16T08:31:34Z,11052071,"Domain: storenvy.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Usernames",DarkScout
+StoryBird,2015-08-07,2021-02-02T00:39:58Z,1047200,"Domain: storybird.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Straffic,2020-02-14,2020-02-27T19:28:29Z,48580249,"Domain: straffic.io; Exposed data: Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+Stratfor,2011-12-24,2013-12-04T00:00:00Z,859777,"Domain: stratfor.com; Exposed data: Credit cards, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+StreamCraft,2020-07-06,2024-10-27T21:01:08Z,1772620,"Domain: streamcraft.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+StreetEasy,2016-06-28,2019-10-06T18:18:50Z,988230,"Domain: streeteasy.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Stripchat,2021-11-05,2022-08-31T06:17:42Z,10001355,"Domain: stripchat.com; Exposed data: Email addresses, IP addresses, Usernames",DarkScout
+Stronghold Kingdoms,2018-07-04,2019-07-21T15:36:01Z,5187305,"Domain: strongholdkingdoms.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+SubaGames,2016-11-01,2021-08-25T06:39:28Z,6137666,"Domain: subagames.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Substack,2025-10-23,2026-02-06T23:33:22Z,663121,"Domain: substack.com; Exposed data: Email addresses, Phone numbers",DarkScout
+SUCCESS,2026-03-04,2026-04-01T06:51:14Z,253510,"Domain: success.com; Exposed data: Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases",DarkScout
+Sumo Torrent,2014-06-21,2016-03-09T01:23:23Z,285191,"Domain: sumotorrent.sx; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Sundry Files,2022-01-21,2023-03-31T04:51:11Z,274461,"Domain: sundryfiles.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Suno,2025-11-25,2026-07-20T19:49:51Z,55282226,"Domain: suno.com; Exposed data: Email addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+SuperDraft,2024-10-27,2025-01-12T05:43:05Z,300187,"Domain: superdraft.io; Exposed data: Dates of birth, Email addresses, Geographic locations, Latitude and longitude pairs, Passwords, Purchases, Usernames",DarkScout
+SuperVPN & GeckoVPN,2021-02-25,2021-02-28T22:30:29Z,20339937,"Exposed data: Device information, Device serial numbers, Email addresses, Geographic locations, IMSI numbers, Login histories",DarkScout
+SurveyLama,2024-02-01,2024-04-02T23:04:58Z,4426879,"Domain: surveylama.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+SvenskaMagic,2015-07-01,2018-08-30T05:05:04Z,30327,"Domain: svenskamagic.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+SweClockers.com,2015-04-01,2017-03-22T02:01:20Z,254867,"Domain: sweclockers.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Switch,2024-10-01,2024-10-05T20:18:44Z,5397,"Domain: switchit.hu; Exposed data: Email addresses, Job applications, Names, Social media profiles",DarkScout
+SwordFantasy,2017-01-20,2024-03-26T08:31:58Z,2690657,"Domain: swordfantasy.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Swvl,2020-06-23,2020-07-31T06:24:42Z,4195918,"Domain: swvl.com; Exposed data: Email addresses, Names, Partial credit card data, Passwords, Phone numbers, Profile photos",DarkScout
+Synthient Credential Stuffing Threat Data,2025-04-11,2025-11-06T04:58:49Z,1957476021,"Exposed data: Email addresses, Passwords",DarkScout
+Synthient Stealer Log Threat Data,2025-04-11,2025-10-21T19:14:38Z,182962095,"Exposed data: Email addresses, Passwords",DarkScout
+Sysco,2026-06-15,2026-06-28T15:57:29Z,2691852,"Domain: sysco.com; Exposed data: Customer feedback, Email addresses, Employers, Job titles, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+T2,2024-04-17,2024-04-22T06:17:17Z,94584,"Domain: t2tea.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases, Salutations",DarkScout
+TaiLieu,2019-11-24,2020-05-03T23:48:08Z,7327477,"Domain: tailieu.vn; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Passwords, Phone numbers, Usernames",DarkScout
+Tamodo,2020-02-28,2020-03-24T23:47:43Z,494945,"Domain: tamodo.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords",DarkScout
+Tangerine,2024-02-18,2024-02-28T01:42:43Z,243462,"Domain: tangerinetelecom.com.au; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Salutations",DarkScout
+Taobao,2012-01-01,2016-10-08T10:53:23Z,21149008,"Domain: taobao.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+TAP Air Portugal,2022-08-25,2022-09-23T05:33:05Z,6083479,"Domain: flytap.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Nationalities, Phone numbers, Physical addresses, Salutations, Spoken languages",DarkScout
+Tappware,2024-04-23,2024-05-09T00:34:12Z,94734,"Domain: tappware.com; Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Job titles, Names, Phone numbers, Physical addresses, Religions",DarkScout
+Taringa,2017-08-01,2018-04-19T10:11:37Z,27971100,"Domain: taringa.net; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Team SoloMid,2014-12-22,2016-03-09T13:04:08Z,442166,"Domain: solomid.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Technic,2018-11-30,2018-12-04T02:32:35Z,265410,"Domain: technicpack.net; Exposed data: Chat logs, Email addresses, IP addresses, Passwords, Private messages, Time zones",DarkScout
+Teespring,2020-04-01,2021-06-25T06:58:48Z,8234193,"Domain: teespring.com; Exposed data: Email addresses, Geographic locations, Names, Social media profiles",DarkScout
+TehetségKapu,2025-03-26,2025-05-01T06:55:54Z,54357,"Domain: tehetsegkapu.hu; Exposed data: Email addresses, Names, Usernames",DarkScout
+Telecom Regulatory Authority of India,2015-04-27,2015-04-27T11:21:59Z,107776,"Domain: trai.gov.in; Exposed data: Email addresses, Email messages",DarkScout
+Teracod,2016-05-28,2016-08-22T11:21:27Z,97151,"Domain: teracod.org; Exposed data: Avatars, Email addresses, IP addresses, Passwords, Payment histories, Private messages, Usernames, Website activity",DarkScout
+Terravision,2023-02-01,2023-04-23T03:50:37Z,2075625,"Domain: terravision.eu; Exposed data: Dates of birth, Email addresses, Geographic locations, Names, Passwords, Phone numbers",DarkScout
+Tesco,2014-02-12,2014-02-13T21:19:24Z,2239,"Domain: tesco.com; Exposed data: Email addresses, Passwords, Reward program balances",DarkScout
+TGBUS,2017-09-01,2018-04-28T02:02:29Z,10371766,"Domain: tgbus.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+The Botting Network,2012-08-12,2025-12-18T01:33:47Z,96320,"Domain: thebotnet.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+The Candid Board,2015-09-03,2017-01-22T08:33:43Z,178201,"Domain: thecandidboard.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Passwords, Usernames, Website activity",DarkScout
+The Club Penguin Experience,2024-10-14,2024-10-26T05:21:55Z,6342,"Domain: thecpexperience.com; Exposed data: Age groups, Email addresses, Password hints, Passwords, Usernames",DarkScout
+The Fappening,2015-12-01,2016-04-13T01:08:20Z,179030,"Domain: thefappening.so; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+The Fly on the Wall,2017-12-31,2018-01-15T06:42:31Z,84011,"Domain: theflyonthewall.com; Exposed data: Age groups, Credit cards, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Purchases, Usernames",DarkScout
+The Halloween Spot,2019-09-27,2020-03-16T05:20:32Z,10653,"Domain: thehalloweenspot.com; Exposed data: Email addresses, IP addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+The Heritage Foundation,2024-07-09,2024-07-10T06:51:28Z,72004,"Domain: heritage.org; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+The Kodi Foundation,2023-02-16,2023-04-13T05:01:41Z,400635,"Domain: kodi.tv; Exposed data: Browser user agent details, Dates of birth, Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+The Post Millennial,2024-05-02,2024-05-10T01:55:22Z,56973345,"Domain: thepostmillennial.com; Exposed data: Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+The Real World,2024-11-15,2024-11-22T21:55:44Z,324382,"Domain: therealworld.net; Exposed data: Chat logs, Email addresses, Usernames",DarkScout
+TheGradCafe,2023-02-26,2023-03-24T04:12:17Z,310975,"Domain: thegradcafe.com; Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Thermomix Recipe World Forum,2025-01-30,2025-02-06T20:20:40Z,3123439,"Domain: rezeptwelt.de; Exposed data: Bios, Dates of birth, Email addresses, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+TheSqua.re,2025-06-27,2025-08-27T03:59:00Z,107041,"Domain: thesqua.re; Exposed data: Email addresses, Geographic locations, Names, Phone numbers",DarkScout
+TheTVDB.com,2017-11-21,2018-01-29T07:50:12Z,181871,"Domain: thetvdb.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Thingiverse,2020-10-13,2021-10-14T10:02:04Z,228102,"Domain: thingiverse.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Physical addresses, Usernames",DarkScout
+ThisHabbo Forum,2014-01-01,2015-03-28T05:35:28Z,612414,"Domain: thishabboforum.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Tianya,2011-12-26,2016-06-30T03:39:05Z,29020808,"Domain: tianya.cn; Exposed data: Email addresses, Names, Usernames",DarkScout
+Tibber,2024-11-10,2024-12-14T06:49:41Z,50002,"Domain: tibber.com; Exposed data: Email addresses, Geographic locations, Names, Purchases",DarkScout
+Ticketcounter,2021-02-22,2021-03-01T22:37:54Z,1921722,"Domain: ticketcounter.nl; Exposed data: Bank account numbers, Dates of birth, Email addresses, Genders, IP addresses, Names, Payment histories, Phone numbers, Physical addresses",DarkScout
+Ticketek,2024-05-31,2024-06-28T01:17:02Z,17643173,"Domain: ticketek.com.au; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Salutations",DarkScout
+Ticketfly,2018-05-31,2018-06-03T06:14:14Z,26151608,"Domain: ticketfly.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Tigo,2023-03-31,2023-07-24T23:25:32Z,700394,"Domain: tigo.chat; Exposed data: Device information, Email addresses, Genders, Geographic locations, IP addresses, Names, Private messages, Profile photos, Usernames",DarkScout
+TISZA Világ,2025-10-06,2025-11-08T09:45:55Z,198520,"Domain: tiszavilag.hu; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Usernames",DarkScout
+TNAFlix,2022-06-01,2024-10-30T23:01:03Z,1374344,"Domain: tnaflix.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Tokopedia,2020-04-17,2020-05-02T23:45:21Z,71443698,"Domain: tokopedia.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords",DarkScout
+Too Lost,2026-11-02,2026-11-20T19:17:16Z,724323,"Domain: toolost.com; Exposed data: Dates of birth, Driver's licenses, Email addresses, Government issued IDs, IP addresses, Names, Partial credit card data, Passport numbers, Passwords, Payment histories, Physical addresses, Places of birth, Social media profiles, Usernames",DarkScout
+ToonDoo,2019-08-21,2019-11-11T06:19:53Z,6002694,"Domain: toondoo.com; Exposed data: Email addresses, Genders, Geographic locations, IP addresses, Passwords, Usernames",DarkScout
+Torrent Invites,2013-12-12,2017-03-22T01:14:11Z,352120,"Domain: torrent-invites.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Toumei,2023-10-18,2023-10-27T07:16:19Z,76682,"Domain: toumei.co.jp; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Tout,2014-09-11,2020-01-25T06:12:28Z,652683,"Domain: tout.com; Exposed data: Bios, Email addresses, Geographic locations, IP addresses, Names, Passwords, Usernames",DarkScout
+Toy Battles,2026-02-06,2026-02-10T02:44:47Z,1017,"Domain: toybattles.net; Exposed data: Chat logs, Email addresses, IP addresses, Usernames",DarkScout
+Tracki,2024-08-15,2024-08-19T07:52:19Z,372557,"Domain: tracki.com; Exposed data: Email addresses, Names",DarkScout
+Traderie,2022-09-24,2024-08-25T20:08:07Z,364898,"Domain: traderie.com; Exposed data: Email addresses, IP addresses, Social media profiles, Usernames",DarkScout
+Travel Oklahoma,2020-12-17,2021-03-10T22:48:23Z,637279,"Domain: travelok.com; Exposed data: Age groups, Dates of birth, Email addresses, Genders, Names, Physical addresses",DarkScout
+Travelio,2021-11-23,2022-04-08T00:05:43Z,471376,"Domain: travelio.com; Exposed data: Auth tokens, Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Trello,2024-01-16,2024-01-22T19:41:05Z,15111945,"Domain: trello.com; Exposed data: Email addresses, Names, Usernames",DarkScout
+Trik Spam Botnet,2018-06-12,2018-06-14T08:05:50Z,43432346,Exposed data: Email addresses,DarkScout
+Trillian,2015-12-27,2016-07-15T11:14:44Z,3827238,"Domain: trillian.im; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+Troy Hunt's Mailchimp List,2025-03-25,2025-03-25T13:45:48Z,16627,"Domain: troyhunt.com; Exposed data: Email addresses, Geographic locations, IP addresses, Latitude and longitude pairs",DarkScout
+TruckersMP,2016-02-25,2016-04-24T21:27:05Z,83957,"Domain: truckersmp.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+TrueFire,2020-02-21,2020-08-02T20:46:26Z,599667,"Domain: truefire.com; Exposed data: Account balances, Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Truth Finder,2019-04-12,2023-02-04T07:02:52Z,8159573,"Domain: truthfinder.com; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+tumblr,2013-02-28,2016-05-29T22:59:04Z,65469298,"Domain: tumblr.com; Exposed data: Email addresses, Passwords",DarkScout
+Tuned Global,2016-03-16,2022-08-03T00:00:15Z,985586,"Domain: tunedglobal.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Tunngle,2016-07-01,2023-10-21T21:20:33Z,8192928,"Domain: tunngle.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Twitter,2022-01-01,2022-08-13T02:29:52Z,6682453,"Domain: twitter.com; Exposed data: Bios, Email addresses, Geographic locations, Names, Phone numbers, Profile photos, Usernames",DarkScout
+Twitter (200M),2021-01-01,2023-01-05T20:49:16Z,211524284,"Domain: twitter.com; Exposed data: Email addresses, Names, Social media profiles, Usernames",DarkScout
+Ualabee,2025-05-06,2025-06-13T06:24:35Z,472296,"Domain: ualabee.com; Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Profile photos",DarkScout
+Ubook,2024-07-28,2024-07-30T22:25:42Z,699908,"Domain: ubook.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Profile photos",DarkScout
+Udemy,2026-04-24,2026-04-26T23:01:50Z,1401259,"Domain: udemy.com; Exposed data: Email addresses, Employers, Job titles, Names, Payment methods, Phone numbers, Physical addresses",DarkScout
+Uiggy,2016-06-01,2016-06-27T08:07:18Z,2682650,"Domain: uiggy.com; Exposed data: Email addresses, Genders, Names, Social connections, Website activity",DarkScout
+Ulmon,2020-01-26,2020-05-08T02:10:50Z,777769,"Domain: ulmon.com; Exposed data: Bios, Email addresses, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+UN Internet Governance Forum,2014-02-20,2014-02-23T04:32:08Z,3200,"Domain: intgovforum.org; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Under Armour,2025-11-17,2026-01-21T06:34:18Z,72742892,"Domain: underarmour.com; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, Names, Purchases",DarkScout
+Underworld Empire,2017-04-25,2018-02-19T10:28:11Z,428779,"Domain: underworldempireforums.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Unico Campania,2020-08-19,2020-08-19T23:29:21Z,166031,"Domain: unicocampania.it; Exposed data: Email addresses, Passwords",DarkScout
+Unigame,2019-12-14,2025-08-08T04:48:58Z,843696,"Domain: unigame.me; Exposed data: Email addresses, Passwords",DarkScout
+Universarium,2019-11-01,2020-01-03T09:40:01Z,564962,"Domain: universarium.org; Exposed data: Email addresses, Passwords",DarkScout
+University of California,2020-12-24,2021-06-20T07:44:34Z,547422,"Domain: universityofcalifornia.edu; Exposed data: Dates of birth, Education levels, Email addresses, Ethnicities, Genders, Job titles, Names, Phone numbers, Physical addresses, Social security numbers",DarkScout
+University of Nottingham,2026-06-09,2026-06-10T22:13:31Z,454635,"Domain: nottingham.ac.uk; Exposed data: Academic records, Citizenship statuses, Dates of birth, Disabilities, Email addresses, Ethnicities, Genders, IP addresses, Names, Passport numbers, Phone numbers, Physical addresses, Purchases, Salutations, Usernames",DarkScout
+University of Pennsylvania,2025-10-30,2026-02-16T21:57:51Z,623750,"Domain: upenn.edu; Exposed data: Charitable donations, Dates of birth, Email addresses, Genders, Income levels, Job titles, Names, Physical addresses, Religions, Salutations, Spouses names",DarkScout
+Unreal Engine,2016-08-11,2016-11-07T09:04:54Z,530147,"Domain: unrealengine.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Unverified Data Source,2021-01-26,2021-03-24T01:47:35Z,11498146,"Domain: astoriacompany.com; Exposed data: Bank account numbers, Credit status information, Dates of birth, Email addresses, Employers, Health insurance information, Income levels, IP addresses, Names, Personal health data, Phone numbers, Physical addresses, Smoking habits, Social security numbers; Marked unverified by DarkScout",DarkScout
+Upstox,2021-04-08,2022-01-19T03:29:03Z,111002,"Domain: upstox.com; Exposed data: Bank account numbers, Dates of birth, Email addresses, Family members' names, Genders, Government issued IDs, Income levels, Marital statuses, Nationalities, Occupations, Passwords, Phone numbers, Physical addresses",DarkScout
+Utah Gun Exchange,2020-07-17,2020-08-19T07:56:09Z,235233,"Domain: utahgunexchange.com; Exposed data: Email addresses, Genders, IP addresses, Passwords, Usernames",DarkScout
+Utair,2019-03-21,2025-12-26T04:28:29Z,401400,"Domain: utair.ru; Exposed data: Dates of birth, Email addresses, Genders, Loyalty program details, Names, Passport numbers, Phone numbers, Physical addresses",DarkScout
+uTorrent,2016-01-14,2016-11-05T22:32:39Z,395044,"Domain: utorrent.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+uuu9,2016-09-06,2016-12-27T10:05:41Z,7485802,"Domain: uuu9.com; Exposed data: Email addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+Vakinha,2020-06-22,2020-08-01T05:56:06Z,4775203,"Domain: vakinha.com.br; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers",DarkScout
+Vastaamo,2019-03-31,2021-07-17T01:51:01Z,30433,"Domain: vastaamo.fi; Exposed data: Email addresses, Names, Personal health data, Social security numbers",DarkScout
+vBulletin,2015-11-03,2016-01-24T13:15:11Z,518966,"Domain: vbulletin.com; Exposed data: Dates of birth, Email addresses, Homepage URLs, Instant messenger identities, IP addresses, Passwords, Security questions and answers, Spoken languages, Website activity",DarkScout
+Vedantu,2019-07-08,2019-11-01T05:13:40Z,686899,"Domain: vedantu.com; Exposed data: Browser user agent details, Email addresses, Genders, IP addresses, Names, Passwords, Phone numbers, Spoken languages, Time zones, Website activity",DarkScout
+Verifications.io,2019-02-25,2019-03-09T19:29:54Z,763117241,"Domain: verifications.io; Exposed data: Dates of birth, Email addresses, Employers, Genders, Geographic locations, IP addresses, Job titles, Names, Phone numbers, Physical addresses",DarkScout
+Verified,2014-01-10,2014-07-06T04:16:37Z,16919,"Domain: verified.cm; Exposed data: Email addresses, Historical passwords, IP addresses, Passwords, Private messages, Usernames, Website activity",DarkScout
+Vermillion,2014-08-30,2023-07-11T08:14:42Z,8106,"Domain: v3rmillion.net; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Vianet,2020-04-08,2020-04-22T03:00:17Z,94353,"Domain: vianet.com.np; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Victory Phones,2017-01-01,2017-10-11T21:01:33Z,166046,"Domain: victoryphones.com; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Phone numbers, Physical addresses",DarkScout
+Vietnam Airlines,2025-06-20,2025-10-11T09:20:39Z,7316915,"Domain: vietnamairlines.com; Exposed data: Dates of birth, Email addresses, Loyalty program details, Names, Phone numbers",DarkScout
+ViewFines,2018-05-07,2018-05-24T09:11:55Z,777649,"Domain: viewfines.co.za; Exposed data: Email addresses, Government issued IDs, Names, Passwords, Phone numbers",DarkScout
+Vimeo,2026-04-28,2026-05-05T02:08:50Z,119167,"Domain: vimeo.com; Exposed data: Email addresses, Names",DarkScout
+VimeWorld,2018-10-01,2024-10-30T07:02:43Z,3118964,"Domain: vimeworld.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Viva Air,2022-03-14,2023-09-11T07:11:30Z,932232,"Domain: vivaair.com; Exposed data: Email addresses, IP addresses, Names, Partial credit card data, Phone numbers, Physical addresses, Purchases",DarkScout
+VK,2012-01-01,2016-06-09T09:16:36Z,93338602,"Domain: vk.com; Exposed data: Email addresses, Names, Passwords, Phone numbers",DarkScout
+VNG,2015-05-19,2018-04-28T07:49:02Z,24853850,"Domain: zing.vn; Exposed data: Dates of birth, Email addresses, Genders, IP addresses, Marital statuses, Names, Occupations, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Vodafone,2013-11-30,2013-11-30T00:00:00Z,56021,"Domain: vodafone.is; Exposed data: Credit cards, Email addresses, Government issued IDs, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Purchases, SMS messages, Usernames",DarkScout
+Void.to,2019-06-13,2019-09-11T06:47:08Z,95431,"Domain: void.to; Exposed data: Email addresses, IP addresses, Passwords, Private messages, Usernames",DarkScout
+VTech,2015-11-13,2015-11-25T07:00:57Z,4833678,"Domain: vtechda.com; Exposed data: Dates of birth, Email addresses, Family members' names, Genders, IP addresses, Names, Passwords, Physical addresses, Security questions and answers, Usernames, Website activity",DarkScout
+V-Tight Gel,2016-02-13,2017-11-17T07:31:16Z,2013164,"Domain: vtightgel.com; Exposed data: Email addresses, IP addresses, Names, Phone numbers, Physical addresses; Marked unverified by DarkScout",DarkScout
+Vultr,2022-07-08,2025-11-20T01:22:52Z,187872,"Domain: vultr.com; Exposed data: Email addresses, Geographic locations, IP addresses, Names",DarkScout
+Wakanim,2022-08-28,2022-10-06T22:44:01Z,6706951,"Domain: wakanim.tv; Exposed data: Browser user agent details, Email addresses, IP addresses, Names, Physical addresses, Usernames",DarkScout
+Wanelo,2018-12-13,2019-09-30T17:15:11Z,23165793,"Domain: wanelo.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Physical addresses",DarkScout
+War Inc.,2012-07-04,2016-11-07T11:07:25Z,1020136,"Domain: thewarinc.com; Exposed data: Email addresses, Passwords, Usernames, Website activity",DarkScout
+Warframe,2014-11-24,2016-07-21T02:25:49Z,819478,"Domain: warframe.com; Exposed data: Email addresses, Usernames, Website activity",DarkScout
+Warmane,2016-12-01,2018-09-08T07:54:18Z,1116256,"Domain: warmane.com; Exposed data: Dates of birth, Email addresses, Passwords, Usernames",DarkScout
+Washington State Food Worker Card,2022-11-17,2024-03-31T02:34:15Z,1594305,"Domain: foodworkercard.wa.gov; Exposed data: Dates of birth, Driver's licenses, Email addresses, Geographic locations, Names",DarkScout
+Wattpad,2020-06-29,2020-07-19T22:49:19Z,268765495,"Domain: wattpad.com; Exposed data: Bios, Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords, Social media profiles, User website URLs, Usernames",DarkScout
+We Heart It,2013-11-03,2017-10-14T20:14:58Z,8600635,"Domain: weheartit.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Web Hosting Talk,2016-07-01,2025-12-17T22:43:18Z,515149,"Domain: webhostingtalk.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+WedMeGood,2021-01-06,2021-05-13T00:08:20Z,1306723,"Domain: wedmegood.com; Exposed data: Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Weee,2022-07-11,2023-02-08T23:17:51Z,1117405,"Domain: sayweee.com; Exposed data: Delivery instructions, Email addresses, Names, Phone numbers, Purchases",DarkScout
+WeLeakInfo,2021-03-08,2021-03-15T22:48:25Z,11788,"Domain: weleakinfo.com; Exposed data: Browser user agent details, Email addresses, Employers, IP addresses, Names, Partial credit card data, Physical addresses, Purchases",DarkScout
+Welhof,2023-12-01,2025-01-22T08:28:11Z,107292,"Domain: welhof.com; Exposed data: Email addresses, Names, Physical addresses, Purchases",DarkScout
+Wendy's,2018-03-31,2022-05-24T23:50:35Z,52485,"Domain: wendys.com.ph; Exposed data: Education levels, Email addresses, IP addresses, Job applications, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+WhiteDate,2025-12-29,2026-01-06T06:26:19Z,20363,"Domain: whitedate.net; Exposed data: Ages, Astrological signs, Bios, Device information, Education levels, Email addresses, Family structure, Forum posts, Genders, Geographic locations, Income levels, IP addresses, IQ levels, Nicknames, Passwords, Physical attributes, Private messages, Profile photos, Races, Relationship statuses, Sexual orientations, Usernames",DarkScout
+Whitepages,2016-06-27,2019-03-27T01:50:45Z,11657763,"Domain: whitepages.com; Exposed data: Email addresses, Names, Passwords",DarkScout
+WHMCS,2012-05-21,2016-06-28T23:47:07Z,134047,"Domain: whmcs.com; Exposed data: Email addresses, Email messages, Employers, IP addresses, Names, Partial credit card data, Passwords, Payment histories, Physical addresses, Website activity",DarkScout
+Wiener Büchereien,2019-06-10,2019-06-28T07:51:50Z,224119,"Exposed data: Dates of birth, Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Wife Lovers,2018-10-07,2018-10-20T20:26:13Z,1274051,"Domain: wifelovers.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Usernames",DarkScout
+WIIU ISO,2015-09-25,2016-09-06T05:51:12Z,458155,"Domain: wiiuiso.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+WildStar,2015-07-11,2016-03-06T21:41:16Z,738556,"Domain: wildstar-online.com; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Win7Vista Forum,2013-09-03,2014-06-01T10:01:32Z,202683,"Domain: win7vista.com; Exposed data: Email addresses, Instant messenger identities, IP addresses, Names, Passwords, Private messages, Usernames, Website activity",DarkScout
+Windows93 / Myspace93,2021-01-01,2026-05-21T03:45:15Z,46105,"Domain: windows93.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+WIRED,2025-09-08,2025-12-27T23:29:49Z,2364431,"Domain: wired.com; Exposed data: Dates of birth, Display names, Email addresses, Genders, Geographic locations, Names, Phone numbers, Physical addresses",DarkScout
+WiredBucks,2022-05-25,2025-06-10T07:56:31Z,918529,"Domain: wiredbucks.com; Exposed data: Earnings, Email addresses, IP addresses, Names, Passwords, Physical addresses, Usernames",DarkScout
+Wishbone (2016),2016-08-07,2017-03-15T19:29:52Z,2247314,"Domain: wishbone.io; Exposed data: Auth tokens, Dates of birth, Email addresses, Genders, Names, Phone numbers, Usernames",DarkScout
+Wishbone (2020),2020-01-27,2020-05-28T03:54:44Z,9705172,"Domain: wishbone.io; Exposed data: Auth tokens, Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Profile photos, Social media profiles, Usernames",DarkScout
+WiziShop,2020-07-14,2020-10-05T03:42:29Z,2856769,"Domain: wizishop.fr; Exposed data: Dates of birth, Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses",DarkScout
+Woflow,2026-03-04,2026-05-07T06:48:33Z,447593,"Domain: woflow.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses",DarkScout
+Wongnai,2020-10-28,2020-11-04T21:14:50Z,3924454,"Domain: wongnai.com; Exposed data: Dates of birth, Email addresses, Geographic locations, IP addresses, Names, Passwords, Phone numbers, Social media profiles",DarkScout
+WoTLabs,2024-03-03,2024-03-07T03:32:45Z,21994,"Domain: wotlabs.net; Exposed data: Dates of birth, Email addresses, IP addresses, Time zones, Usernames",DarkScout
+WPSandbox,2018-11-04,2018-11-06T07:26:07Z,858,"Domain: wpsandbox.io; Exposed data: Email addresses, Passwords",DarkScout
+WPT Amateur Poker League,2014-01-04,2014-02-01T02:57:21Z,148366,"Domain: wptapl.com; Exposed data: Email addresses, Passwords",DarkScout
+xat,2015-11-04,2016-08-05T06:53:35Z,5968783,"Domain: xat.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames, Website activity",DarkScout
+Xbox 360 ISO,2015-09-25,2017-01-29T07:20:52Z,1296959,"Domain: xbox360iso.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Xbox-Scene,2015-02-01,2016-02-07T20:26:56Z,432552,"Domain: xboxscene.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+xHamster,2016-11-28,2018-03-08T02:09:26Z,377377,"Domain: xhamster.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Xiaomi,2012-08-01,2019-07-21T21:45:31Z,7088010,"Domain: xiaomi.cn; Exposed data: Email addresses, IP addresses, Passwords, Usernames; Marked unverified by DarkScout",DarkScout
+XKCD,2019-07-01,2019-09-01T08:58:32Z,561991,"Domain: xkcd.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+XPG,2016-01-01,2017-07-01T15:28:17Z,890341,"Domain: xpgamesaves.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+XSplit,2013-11-07,2015-08-08T04:28:48Z,2983472,"Domain: xsplit.com; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
+Yahoo,2012-07-11,2013-12-04T00:00:00Z,453427,"Domain: yahoo.com; Exposed data: Email addresses, Passwords",DarkScout
+Yam,2013-06-02,2021-05-22T08:02:31Z,13258797,"Domain: yam.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Yandex Dump,2014-09-07,2014-09-12T04:50:32Z,1186564,"Domain: forum.btcsec.com; Exposed data: Email addresses, Passwords",DarkScout
+Yatra,2013-09-01,2018-07-04T23:15:57Z,5033997,"Domain: yatra.com; Exposed data: Dates of birth, Email addresses, Names, Passwords, Phone numbers, Physical addresses, PINs",DarkScout
+Yonéma,2024-11-21,2024-12-14T07:28:27Z,35962,"Domain: yonema.com; Exposed data: Dates of birth, Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers",DarkScout
+yotepresto.com,2020-06-22,2021-06-25T05:04:47Z,1444629,"Domain: yotepresto.com; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+YouHack,2013-05-29,2026-11-11T07:29:19Z,7160849,"Domain: youhack.ru; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Youku,2016-12-01,2017-04-15T11:02:35Z,91890110,"Domain: youku.com; Exposed data: Email addresses, Passwords",DarkScout
+Young Living Essential Oils,2024-12-11,2024-12-19T14:37:40Z,1128951,"Domain: youngliving.com; Exposed data: Dates of birth, Email addresses, Geographic locations, Names",DarkScout
+YouNow,2019-02-15,2019-07-18T08:59:45Z,18241518,"Domain: younow.com; Exposed data: Email addresses, IP addresses, Names, Social media profiles, Usernames",DarkScout
+YouPorn,2012-02-21,2015-07-30T05:32:00Z,1327567,"Domain: youporn.com; Exposed data: Email addresses, Passwords",DarkScout
+Youthmanual,2019-01-31,2025-02-09T06:28:46Z,937912,"Domain: youthmanual.com; Exposed data: Bios, Dates of birth, Email addresses, Genders, Names, Passwords, Phone numbers, Physical addresses, Places of birth",DarkScout
+You've Been Scraped,2018-10-05,2018-12-06T19:11:27Z,66147869,"Exposed data: Email addresses, Employers, Geographic locations, Job titles, Names, Social media profiles",DarkScout
+Zacks,2020-05-10,2023-06-10T23:10:02Z,8929503,"Domain: zacks.com; Exposed data: Email addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Zacks (2024),2024-06-22,2025-02-12T23:19:43Z,11994223,"Domain: zacks.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers, Physical addresses, Usernames",DarkScout
+Zadig & Voltaire,2023-11-16,2024-06-17T06:02:11Z,586895,"Domain: zadig-et-voltaire.com; Exposed data: Email addresses, Genders, Names, Phone numbers, Physical addresses",DarkScout
+ZAP-Hosting,2021-11-22,2022-03-19T23:48:45Z,746682,"Domain: zap-hosting.com; Exposed data: Browser user agent details, Chat logs, Email addresses, IP addresses, Names, Phone numbers, Physical addresses, Purchases",DarkScout
+Zara,2026-04-15,2026-05-08T07:14:22Z,197376,"Domain: zara.com; Exposed data: Email addresses, Geographic locations, Purchases, Support tickets",DarkScout
+ZenBusiness,2026-03-27,2026-05-02T05:53:38Z,5118184,"Domain: zenbusiness.com; Exposed data: Email addresses, Names, Phone numbers",DarkScout
+Zhenai.com,2011-12-21,2019-07-11T06:31:32Z,5024908,"Domain: zhenai.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout",DarkScout
+Zilvia.net,2025-11-06,2025-12-01T07:34:16Z,287863,"Domain: zilvia.net; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Z-lib,2024-06-20,2024-11-04T04:12:07Z,9737374,"Domain: z-lib.is; Exposed data: Cryptocurrency wallet addresses, Email addresses, Geographic locations, Passwords, Purchases, Usernames",DarkScout
+Zomato,2017-05-17,2017-09-04T21:06:46Z,16472873,"Domain: zomato.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+Zoomcar,2018-07-01,2020-06-05T02:57:26Z,3589795,"Domain: zoomcar.com; Exposed data: Email addresses, IP addresses, Names, Passwords, Phone numbers",DarkScout
+Zoosk (2011),2011-01-01,2017-02-08T07:59:39Z,52578183,"Domain: zoosk.com; Exposed data: Email addresses, Passwords; Marked unverified by DarkScout; Marked fabricated by DarkScout",DarkScout
+Zoosk (2020),2020-01-12,2020-08-07T03:46:38Z,23927853,"Domain: zoosk.com; Exposed data: Dates of birth, Drinking habits, Education levels, Email addresses, Ethnicities, Family structure, Genders, Geographic locations, Income levels, Names, Nicknames, Physical attributes, Political views, Relationship statuses, Religions, Sexual orientations, Smoking habits",DarkScout
+Zooville,2019-09-27,2019-10-19T21:22:44Z,71407,"Domain: zooville.org; Exposed data: Dates of birth, Email addresses, IP addresses, Passwords, Usernames",DarkScout
+Zurich,2023-01-08,2023-01-22T22:30:56Z,756737,"Domain: zurich.co.jp; Exposed data: Dates of birth, Email addresses, Genders, Names, Vehicle details",DarkScout
+Zynga,2019-09-01,2019-12-19T04:54:45Z,172869660,"Domain: zynga.com; Exposed data: Email addresses, Passwords, Phone numbers, Usernames",DarkScout
+Медицинская лаборатория Гемотест (Gemotest),2022-04-22,2025-12-24T02:40:40Z,6341495,"Domain: gemotest.ru; Exposed data: Dates of birth, Email addresses, Genders, Government issued IDs, Health insurance information, Names, Passport numbers, Physical addresses",DarkScout
+Пара Па,2016-08-08,2016-12-28T07:03:17Z,4946850,"Domain: parapa.mail.ru; Exposed data: Email addresses, Passwords, Usernames",DarkScout
+СберСпасибо (SberSpasibo),2023-03-09,2026-11-11T01:44:58Z,3288711,"Domain: spasibosberbank.ru; Exposed data: Bank card numbers, Dates of birth, Email addresses, Loyalty program details, Phone numbers",DarkScout
+Спрашивай.ру,2015-05-11,2015-05-12T23:50:08Z,3474763,"Domain: sprashivai.ru; Exposed data: Dates of birth, Email addresses, Genders, Geographic locations, IP addresses, Passwords, Spoken languages",DarkScout
+집꾸미기,2020-03-27,2020-08-02T05:34:42Z,1298651,"Domain: ggumim.co.kr; Exposed data: Email addresses, Names, Phone numbers, Usernames",DarkScout
