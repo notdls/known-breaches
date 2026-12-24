@@ -10,10 +10,10 @@ A compilation of breach information gathered from data aggregators, breach looku
 | DataBreach.com | 989 | 28,108,354,387 | ✅ |
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
 | Hashmob | 3,317 | 6,000,097,614 | ✅ |
-| HaveIBeenPwned | 1,063 | 18,141,978,800 | ✅ |
-| HaveIBeenRansomed | 26,683 | 104,771,692,658 | ✅ |
+| HaveIBeenPwned | 1,064 | 18,146,550,003 | ✅ |
+| HaveIBeenRansomed | 26,739 | 104,902,559,240 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
-| LeakCheck.io | 1,590 | 7,577,896,136 | ✅ |
+| LeakCheck.io | 1,609 | 7,582,106,703 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
 | ScatteredSecrets | 5,126 | Unavailable | ✅ |
 | XposedOrNot | 811 | 11,741,036,626 | ✅ |
