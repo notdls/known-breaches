@@ -177,6 +177,7 @@ CashCrate,2016-11-17,2018-04-20T21:40:38Z,6844490,"Domain: cashcrate.com; Expose
 CastleRAT,2026-11-12,2026-11-13T05:41:32Z,430557,"Exposed data: Email addresses, Passwords",DarkScout
 Catho,2020-03-01,2020-08-18T22:52:39Z,1173012,"Domain: catho.com.br; Exposed data: Email addresses, Names, Passwords, Usernames",DarkScout
 Catwatchful,2025-06-09,2025-07-03T23:04:01Z,61641,"Domain: catwatchful.com; Exposed data: Email addresses, Passwords",DarkScout
+CCIJP,2026-12-21,2026-12-24T16:26:38Z,84944,"Domain: ccijp.fr; Exposed data: Dates of birth, Email addresses, Genders, Names, Nationalities, Phone numbers, Photos, Physical addresses, Places of birth",DarkScout
 CD Projekt RED,2016-03-01,2017-01-31T06:40:09Z,1871373,"Domain: cdprojektred.com; Exposed data: Email addresses, Passwords, Usernames",DarkScout
 CDEK,2022-03-09,2022-03-17T06:19:02Z,19218203,"Domain: cdek.ru; Exposed data: Email addresses, Names, Phone numbers; Marked unverified by DarkScout",DarkScout
 Central Tickets,2024-07-01,2024-09-30T15:57:13Z,722860,"Domain: centraltickets.co.uk; Exposed data: Device information, Email addresses, IP addresses, Names, Passwords, Phone numbers, Purchases",DarkScout
@@ -849,6 +850,7 @@ SpyX,2024-06-24,2025-03-19T22:34:18Z,1977011,"Domain: spyx.com; Exposed data: De
 Spyzie,2024-02-22,2025-02-27T22:57:21Z,518643,Domain: spyzie.io; Exposed data: Email addresses,DarkScout
 Stalker Online,2020-05-05,2024-10-31T20:11:33Z,1385472,"Domain: stalker.so; Exposed data: Email addresses, IP addresses, Passwords, Usernames",DarkScout
 Staminus,2016-03-11,2017-10-05T03:58:50Z,26815,"Domain: staminus.net; Exposed data: Credit cards, Email addresses, IP addresses, Passwords, Support tickets, Usernames",DarkScout
+Stanley Black & Decker,2026-12-17,2026-12-23T18:38:13Z,4571203,"Domain: stanleyblackanddecker.com; Exposed data: Email addresses, Names, Phone numbers, Physical addresses, Support tickets, Warranty claims",DarkScout
 StarNet,2015-02-26,2015-04-11T06:35:46Z,139395,"Domain: starnet.md; Exposed data: Customer interactions, Dates of birth, Email addresses, Genders, IP addresses, MAC addresses, Names, Passport numbers, Passwords, Phone numbers",DarkScout
 START,2021-06-01,2022-08-30T02:48:30Z,7455386,"Domain: start.film; Exposed data: Email addresses, Geographic locations, Names, Passwords",DarkScout
 StarTribune,2019-10-10,2020-10-30T23:30:39Z,2192857,"Domain: startribune.com; Exposed data: Dates of birth, Email addresses, Genders, Names, Passwords, Physical addresses, Usernames",DarkScout
