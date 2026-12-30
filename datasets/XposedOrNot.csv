@@ -1,4 +1,5 @@
 dump_name,breach_date,index_date,record_count,info,source
+CCIJP,2026-12-01T00:00:00+00:00,2026-12-30T05:38:36+00:00,84984,"Domain: ccijp.fr; Type: DataBreach; Exposed data: Email addresses, Names, Dates of birth, Genders, Phone numbers, Physical addresses, Places of birth, Photos",XposedOrNot
 Nestle,2026-12-01T00:00:00+00:00,2026-12-29T04:42:52+00:00,1049139,"Domain: nestle.com; Type: DataBreach; Exposed data: Email addresses, Employers, Names, Phone numbers, Job titles, Geographic locations",XposedOrNot
 EpicGames,2016-08-01T00:00:00+00:00,2026-12-17T13:15:48+00:00,251725,"Domain: epicgames.com; Type: DataBreach; Exposed data: Email addresses, Usernames, Passwords",XposedOrNot
 LifeStance,2026-12-01T00:00:00+00:00,2026-12-16T13:05:29+00:00,1684165,"Domain: lifestance.com; Type: DataBreach; Exposed data: Email addresses, Names, Phone numbers, Personal health data, Support tickets, Survey results",XposedOrNot
