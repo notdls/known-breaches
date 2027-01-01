@@ -6,12 +6,12 @@ A compilation of breach information gathered from data aggregators, breach looku
 | ------------ | ------------ | ------------- |        :--:       |
 | 9Ghz | 1,272 | 40,104,598,425 | ✅ |
 | BreachDirectory | 4,437 | 27,978,047,211 | ✅ |
-| DarkScout | 1,067 | 18,147,019,921 | ✅ |
+| DarkScout | 1,068 | 18,155,965,327 | ✅ |
 | DataBreach.com | 989 | 28,108,354,387 | ✅ |
 | Dehashed | 24,092 | 26,143,944,499 | ✅ |
 | Hashmob | 3,318 | 6,000,366,143 | ✅ |
 | HaveIBeenPwned | 1,068 | 18,155,965,327 | ✅ |
-| HaveIBeenRansomed | 26,891 | 105,188,977,274 | ✅ |
+| HaveIBeenRansomed | 26,892 | 105,224,997,899 | ✅ |
 | Leak-Lookup | 4,766 | 28,388,568,424 | ✅ |
 | LeakCheck.io | 1,622 | 7,584,823,816 | ✅ |
 | Leaked.Domains | 316 | Unavailable | ✅ |
